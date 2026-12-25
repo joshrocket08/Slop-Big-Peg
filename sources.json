@@ -1,0 +1,468 @@
+[
+  {
+    "path": "dimensions/4d-companion.zip",
+    "bytes": 29967553,
+    "sha256": "03191d95808d575568a223faad749857397f646c27d7b8b3aafc142ad201dbf9",
+    "sources": [
+      "4D_Big_Peg_Research_Companion_and_Code(20261225-231152).zip"
+    ],
+    "files": [
+      "dimensions/4d-companion.zip.part1",
+      "dimensions/4d-companion.zip.part2"
+    ]
+  },
+  {
+    "path": "certificates/10-vertices.zip",
+    "bytes": 5245,
+    "sha256": "28f3aa2a9a625bcafcac4e73f1cd6a6d2036b36032bae9aa00c44abe38d538a3",
+    "sources": [
+      "Big_Peg_10_Vertices(3).zip"
+    ],
+    "files": [
+      "certificates/10-vertices.zip"
+    ]
+  },
+  {
+    "path": "certificates/12-vertices.zip",
+    "bytes": 4290,
+    "sha256": "fb262cc6544fe5ccac024d82ad4d4807b97b76ab86530967f9e5cf39a912c459",
+    "sources": [
+      "Big_Peg_12_Vertices(3).zip"
+    ],
+    "files": [
+      "certificates/12-vertices.zip"
+    ]
+  },
+  {
+    "path": "notes/19-sided-proof-corrected.md",
+    "bytes": 26952,
+    "sha256": "c6c2f4a5a08419cf29f0bcc9d03313bcffa49784867aba5fd5c899b79f7a9921",
+    "sources": [
+      "Big_Peg_19_Sided_Proof_Corrected(20261225-231224).md"
+    ],
+    "files": [
+      "notes/19-sided-proof-corrected.md"
+    ]
+  },
+  {
+    "path": "dimensions/3d-atlas-and-proof.zip",
+    "bytes": 7233151,
+    "sha256": "c8f488e2eb080b349f8284815955583a2a541c9c98d3ffc00f9f09d982ec4ae4",
+    "sources": [
+      "Big_Peg_3D_Research_Atlas_and_Proof(20261225-231147).zip"
+    ],
+    "files": [
+      "dimensions/3d-atlas-and-proof.zip"
+    ]
+  },
+  {
+    "path": "dimensions/4d-optimized-engine.zip",
+    "bytes": 2549003,
+    "sha256": "0d732ea6d2f856159cefcccb6c8c71a95e8ce481674d66e305d2f8509b1fa498",
+    "sources": [
+      "Big_Peg_4D_optimized_engine(20261225-231146).zip"
+    ],
+    "files": [
+      "dimensions/4d-optimized-engine.zip"
+    ]
+  },
+  {
+    "path": "archives/collection.zip",
+    "bytes": 23367099,
+    "sha256": "87bff348b783bfcd00549e370d225a3dc5ca36f8889349d42cf3a99cf25ce5b3",
+    "sources": [
+      "Big_Peg_Collection(20261225-231055).zip",
+      "Big_Peg_Collection(20261225-231150).zip"
+    ],
+    "files": [
+      "archives/collection.zip"
+    ]
+  },
+  {
+    "path": "archives/planar-complete.zip",
+    "bytes": 16089367,
+    "sha256": "49c0ba2eb4324c6a23f53c7c93d2a0469d0239b3329e8ffe647fc681828ab2be",
+    "sources": [
+      "Big_Peg_Complete(20261225-231225).zip"
+    ],
+    "files": [
+      "archives/planar-complete.zip"
+    ]
+  },
+  {
+    "path": "dimensions/research-companions.zip",
+    "bytes": 1760196,
+    "sha256": "fb3f189daa07e137ee9837090da6e37de20795b66dda13bea4bb2d9660b1e8e3",
+    "sources": [
+      "Big_Peg_Research_Companions_and_Investigations(20261225-231144).zip"
+    ],
+    "files": [
+      "dimensions/research-companions.zip"
+    ]
+  },
+  {
+    "path": "certificates/c03-sharpness.zip",
+    "bytes": 16648,
+    "sha256": "e2093beba15164c7eaadfc0ff0dfd28f40e0ead61cdb419c3ba9c57c12018e44",
+    "sources": [
+      "C03_sharpness_certificate(7).zip"
+    ],
+    "files": [
+      "certificates/c03-sharpness.zip"
+    ]
+  },
+  {
+    "path": "papers/contact-moment-exclusion.pdf",
+    "bytes": 439484,
+    "sha256": "3736af365041c6e31d911db183275e69d393863a03c7e70b090eca210073a2c1",
+    "sources": [
+      "Contact-Moment-Exclusion-Merged(10).pdf"
+    ],
+    "files": [
+      "papers/contact-moment-exclusion.pdf"
+    ]
+  },
+  {
+    "path": "papers/grafting-composition-symmetry.pdf",
+    "bytes": 14043576,
+    "sha256": "95d3177503056330055ffeff72db83379aa025212faee1fdb66cfd88174213ea",
+    "sources": [
+      "Grafting%2C%20Composition%2C%20and%20Symmetry(20261225-231150).pdf"
+    ],
+    "files": [
+      "papers/grafting-composition-symmetry.pdf"
+    ]
+  },
+  {
+    "path": "papers/squares-crosspolytopes-18p.pdf",
+    "bytes": 555683,
+    "sha256": "7ca8c1581f533cd437fcb84ae5a7dfceda1c0146d9b1e8ede316d43e0283b762",
+    "sources": [
+      "Inscribed-Squares-and-Crosspolytopes(20261225-231054).pdf"
+    ],
+    "files": [
+      "papers/squares-crosspolytopes-18p.pdf"
+    ]
+  },
+  {
+    "path": "notes/contact-isotropy.md",
+    "bytes": 24803,
+    "sha256": "2b413046d50ffd8eb9607a159f2d4d244357ca56b26dc0ae972717bdd02c5a11",
+    "sources": [
+      "Macroscopic-Contact-Isotropy(3).md",
+      "Macroscopic-Contact-Isotropy(4).md"
+    ],
+    "files": [
+      "notes/contact-isotropy.md"
+    ]
+  },
+  {
+    "path": "investigations/np5-singular-junction.zip",
+    "bytes": 141279,
+    "sha256": "bc8bd0f2a15ce83ca2da0ab05a14855cd8317c7e864b6746f7e87f1680bd2d8b",
+    "sources": [
+      "NP5-Singular-Junction-Arguments(20261225-231054).zip"
+    ],
+    "files": [
+      "investigations/np5-singular-junction.zip"
+    ]
+  },
+  {
+    "path": "notes/planar-peg.md",
+    "bytes": 348083,
+    "sha256": "3f6c16c313f4e1a4ac60b16c389e49277792d2e312fd1e46ae21294def7830ff",
+    "sources": [
+      "Planar-Peg-Notes(20261225-231053).md",
+      "Planar-Peg-Notes(20261225-231144).md"
+    ],
+    "files": [
+      "notes/planar-peg.md"
+    ]
+  },
+  {
+    "path": "papers/square-multiplicities-33p.pdf",
+    "bytes": 560985,
+    "sha256": "2487915a854f4f6ef00c24bca3f057e13aa32e2179fe1c526c8f64e832286fd9",
+    "sources": [
+      "Realization-of-inscribed-square-multiplicities(5)(20261225-231054).pdf"
+    ],
+    "files": [
+      "papers/square-multiplicities-33p.pdf"
+    ]
+  },
+  {
+    "path": "investigations/rhombic-big-peg.zip",
+    "bytes": 166346,
+    "sha256": "c5923dd6317951838137be5acb9763a9d027485791191e8d554614b7b664fa5c",
+    "sources": [
+      "Rhombic_Big_Peg(20261225-231054).zip"
+    ],
+    "files": [
+      "investigations/rhombic-big-peg.zip"
+    ]
+  },
+  {
+    "path": "investigations/angle-regular.zip",
+    "bytes": 19529,
+    "sha256": "571c31a4252e2eaa958c6549c46710df481248bb70e31da93ff717306df35aa1",
+    "sources": [
+      "angle_regular_investigation(20261225-231224).zip"
+    ],
+    "files": [
+      "investigations/angle-regular.zip"
+    ]
+  },
+  {
+    "path": "certificates/big_peg_16_17_certificate.py",
+    "bytes": 8045,
+    "sha256": "0732bcdab51a65f1132fb6399c2a6fadde56e00e32991bb90931f603bed34587",
+    "sources": [
+      "big_peg_16_17_certificate(3).py"
+    ],
+    "files": [
+      "certificates/big_peg_16_17_certificate.py"
+    ]
+  },
+  {
+    "path": "investigations/equilateral.zip",
+    "bytes": 24823,
+    "sha256": "e9faefdedaa715be329c662bfa5cf381044662db88b43bb7027d1dc2ad342c6d",
+    "sources": [
+      "equilateral_investigation(20261225-231224).zip"
+    ],
+    "files": [
+      "investigations/equilateral.zip"
+    ]
+  },
+  {
+    "path": "investigations/inradial.zip",
+    "bytes": 19865,
+    "sha256": "8e333ae4945ab60daffd972034c2fc3c6f0800627cae3058db83aede174d32a0",
+    "sources": [
+      "inradial_investigation(20261225-231144).zip"
+    ],
+    "files": [
+      "investigations/inradial.zip"
+    ]
+  },
+  {
+    "path": "certificates/monotone_sharpness_certificate.py",
+    "bytes": 6278,
+    "sha256": "e439338e977e4d433f037c1a467928cc60b2ac7df169f32b53925225a36b41dd",
+    "sources": [
+      "monotone_sharpness_certificate(5).py"
+    ],
+    "files": [
+      "certificates/monotone_sharpness_certificate.py"
+    ]
+  },
+  {
+    "path": "certificates/near_convex_windmill_certificate.py",
+    "bytes": 5201,
+    "sha256": "d4fa175812bb4257292309c404938ca6c06c35cc6ff42070676e190d13a19534",
+    "sources": [
+      "near_convex_windmill_certificate(20261225-231224).py"
+    ],
+    "files": [
+      "certificates/near_convex_windmill_certificate.py"
+    ]
+  },
+  {
+    "path": "certificates/perimetric_escape_certificate.py",
+    "bytes": 8849,
+    "sha256": "8c09eef72043aa659ca9123d45da80a1f299adb8749eb0028d868e09943cff8e",
+    "sources": [
+      "perimetric_escape_certificate(6).py"
+    ],
+    "files": [
+      "certificates/perimetric_escape_certificate.py"
+    ]
+  },
+  {
+    "path": "papers/square-multiplicities-extended-32p.pdf",
+    "bytes": 518764,
+    "sha256": "e37d272ed48d14d7e2839c88fd74891be2c8e4a5c5a8df34e7a16be5df0e651a",
+    "sources": [
+      "realization-of-inscribed-square-multiplicities-extended(4).pdf"
+    ],
+    "files": [
+      "papers/square-multiplicities-extended-32p.pdf"
+    ]
+  },
+  {
+    "path": "investigations/symmetric.zip",
+    "bytes": 10314,
+    "sha256": "37ffc8350174b52b8969b3239e8f87031f31fae31bb8d35f8e58cb5d815556f3",
+    "sources": [
+      "symmetric_big_peg_investigation(7).zip"
+    ],
+    "files": [
+      "investigations/symmetric.zip"
+    ]
+  },
+  {
+    "path": "archives/master-big-peg.zip",
+    "bytes": 1022875,
+    "sha256": "d99010eaa3f2a9af9e2ecf04e2cd69b1ca18200a10a97f8110416c45384f1195",
+    "sources": [
+      "Local export of https://github.com/joshrocket08/Master-Big-Peg/tree/063b0cd7b64f26f40eec85af45c3e8bf749805ff"
+    ],
+    "files": [
+      "archives/master-big-peg.zip"
+    ]
+  },
+  {
+    "path": "papers/squares-crosspolytopes-master-32p.pdf",
+    "bytes": 587034,
+    "sha256": "cab77093f59523e1d6e45a7e32813361d19f4a94236cc769a56f15a51e7816c5",
+    "sources": [
+      "https://github.com/joshrocket08/Master-Big-Peg/tree/063b0cd7b64f26f40eec85af45c3e8bf749805ff/papers/inscribed-squares-and-crosspolytopes.pdf"
+    ],
+    "files": [
+      "papers/squares-crosspolytopes-master-32p.pdf"
+    ]
+  },
+  {
+    "path": "notes/np5-singular-junction.md",
+    "bytes": 425484,
+    "sha256": "6cd79505f0b67fe884f89001d530fb4333ccf1ed66a9ed104b7ca579be709875",
+    "sources": [
+      "investigations/np5-singular-junction.zip!NP5-Singular-Junction-Arguments.md"
+    ],
+    "files": [
+      "notes/np5-singular-junction.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic-big-peg.md",
+    "bytes": 492495,
+    "sha256": "5bd7d7278c58e8e97557bc4b106cb667f028245992dab55ab38ee284d61ff613",
+    "sources": [
+      "investigations/rhombic-big-peg.zip!Rhombic_Big_Peg.md"
+    ],
+    "files": [
+      "notes/rhombic-big-peg.md"
+    ]
+  },
+  {
+    "path": "notes/uniform-peg.md",
+    "bytes": 42364,
+    "sha256": "a94d1d739542135e6fd038a341805cde46e8c19755dd7399cb3e117bb3891775",
+    "sources": [
+      "archives/collection.zip!Uniform-Peg-Notes(6).md"
+    ],
+    "files": [
+      "notes/uniform-peg.md"
+    ]
+  },
+  {
+    "path": "notes/rhombus-corner.md",
+    "bytes": 49280,
+    "sha256": "161dac8b34a49edaca60f2d5397757356e38525684886e81c914772783483884",
+    "sources": [
+      "archives/collection.zip!Rhombus_Corner(1).md"
+    ],
+    "files": [
+      "notes/rhombus-corner.md"
+    ]
+  },
+  {
+    "path": "notes/crosspolytope-spectra.md",
+    "bytes": 78975,
+    "sha256": "a0821a535f50cbcb6ae1248c291a70848ebd0b293f9618225dfef67b56314f3a",
+    "sources": [
+      "archives/collection.zip!Crosspolytope_spectra(2).md"
+    ],
+    "files": [
+      "notes/crosspolytope-spectra.md"
+    ]
+  },
+  {
+    "path": "papers/windmill-proof.pdf",
+    "bytes": 334724,
+    "sha256": "0e4ba74adb6c558d335ee9f152eaccfc3652c16e2e440134ef3c065df7989b51",
+    "sources": [
+      "archives/collection.zip!Windmill_Proof(20261212-222923).pdf"
+    ],
+    "files": [
+      "papers/windmill-proof.pdf"
+    ]
+  },
+  {
+    "path": "papers/master-4d-results.pdf",
+    "bytes": 805156,
+    "sha256": "b3d226f5d0b6e0f03a387c8269b9667fa156d2c2389057144796de1121cb806d",
+    "sources": [
+      "archives/collection.zip!Master_4D_Big_Peg_Results(4).pdf"
+    ],
+    "files": [
+      "papers/master-4d-results.pdf"
+    ]
+  },
+  {
+    "path": "papers/3d-paraboloidal-shell.pdf",
+    "bytes": 196617,
+    "sha256": "7d82238697dcdfea1d76688d17932c845f4927b910dbbf5ea6e717951424ae31",
+    "sources": [
+      "dimensions/3d-atlas-and-proof.zip!Big_Peg_3D_Research/02_Proof/Paraboloidal_Shell_Proof.pdf"
+    ],
+    "files": [
+      "papers/3d-paraboloidal-shell.pdf"
+    ]
+  },
+  {
+    "path": "notes/3d-research-atlas.md",
+    "bytes": 40877,
+    "sha256": "9414cb05f59cdc5ff3e52aca9d3e8aa17f565bedc422086b1c6702ba5582fa3d",
+    "sources": [
+      "dimensions/3d-atlas-and-proof.zip!Big_Peg_3D_Research/01_Atlas/Research_Atlas.md"
+    ],
+    "files": [
+      "notes/3d-research-atlas.md"
+    ]
+  },
+  {
+    "path": "papers/4d-research-companion.pdf",
+    "bytes": 269977,
+    "sha256": "5da4ff32a6518b7efe9edeaa3258f028304faee9ca0c6d2cd4e1df0772d7753d",
+    "sources": [
+      "dimensions/4d-companion.zip!Four_Dimensional_Big_Peg_Research_Companion.pdf"
+    ],
+    "files": [
+      "papers/4d-research-companion.pdf"
+    ]
+  },
+  {
+    "path": "certificates/tl1_escape10_certificate.py",
+    "bytes": 7132,
+    "sha256": "ad5aa42b7c07a9b2b27af1bd7354a6306945c9447c473cf7d49d13a920048461",
+    "sources": [
+      "certificates/10-vertices.zip!certificates/tl1_escape10_certificate.py"
+    ],
+    "files": [
+      "certificates/tl1_escape10_certificate.py"
+    ]
+  },
+  {
+    "path": "certificates/tl1_escape_explicit_interval.py",
+    "bytes": 921,
+    "sha256": "ac678f5796be0618bfdfa79e4db53f0bff50038b7feb5bbd03bc6e748752fccd",
+    "sources": [
+      "certificates/10-vertices.zip!certificates/tl1_escape_explicit_interval.py"
+    ],
+    "files": [
+      "certificates/tl1_escape_explicit_interval.py"
+    ]
+  },
+  {
+    "path": "certificates/big_peg_12_certificate.py",
+    "bytes": 6794,
+    "sha256": "fdea6b00b85766a0cdcd4584f4eb3c27c155aaa1963a759a13ac8d457150bfb1",
+    "sources": [
+      "certificates/12-vertices.zip!certificates/big_peg_12_certificate.py"
+    ],
+    "files": [
+      "certificates/big_peg_12_certificate.py"
+    ]
+  }
+]
