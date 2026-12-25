@@ -2,7 +2,7 @@
 
 All ten commands below completed with exit status 0 using Python 3.12.16 with assertions enabled. The 16/17-vertex script used NumPy 2.3.5. These checks cover the named families and parameter ranges. They do not validate every argument in the archive or rerun the historical numerical searches.
 
-Start in the repository root. Each section records the command and its standard output. The 10-vertex, 12-vertex and three C03 outputs match the supplied logs byte for byte.
+Each section records the command and its standard output. The first seven commands ran from the repository root. The 10-vertex, 12-vertex and three C03 outputs match the supplied logs byte for byte.
 
 ### Tl1 escape10 certificate
 
@@ -166,7 +166,7 @@ M^2=32-68t+O(t^2); M/r -> sqrt(2). PASS on 0<t<=1/10000
 
 ## C03 archive
 
-In a fresh temporary directory, extract `certificates/c03-sharpness.zip` and change into its `C03_sharpness` folder. Run the last three commands there so their local modules and family data are available.
+The final three commands ran in the extracted `C03_sharpness` folder of `certificates/c03-sharpness.zip`, alongside its local modules and family data.
 
 ### Verify family
 
