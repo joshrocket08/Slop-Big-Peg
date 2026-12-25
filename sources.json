@@ -464,5 +464,16 @@
     "files": [
       "certificates/big_peg_12_certificate.py"
     ]
+  },
+  {
+    "path": "papers/topological-realization-of-inscribed-squares.pdf",
+    "bytes": 428988,
+    "sha256": "54f7d85b81b6a6317fbd05820475726bb15bec04ae31ad9fd77a603b39f50b84",
+    "sources": [
+      "Topological-realization-of-inscribed-squares(1).pdf"
+    ],
+    "files": [
+      "papers/topological-realization-of-inscribed-squares.pdf"
+    ]
   }
 ]

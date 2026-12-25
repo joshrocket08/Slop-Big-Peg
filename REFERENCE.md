@@ -19,7 +19,7 @@ python3 peg.py get 'papers/grafting-composition-symmetry.pdf!junction_networks.z
 
 ## Integrity and split files
 
-`verify` checks all 42 source entries against the stored digests. The deeper check includes ZIP contents and PDF attachments. Only the PDF attachment feature and the deeper check need PyMuPDF. Other lookups use the Python standard library.
+`verify` checks all 43 source entries against the stored digests. The deeper check includes ZIP contents and PDF attachments. Only the PDF attachment feature and the deeper check need PyMuPDF. Other lookups use the Python standard library.
 
 ```sh
 python3 peg.py verify
