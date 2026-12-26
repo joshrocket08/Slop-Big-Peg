@@ -1,5 +1,39 @@
 # Rhombic Big Peg
 
+**20 December 2026 · Research edition**
+
+If a Jordan domain contains a disk of radius $r$, how large a rhombus must its boundary inscribe? Only the four vertices have to lie on the boundary. The sharp proposed area is $2r^2$. The weak conjecture asks for $cr^2$ with any absolute $c>0$.
+
+**Both unrestricted questions remain open here.** The new arguments give the sharp bound when the disk center is a star center and a uniform $10^{-6}r^2$ bound when the domain has connected sections in one direction. Neither result needs an outer radius bound. The proofs are research drafts.
+
+<a id="edition-contents" name="edition-contents"></a>
+
+## Contents
+
+[Chapters A–O and their detailed contents](#contents) preserve the original 14 December record. Its historical status statements are updated by the following chapters.
+
+| New chapter | What it establishes or examines |
+|---|---|
+| [P. Star-shaped domains](#ch-p) | Sharp area at a star center |
+| [Q. Connected sections in one direction](#ch-q) | Uniform area bound using two short cuts |
+| [R. Further classes](#ch-r) | Bounded turning, balanced extents and logarithmic arms with circular or radial connectors |
+| [S. One omitted position](#ch-s) | Stability under approximation of a Jordan loop, including backtracking |
+| [T. A hidden boundary arc](#ch-t) | Vanishing harmonic measure with width at least $2/3-o(1)$ in every direction |
+| [U. Moving contacts across a cut](#ch-u) | Frozen vertices and the residual term in the chamber comparison |
+| [V. Ordered bisector hits](#ch-v) | A single component of chords carrying an ordered list of partners |
+| [W. Displaced and obtuse chords](#ch-w) | Control of lengths, midpoints and angles in two distinct tests |
+| [X. Finite straight networks](#ch-x) | Transfer through a covering tree with repeated traversals |
+| [Y. Three additional tests](#ch-y) | Selected vertices, small fibers and smooth two-parameter families |
+| [Z. Unrestricted questions](#ch-z) | What the degrees preserve and which implications are missing |
+
+For the unrestricted problem, [D](#ch-d) gives the sweep, [I](#ch-i) shows why fixing a diagonal through the incenter can fail, and [Z §1](#s-z-01) compares the new counts. Use the [original notation](#contents) for the common conventions. In Chapters V and W, $M$ denotes the maximum rhombus area.
+
+---
+
+<a id="edition-original" name="edition-original"></a>
+
+# Rhombic Big Peg
+
 **Collected proofs, counterexamples to strengthenings, and the collapse problem**  
 Research record · 14 December 2026 · Plane Jordan curves
 
@@ -5310,3 +5344,2043 @@ Subtract the squared second equations of (7). The term $1-|c|^2$ cancels. Substi
 The construction separates the existence of large rectangles from their continuation in angle. It leaves the original uniform near-regular peg collapse question open.
 
 [Return to contents](#contents)
+
+---
+
+<a id="edition-transition" name="edition-transition"></a>
+
+[Edition contents](#edition-contents) · [Current questions](#ch-z)
+
+---
+
+<a id="ch-p" name="ch-p"></a>
+
+## P. Sharp area at a star center without an outer radius bound
+
+<details>
+<summary>Sections in chapter P</summary>
+
+- [1. Counting trial squares](#s-p-01)
+- [2. Two graphs with odd total](#s-p-02)
+- [3. Balance by widening an angle](#s-p-03)
+- [4. A turn that must reach the curve](#s-p-04)
+- [5. A long gap and a short interval](#s-p-05)
+- [6. The longer jump and the contradiction](#s-p-06)
+- [7. Radial segments and equality](#s-p-07)
+
+</details>
+
+**Theorem.** A Jordan curve enclosing an open disk of radius $r$ about a star center of its domain inscribes a rhombus of area at least $2r^2$. The constant is sharp on the circle.
+
+No upper bound on the distance to the disk center is assumed. Only the four vertices need to be on the curve. The sides may leave the domain.
+
+The proof develops the angular argument of [Chapter K](#ch-k). We count trial squares by the positions of two far vertices. The counts form a directed graph with odd total and balanced parity. Two different turns of the square force each source to have exactly one target, strictly farther along a linearly ordered list. This contradicts balance.
+
+<a id="s-p-01" name="s-p-01"></a>
+
+### 1. Counting trial squares
+
+Normalize to the unit disk. First take a continuous radial graph of radius $\rho(\theta)>1$, with angles in degrees. Suppose there is no boundary rhombus of area at least two.
+
+The proof uses only the parity of sign changes of functions of one variable. Count zeros modulo two by a small piecewise linear perturbation with only crossing zeros. This is well defined for a compact isolated set of zeros. Enclose it in finitely many disjoint intervals with zero-free ends and use the signs at those ends. Counts remain constant under continuous deformations if no zeros escape the indicated open conditions. We repeatedly use that the two counts
+$$
+ F=0,\ G>0\quad\text{and}\quad G=0,\ F>0
+ \tag{1}
+$$
+are equal if $F,G$ have no common zero and $\{F\ge0,G\ge0\}$ stays compact inside the counting region. These are the two types of ends of the positive set after perturbation.
+
+In coordinates rotated by $\theta$ put
+$$
+ B=b=\rho(\theta),\quad A=ae^{i\alpha},\quad a=\rho(\theta+\alpha),
+$$
+$$
+ U=B-A,\quad V=e^{i\beta}U,\quad P=B+V,\quad C=A+V .
+$$
+This rhombus has area $S=L^2\sin\beta$, where $L=|U|$. Count angles $\theta$ for which $C$ is on the curve and $P$ inside. The count persists while $S\ge2$ because $P$ and $C$ cannot both be on the curve. For the sign tests one can use signed distance, positive inside.
+
+<a id="s-p-02" name="s-p-02"></a>
+
+### 2. Two graphs with odd total
+
+At $\alpha=270^\circ,\ \beta=2\arctan(b/a)$ we have $C=-B,\ P=-A,\ S=2ab>2$. The radial excesses over $C,P$ are
+$$
+ F=\rho(\theta+180^\circ)-\rho(\theta),\qquad
+ G=\rho(\theta+90^\circ)-\rho(\theta-90^\circ).
+$$
+They never vanish together. Under the shift $\theta\mapsto\theta+90^\circ$ the vector $(F,G)$ becomes $(-G,F)$. Its winding is $1$ modulo four. The parity of its crossings of the positive vertical ray is therefore odd. This is the first count in (1). Turn $\beta$ to $90^\circ$, then decrease $\alpha$ to $135^\circ$, keeping area above two, first by the sine formula and then because $L^2\ge a^2+b^2$.
+
+At this starting square
+$$
+ P=(b+a/\sqrt2)(1+i),\qquad C=i(b+\sqrt2 a).
+$$
+Use two levels of open intervals on the angle circle, the components of $\{\rho>\sqrt3\}$ and $\{\rho>2\}$. At each level put an edge $i\to j$ if the count with the directions of $P,C$ in $i,j$ is odd. Both far radii exceed two, so these labels are locally constant on the compact counted set. Only finitely many edges occur. Loops are allowed. Each edge realizes a directed jump of $45^\circ$. The total is odd, and the lower bits are the sums modulo two of the upper bits under inclusion of intervals.
+
+Reflecting the radial graph reverses every edge after reflecting the interval labels. Indeed, reflect the figure and exchange $A,B$ and $P,C$ to restore the prescription at $135^\circ$. Rule (1) exchanges which far point is inside. Both labels are protected whenever both points are in the closed domain.
+
+<a id="s-p-03" name="s-p-03"></a>
+
+### 3. Balance by widening an angle
+
+We prove that every interval has the same incoming and outgoing parity. At either level fix an interval and use its angle $w$ as variable. Set
+$$
+ p=\rho(w),\quad x=\rho(w-45^\circ),\quad y=\rho(w+45^\circ),
+ \quad u=\rho(w-90^\circ),\quad v=\rho(w+90^\circ).
+$$
+The outgoing count and the incoming count are respectively the zeros of
+$$
+ y-x-\sqrt2 v,\qquad x-y-\sqrt2 u,
+$$
+with $\sqrt2 p>x+y$. Indeed take $w$ first at $P$, then at $C$, using (1) to exchange the interior role. On each indicated zero the inequality is precisely the interior condition.
+
+Apply (1) again, now exchanging each equation with $\sqrt2 p=x+y$. The relevant closed positive sets have $p\ge1+\sqrt2$, clear of interval ends. Since the two displayed expressions cannot both be positive, the sum of the two counts is the count of
+$$
+ \sqrt2 p=x+y,\qquad A=i(y-x)/\sqrt2\ \text{exterior}
+$$
+in the frame of $w$. Geometrically $A$ completes the square on the three contacts $xe^{-i45^\circ},p,ye^{i45^\circ}$.
+
+Widen the angle $45^\circ\le\lambda\le90^\circ$, now taking $x,y$ at $w\mp\lambda$. Write $c=\cos\lambda$, $s=\sin\lambda$, $d=(y-x)/2$. Continue the count by
+$$
+ 2cp=x+y,\qquad A=xe^{-i\lambda}+ye^{i\lambda}-p\ \text{exterior}.
+$$
+The equality makes the three contacts consecutive vertices of a rhombus. Indeed the difference of the squared lengths of the two sides meeting at $p$ is $(x-y)(x+y-2cp)$. Since $|d|<cp-1$,
+$$
+ |A|\le p(1-2c^2)+2s|d|<p(1+2c-2c^2)-2\le\tfrac32p-2 .
+$$
+Thus $|A|\ge1$ forces $p>2$ and preserves the interval label. The area $2cs(p^2-xy)=2cs(s^2p^2+d^2)$ then exceeds two, since for $c\ge1/2$ we have $8cs^3\ge2$, and for $c<1/2$ use $cp>1$ and $2s^3/c>2$. So $A$ cannot hit the curve. At $90^\circ$ the equation is impossible. The sum of the two counts is therefore even, proving balance at each interval.
+
+<a id="s-p-04" name="s-p-04"></a>
+
+### 4. A turn that must reach the curve
+
+Put $H=\arctan 2$. For $90^\circ\le\alpha\le90^\circ+H$ turn $\beta$ down from $90^\circ$ to $\omega=-\arg U$. Thus $V=X+iY$ has $X>0,Y\ge0$. Write $\xi=\arg P,\ u=\arg C$ relative to $B$. Since $|P|^2=b^2+L^2+2bL\cos(\beta-\omega)$, the radius of $P$ increases from its square value
+$$
+ |P|^2=a^2+2b^2+2ab(\sin\alpha-\cos\alpha)>5 .
+$$
+The same square bound holds for $C$ with $a,b$ exchanged. At the radial end $P=b+L$ is exterior. Any true rhombus in this turn satisfies
+$$
+ aL\sin\alpha\le S<2
+ \tag{2}
+$$
+because $\omega\le\beta\le90^\circ$. Thus $a<\sqrt3$ at every such hit. Indeed $L\ge a-\cos\alpha$. For $a=\sqrt3$, the function $(a-\cos\alpha)\sin\alpha$ is concave here. Its second derivative in radians is $-a\sin\alpha+2\sin(2\alpha)<0$. At the two ends the lower bounds for $aL\sin\alpha$ are $3$ and $3/\sqrt5+2\sqrt3/5$, both greater than two. Increasing $a$ only strengthens the resulting lower bound.
+
+**An edge witness.** For every upper edge $i\to k$, there are directions $B,P,C$ in this order with $P$ in $i$, $C$ in $\overline k$, $B$ outside all lower intervals, and
+$$
+ 0<\xi<u<H.
+ \tag{3}
+$$
+Move the square to $\alpha=90^\circ$ and turn while $|C|>2$, keeping both labels. Since the radial end is empty, either $|C|=2$ is reached with $P$ inside or on the curve, or there is a true hit with $|C|\ge2$. Here $C=X+i(a+Y)$ and $X\ge a$. In the first case $b^2=4-2a(a+Y)<2$ and $u<60^\circ$. In the second case (2) gives $b<\sqrt3$ and $S=aX+bY<2$ gives $Y<1$, so $a+Y<2X$. This proves (3).
+
+**Odd outgoing parity.** If an upper interval $i$ has odd outgoing count, there is a gap longer than $45^\circ$ in the lower set, and the lower interval $I$ containing $i$ has length below $H$.
+
+For any fixed $\alpha$ in the given range, the odd outgoing count persists at the square with $P$ in $i$. Turning to the empty radial end must encounter a true hit, since otherwise that count would persist. By (2) such a hit has $a<\sqrt3$, so both high sets are proper.
+
+<a id="s-p-05" name="s-p-05"></a>
+
+### 5. A long gap and a short interval
+
+Lift $i=(s_i,t_i)$ to the line and restrict to $\theta+\xi\in i$. The same argument gives a true hit for **any continuous choice $\alpha(\theta)$ in the range**. Indeed interpolate from $135^\circ$ to this choice at the square, then turn as before. The lifted counting region is bounded since $0\le\xi<90^\circ$, and the direction of $P$ cannot leave $i$ on a counted solution.
+
+At $\alpha=90^\circ$, (2) gives $b<\sqrt3$, so $B$ precedes $i$ and the direction of $A$ is at most $s_i+90^\circ$. At $90^\circ+H$,
+$$
+ X\ge L\cos\beta>\sqrt{L^2-4/L^2}>3/2,\qquad
+ X/\sqrt5+(1+2/\sqrt5)Y<2 ,
+$$
+using $L^2>2+4/\sqrt5$ and the expansion $S=\det(U,V)$. Thus $Y<3/4$, giving $\tan\xi<3/10$. The direction of $A$ now exceeds $s_i+90^\circ+H-\arctan(3/10)$.
+
+For any angle $w$ strictly between the two bounds take
+$$
+ \alpha(\theta)=\max\{90^\circ,\ \min\{w-\theta,90^\circ+H\}\}.
+$$
+At the guaranteed hit neither endpoint can apply. The lower endpoint would give $\theta+\alpha\ge w$ and the upper endpoint $\theta+\alpha\le w$, both impossible by the bounds just proved. Hence $\theta+\alpha=w$, so $\rho(w)=a<\sqrt3$. This gives a gap of length $H-\arctan(3/10)>45^\circ$.
+
+Take the intermediate angle $\alpha=180^\circ-H$ and put $c=1/\sqrt5,\ \sigma=2/\sqrt5$. By (2), $aL<\sqrt5$, whence $a<4/3$ and $b<\sqrt3$ using $L^2=a^2+b^2+2cab$. We claim
+$$
+ |C|<2,\qquad \tan u<6/5,\qquad \tan\xi<1/5 .
+$$
+Indeed $\sigma X+(1+c)Y<2$ and $X^2+Y^2>2+2c$ give $X>3/2$, $Y<1/2$. Indeed $X^2+((2-\sigma X)/(1+c))^2$ is too small on $[0,3/2]$ by convexity and evaluation at the endpoints. Thus $C_x=X-ca>7/6$ since $X^2>a^2+2ca+1-1/4>(7/6+ca)^2$. Also
+$$
+ C_y=\sigma a+Y<2/(1+c)-\sigma a(X/(1+c)-1)<7/5 .
+$$
+These give the angle bounds. For the radius, $S<2$ gives $C_x+vY<\sqrt5/a-ca$ with $v=(b/a+c)/\sigma>6/5>C_y/C_x$. Replacing $(C_x,C_y)$ by $(C_x+vY,C_y-Y)$ increases the norm. Hence
+$$
+ |C|^2\le(\sqrt5/a-ca)^2+(\sigma a)^2=5/a^2-2+a^2<4 .
+$$
+<!-- page -->
+
+<a id="s-p-06" name="s-p-06"></a>
+
+### 6. The longer jump and the contradiction
+
+Let $I=(s_I,t_I)$ be the lower interval containing $i$. At the last hit $B$ precedes $I$ and $C$ follows $i$ since $b<\sqrt3$, $|C|<2$ and $0<\xi<u$. Thus $t_i-s_I<\arctan(6/5)$ and $s_i-s_I<\arctan(1/5)$. Reflection reverses the edges by interchanging the near contacts and using (1). By balance $i$ has odd incoming count too, so the reflected estimate gives $t_I-t_i<\arctan(1/5)$. The two angle bounds sum to $\arctan(35/19)<H$. Thus every lower interval containing an upper interval of odd outgoing parity is shorter than $H$.
+
+**A larger jump.** Every lower edge also realizes a directed jump strictly between $H$ and $180^\circ$. Move the square from $\alpha=135^\circ$ to $225^\circ$, keeping both far radii above $\sqrt3$ by the square formula. At $225^\circ$ turn to $V=e^{i135^\circ}\overline U$. With $r=1/\sqrt2$ the two far points become
+$$
+ P=((1-r)b,a+rb),\qquad C=(-r(a+b),(1-r)a+rb).
+$$
+Both radii exceed their values $\sqrt3$ at $a=b=1$. Since $\det(P,C)>0$, the desired jump follows from
+$$
+ \det(P,C)-2P\cdot C=(3r-2)(a^2-ab+b^2)>0.
+$$
+
+Throughout the turn $0<\arg U<45^\circ$ and $45^\circ<\arg V<180^\circ$. Thus neither far radius has an interior minimum since $V$ avoids opposition to both $A$ and $B$. Also $\beta$ stays between $45^\circ$ and $135^\circ$, so $S\ge L^2/\sqrt2>2$. This preserves both labels.
+
+**Conclusion.** Some upper interval has odd outgoing count. Cut the circle inside its gap from Section 5. Every edge between distinct intervals points forward in the resulting linear order, since a $45^\circ$ jump cannot cross the gap.
+
+Every lower edge $I\to J$ satisfies
+$$
+ s_I+H\in J .
+$$
+Indeed, if $J$ is later than $I$, the larger jump gives $t_J>s_I+H$. By aggregation some upper edge goes from within $I$ to within $J$. Its witness (3) has $B$ before $I$ and $C$ at or after the start of $J$, giving $s_J<s_I+H$. For a loop the larger jump forces the interval itself to be longer than $H$, even if that jump wraps around the cut.
+
+Thus each lower interval with an outgoing edge has exactly one. Its outgoing count is odd, so by aggregation it contains an upper interval of odd outgoing count. The bound above makes it shorter than $H$, excluding loops. Now the first interval with an outgoing edge has none incoming, contradicting balance.
+
+<a id="s-p-07" name="s-p-07"></a>
+
+### 7. Radial segments and equality
+
+On a star-shaped Jordan domain each ray meets the boundary in a point or a segment, since the domain and its closure have initial intervals as radial sections. Hence a positive parametrization $r(t)e^{i\phi(t)}$ has nondecreasing argument lift. A decrease would give an intermediate direction met on both complementary arcs between two parameters off that ray. Approximate by radial graphs using angles $(1-1/n)\phi(t)+360^\circ t/n$ and radii $(1+1/n)r(t)$. The curves converge uniformly. Pass to a convergent subsequence of all four contact parameters. The parallelogram identity and equality of side lengths pass to the limit, and area at least two ensures four distinct vertices. Rescaling proves the theorem for every $r>0$.
+
+In a circle any inscribed parallelogram is centered at the center of the circle, since the perpendicular bisectors of its sides meet there. Both diagonals of an inscribed rhombus are therefore perpendicular diameters. Its area is exactly $2r^2$.
+
+**Scope.** The step that $P=b+L$ lies outside uses the radial graph assumption. With several contacts on that ray, the trial point may be inside. A second use of radiality is that a low contact excludes the entire direction from the corresponding high set. These are the places where general folds require additional arguments.
+
+**Relation to K.** [K §§2–8](#s-k-02) also controls the altitude when the outer radius is at most $3.60r$. The two turns here remove the outer radius assumption for the area inequality. The unrestricted altitude question remains separate.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-q)
+
+---
+
+<a id="ch-q" name="ch-q"></a>
+
+## Q. A uniform bound from connected sections in one direction
+
+<details>
+<summary>Sections in chapter Q</summary>
+
+- [1. Reduction and conventions](#s-q-01)
+- [2. Two short caps](#s-q-02)
+- [3. The odd count and the diagonal rule](#s-q-03)
+- [4. Four boundary counts](#s-q-04)
+- [5. A single-graph return](#s-q-05)
+- [6. Transfer to the two exterior loops](#s-q-06)
+- [7. Comparison on the exterior loops](#s-q-07)
+- [8. Regularization and passage to arbitrary monotone boundaries](#s-q-08)
+
+</details>
+
+No diameter or slope assumption is made. We use an odd incidence count on an auxiliary Jordan polygon. Two short segments close that polygon. The main points are a return argument on a single graph and a parity comparison on two more loops made from the original exterior arcs.
+
+**Theorem.** Suppose a Jordan domain contains an open disk of radius $r>0$ and its intersections with all lines of some parallel family are connected or empty. Then its boundary contains the four vertices of a nondegenerate rhombus of area at least
+$$
+                             10^{-6}r^2 .
+$$
+The order of the four positions on the original boundary is unrestricted.
+
+<a id="s-q-01" name="s-q-01"></a>
+
+### 1. Reduction and conventions
+
+Normalize the disk to the open unit disk about zero, with the distinguished lines vertical. First let the boundary be two polygonal graphs $f<g$ on $(l,r_0)$ with common endpoints. Fix $0<h<1/100$. Suppose for a contradiction that every rhombus on the original curve has area strictly below $h^2/100$.
+
+A rhombus in physical labels will have
+$$
+       U=B-A=P-C,\qquad V=C-A=P-B,\qquad |U|=|V|>0 .
+       \tag{1}
+$$
+Its area is $|\det(U,V)|$, also half the product of its diagonal lengths. When $\det(U,V)>0$, its positive geometric order is $A,B,P,C$. Some tests below impose parameter order as well. In the exterior tests no order is imposed except that specified in each test.
+
+All counts are modulo two. They are degrees on the indicated faces, equivalently counts after compatible arbitrarily small transverse regularizations. Section 8 specifies one common regularization and the treatment of potential degeneracies. Strict exclusions or contradictions obtained by taking limits apply to all sufficiently small regularizations.
+
+<a id="s-q-02" name="s-q-02"></a>
+
+### 2. Two short caps
+
+From $1/2$ increase $u$ until the minimum Euclidean distance between the two graphs over $[1/2,u]$ is $h$. The minimum is continuous, starts above $h$ by the disk, and reaches zero at the right extreme. Choose a minimizing pair with **least sum of abscissas**. Similarly, on the left grow $[u,-1/2]$ outward and choose a minimizing pair with **greatest sum of abscissas** at the first distance $h$.
+
+Write $X_L,X_R$ for the lower tips and $Y_L,Y_R$ for the upper. Retain the genuine graph arcs $F$ from $X_L$ to $X_R$ and $G$ from $Y_L$ to $Y_R$. Let $K_L,K_R$ be the straight caps $X_iY_i$ of length $h$, and $E_L,E_R$ the genuine exterior arcs joining the same tips through the original left and right extremes. Set
+$$
+            a=Y_{L,x},\qquad b=Y_{R,x},\qquad w=b-a\ge1,
+            \qquad d_i=Y_{i,x}-X_{i,x}.
+$$
+The capped polygon $J=F\cup G\cup K_L\cup K_R$ has the following properties.
+
+1. All cross-distances between $F,G$ are at least $h$, with equality only at the two tip pairs. Indeed a second pair in the retained part of a wing would violate the sum choice. Any pair at distance at most $h$ straddling a cut line $x=\pm1/2$ has both positions in the protected disk strip, where the vertical separation is much larger. Neither cap can meet either retained graph except at its own tips, by the distance bound. Thus $J$ is a Jordan polygon enclosing zero. Its positive direction is to the right on $F$.
+2. On both caps $X_{i,y}\le Y_{i,y}$. Every point of $E_L$ has abscissa at most $a+h$ and every point of $E_R$ at least $b-h$. More particularly,
+   $$
+    Z\in E_L,\quad Z_y>Y_{L,y}\quad\Longrightarrow\quad Z_x<a ,
+    \qquad
+    Z\in E_R,\quad Z_y>Y_{R,y}\quad\Longrightarrow\quad Z_x>b .
+    \tag{2}
+   $$
+   To check these assertions, remember that the **full** two graphs over each scanned interval were used before trimming. Over the abscissas between the two tips on a wing, the lower graph has distance at least $h$ from $Y_i$, and the upper at least $h$ from $X_i$. If the lower graph rose past $Y_{i,y}$ there, starting from $x=Y_{i,x}$ it would have to meet that level at horizontal distance less than $h$, or at the last tip with equality. The upper graph similarly stays above $X_{i,y}$. This proves the height order and (2), including the possible case of a horizontal cap. Reflection gives the corresponding assertion below $X_i$.
+
+<a id="s-q-03" name="s-q-03"></a>
+
+### 3. The odd count and the diagonal rule
+
+Consider rhombi on $J$ in positive cyclic geometric and parameter order, modulo cyclic change of labels. The resulting regularized set is a compact one-manifold. The parity of the number of incidences of a generic point $O$ near zero on either diagonal is one.
+
+Apply [S §1](#s-s-01) to the identity parameter map on the capped polygon. Counting the two-step quotient there counts each diagonal incidence exactly once here.
+
+The following elementary restrictions hold.
+
+* With all positions genuine on $F,G$, four on one graph are impossible by strict projection monotonicity because the two horizontal extremes would be adjacent in parameter and opposite geometrically. Two on each are impossible since both diagonals would be mixed and the area at least $h^2/2$. For three on one graph the diagonal having both ends on that graph has length less than $h/50$, because the other diagonal is mixed and at least $h$. All four abscissas lie in an interval of length less than $h/50$. Indeed the first and last of the three ordered positions on that graph form the short diagonal, and the parallelogram identity places the remaining abscissa between theirs.
+* A cap can contain at most two contacts. Two on the same cap are consecutive and give side at most $h$. There cannot then be any contact on the other cap. The two remaining genuine contacts must be on a single graph. Indeed if they were mixed, the cap pair would have to be the two tips and the opposite side another minimizing pair, impossible at this small size. Moreover the farther cap contact in cap order from the common genuine graph cannot be the other graph's tip. Its adjacent genuine neighbor would be at least $h$ away, again forcing both tips and a second minimizing neighbor.
+* With one cap contact and genuine positions on both graphs, the two neighbors of the cap contact are on different graphs by parameter order. With one contact on each cap, opposite contacts leave one genuine point on each graph. Adjacent contacts leave the two genuine positions on the same graph. A member spanning both caps cannot meet both at tips, since it would be all genuine with large horizontal span.
+
+On configurations **other than adjacent contacts on different caps**, designate a diagonal by the following rule.
+
+* With no cap contact use the diagonal through the lone contact of the minority graph.
+* With one cap contact and genuine positions on both graphs use the diagonal through its two genuine neighbors. With three genuine contacts on one graph use the diagonal through the cap contact.
+* With two contacts on one cap use the diagonal through the cap contact farther in cap order from the common genuine graph.
+* With opposite contacts on different caps use the diagonal through the two genuine vertices.
+
+The rules agree at transitions. For example in a genuine three-to-one placement an endpoint of the majority graph cannot be the middle of its three contacts. The only allowable exit from the two-on-one-cap case is through the nearer tip of the common graph.
+
+For an oriented chord $XY$ let $K_{XY}(O)$ be the winding about $O$ of the positive parameter arc closed by the return chord $YX$. Name the designated diagonal $AP$ in positive order $A,B,P,C$. The parity
+$$
+                           K_{AP}(O)+K_{BC}(O)
+$$
+is independent of simultaneous reversal since $K_{YX}=1-K_{XY}$. It changes at an incidence of either diagonal and also at a switch of designated diagonal. Thus the odd incidence count forces an odd number of switches on the adjacent portions. It remains to prove their parity is zero.
+
+<a id="s-q-04" name="s-q-04"></a>
+
+### 4. Four boundary counts
+
+On an adjacent portion name $A\in K_L$, $B\in K_R$, $C=A+V$, $P=B+V$. For the upper type $C,P\in G$ in positive order $A,B,P,C$. The lower type is its vertical reflection. In the upper case
+$$
+         |V_x|\le h,\qquad V_y>0,\qquad B_x-A_x\ge w-2h .
+$$
+Indeed $C_x\ge a$, $P_x\le b$ and orientation selects the positive vertical direction. In particular the other contacts are well away from the wrong tips and are not on either cap.
+
+Let $n_{LF},n_{LG},n_{RF},n_{RG}$ count the endpoints of the upper adjacent portions according to the four possibilities $A=X_L,\ A=Y_L,\ B=X_R,\ B=Y_R$. At the first and fourth the designation just outside is $AP$, and at the second and third it is $BC$. Hence the switch contribution is
+$$
+             n_{LF}+n_{RG},\qquad
+             n_{LF}+n_{LG}=n_{RF}+n_{RG}.
+             \tag{3}
+$$
+The equality is the boundary count on the adjacent portions. By reflection it suffices to prove this switch contribution zero for the upper type.
+
+<a id="s-q-05" name="s-q-05"></a>
+
+### 5. A single-graph return
+
+We show $n_{LG}=0$, and therefore $n_{RG}=0$ by horizontal reflection. Keep $A,C,P$ on $G$ with strictly increasing abscissas in that order. Allow $B$ on $K_R$ or on the final portion of $F$ with $B_x\ge b-1/4$, joined through $X_R$. Require (1), positive orientation, and
+$$
+        t=C_x-A_x=P_x-B_x>0,\qquad
+        m=C_y-A_y=P_y-B_y\ge h/2 .
+$$
+We have $t\le h$, by the cap when used and by the small genuine span otherwise. At $A=Y_L$ these are exactly the $n_{LG}$ contacts.
+
+On a wholly genuine portion $C$ is higher than both $A,P$ by more than $h/2$. Indeed $B_x$ is between $A_x,P_x$ and the entire upper graph there is above $B_y$ by at least $\sqrt{h^2-(h/50)^2}$, using the distance from $B$ and the order at $B_x$. Now $C_y=A_y+P_y-B_y$. A connected wholly genuine portion cannot run from $B=X_R$ to $B_x=b-1/4$. Otherwise the $C$ abscissas cover an interval of length greater than $1/5$. Minimize $g$ on that interval. At the minimizing $C$ at least one of $A,P$ is still on the interval and strictly lower, impossible. Thus this extra cut cannot be reached from the cap.
+
+If a component from $A=Y_L$ reaches a different kind of end, the possibilities are $P=Y_R$ or $m=h/2$. The other upper-tip exits are precluded by order and $B=Y_R$ would require $P_x>b$. The side is at least $h/2$ and the three positions on $G$ are ordered, so a collision would require $B=C$. This is impossible (on the cap only $Y_R$ could coincide with an upper point). Both possible exits satisfy
+$$
+             A_x\ge b-4h,\qquad A_y\le Y_{R,y}+4h .
+             \tag{4}
+$$
+At $P=Y_R$ use the small genuine diagonal $AP$, or the side $|B-P|\le h$ on the cap. At $m=h/2$ the member uses the cap and its side is at most $2h$.
+
+Along a path from $A=Y_L$ to such an exit the $C$ abscissas sweep from at most $a+h$ to beyond the final $A_x$. Thus at each abscissa $x$ of the sweep there is a smaller abscissa $x'\in[x-h,x)$ with
+$$
+                           g(x)\ge g(x')+h/2 .
+                           \tag{5}
+$$
+On $[b-0.6,b-0.4]$ one also has $g(x)\ge Y_{R,y}-h$. In fact the first sweep of this band occurs with $B$ on the cap, since transition to a genuine member at $B=X_R$ is already close to $b$. In the band $B_x-A_x>t$, so side equality and $m>0$ give $m>|B_y-A_y|$ and $C_y>B_y$.
+
+Starting at the last $A_x$ of (4), iterate (5) backwards until the band is reached. Infinite iteration is impossible by boundedness of the fixed graph. The iteration takes at least $(0.4-4h)/h$ steps, contradicting (4) and the lower bound in the band. Thus the test has even boundary count at $A=Y_L$. This proves the assertion.
+
+<a id="s-q-06" name="s-q-06"></a>
+
+### 6. Transfer to the two exterior loops
+
+Assume the upper switch contribution is odd. By (3) and §5,
+$$
+                    n_{LF}=n_{RF}=1,\qquad n_{LG}=n_{RG}=0.
+                    \tag{6}
+$$
+At $A=X_L$ the two genuine upper positions are strictly interior, so $d_L<V_x<\max(0,d_R)$. At $B=X_R$ one has $\min(0,d_L)<V_x<d_R$. The two nonempty tests imply
+$$
+                                  d_L<d_R .
+                                  \tag{7}
+$$
+By horizontal reflection if needed arrange $X_{L,y}\le X_{R,y}$. Reflection exchanges and negates the two offsets, preserving (7).
+
+Use the following three four-parameter boxes, always imposing (1) and $V_y>0$. Each entry is the whole indicated arc.
+
+| Test | $A$ | $B$ | $C$ | $P$ |
+|---|---|---|---|---|
+| I | $E_L$ | $K_R$ | $G$ | $G$ |
+| II | $E_L$ | $K_R$ | $K_L$ | $G$ |
+| III | $E_L$ | $E_R$ | $K_L$ | $G$ |
+
+Throughout these tests $A_x\le a+h$, $C_x\ge a-h$, $B_x\ge b-h$, $P_x\le b$. Thus
+$$
+           -2h\le V_x\le h,\qquad U_x\ge w-2h,\qquad V_y>|U_y| .
+           \tag{8}
+$$
+In particular $V_y=0$ cannot be reached, $C_y>B_y$, $P_y>A_y$, and both diagonals have horizontal projections at least $w-4h$. The area is at least $(w-4h)^2/2$, so all-genuine faces are excluded. The left two positions are horizontally close to $a$, the right two close to $b$. This also prevents any collision or swapped order of the two contacts on $G$ in I.
+
+* In I the two $A$ endpoints have total count one by (6). The $B$ endpoints are genuine. At $P=Y_R$ the side $|P-B|$ is at most $h$, impossible. Therefore the face $C=Y_L$ has count one.
+* In II that same face has count one. The face $C=X_L$ is impossible since $C_y>B_y\ge X_{R,y}\ge X_{L,y}$. The $A$ endpoints would give $|A-C|\le h$ and $P=Y_R$ would give $|P-B|\le h$. Thus the sum at the two $B$ tips is one.
+* In III the same $B$ tips still have total count one. The $A$ tips are impossible as before, and both $C$ tips would be all genuine. Therefore $P=Y_R$ has count one.
+
+The horizontal estimates exclude the unmentioned wrong-end tips of $G$. The last count is consequently
+$$
+           \#\{\,A\in E_L,\ B\in E_R,\ C\in K_L,\ P=Y_R\,\}=1 .
+           \tag{9}
+$$
+
+<a id="s-q-07" name="s-q-07"></a>
+
+### 7. Comparison on the exterior loops
+
+Form the closed parameter loops $\Lambda_L=E_L\cup K_L$ and $\Lambda_R=E_R\cup K_R$, without needing either loop to be embedded. Put $A,C$ on $\Lambda_L$ and $B,P$ on $\Lambda_R$. Again use (1) and $V_y>0$. Since all left abscissas are at most $a+h$ and all right abscissas at least $b-h$, we have
+$$
+        U_x\ge |V_x|+w-2h,\qquad V_y>|U_y|,\qquad V_y\ge w-2h.
+        \tag{10}
+$$
+Indeed for $V_x\ge0$ use $B_x-C_x$, and for $V_x\le0$ use $P_x-A_x$. Again both diagonals span the horizontal gap. Every solution must contain a cap contact since otherwise it is a large original rhombus. The two positions on the same loop cannot both lie on its cap, by their side length. The upper roles $C,P$ are strictly higher than both lower roles $A,B$.
+
+The total count at $P=Y_R$ on these loops is even. For example vary the parameter of $P$ on the right loop from $Y_R$ to a position of minimum ordinate (or a nearby sufficiently low position after regularization). The other three parameters are on closed loops. There is no exit at a degeneracy by (10), and $P_y-B_y\ge w-2h$ excludes the final value. At $P=Y_R$ the point $B$ must be in $E_R$ and exactly one of $A,C$ is on $K_L$. Subtracting (9) from the even total gives
+$$
+           \#\{\,A\in K_L,\ B\in E_R,\ C\in E_L,\ P=Y_R\,\}=1 .
+           \tag{11}
+$$
+
+Keep $A\in K_L$, $C\in E_L$ and allow $B,P$ in that order along $E_R$ from $X_R$ to $Y_R$. There is no exit through the order diagonal by (10), an $A$ tip would be all genuine, and a $C$ tip would give short side. Thus (11) forces
+$$
+           \#\{\,A\in K_L,\ B=X_R,\ C\in E_L,\ P\in E_R\,\}=1 .
+           \tag{12}
+$$
+
+Finally take $A\in K_L,B\in K_R,C\in E_L,P\in E_R$. By (10) and the short caps, $C_y>Y_{L,y}$ and $P_y>Y_{R,y}$. Thus (2) gives
+$$
+                            C_x<a,\qquad P_x>b .
+                            \tag{13}
+$$
+At the nonempty face (12) we get $d_R<V_x<\max(0,d_L)$. In conjunction with (7), this forces $d_L<d_R<0$.
+
+Consequently $A=X_L$ is impossible because it would require $V_x<d_L$ from the left and $V_x>d_R$ from the right. Also $B=Y_R$ is impossible since then $V_x>0$ while $C_x<a\le A_x$. It remains to count $A=Y_L$. Keep $B\in K_R,P\in E_R$ and allow $A,C$ in that order on $E_L$ from $Y_L$ to $X_L$. The $B$ tips are genuine, the $P$ tips impossible, and no order collision occurs. The only alternative end $C=X_L$ would give $C_y>B_y\ge X_{R,y}\ge X_{L,y}$, impossible. Hence $A=Y_L$ has even count.
+
+In the last double-cap box both $C,P$ tip faces are impossible by side length. We have just shown that among the four $A,B$ tip faces only (12) is odd. This contradicts boundary parity. The upper switch contribution is even, and the reflected proof does the same for the lower. This contradicts §3.
+
+<a id="s-q-08" name="s-q-08"></a>
+
+### 8. Regularization and passage to arbitrary monotone boundaries
+
+Here are details ensuring that the comparisons of counts refer to the same tests even for polygonal data. The capped polygon has a local strictly monotone projection near every parameter. This is immediate along the graphs and the caps, and at a join the two outgoing rays make an angle at least $\pi/2$ because of the closest-pair property. A projection separating the two rays is then strictly monotone through the join. Hence on the fixed polygon there is a positive lower bound for the side of a cyclic rhombus. Otherwise a sequence would collapse to one point, placing all four parameters in a single monotone chart. A single diagonal collision at positive size is impossible by cyclic order on the embedded polygon.
+
+Take a small positive side cutoff below the minimum on $J$ and below $h/10$. All auxiliary tests have their own strict positive side bounds. Work on compact neighborhoods of the relevant nondegenerate roots, using one abstract graph with edges $F,G,K_L,K_R,E_L,E_R$ and four tip vertices. Smoothly perturb the position maps on its individual open edges, keeping common endpoint values at each vertex. One can use the original polygon subdivisions and piecewise smooth perturbations, treating the subdivision points as additional marks. At each root the four parameter positions are distinct, so their four images vary independently under localized perturbations, including perturbations of any marked values. A finite family of such variations works by compactness. The three scalar rhombus equations are regular in the position variables at a nondegenerate geometric rhombus. Sard's theorem on the finitely many parameter strata gives transverse one-manifolds, transverse isolated roots on each singly marked face, and no roots on doubly marked faces. At each simple singly marked root there is one continuing arc on each incident parameter side, by the implicit function theorem in the other three variables. This allows any of the specified edge concatenations. Cyclic relabelling and the use of equivalent equations multiply local equations by invertible changes and preserve all mod-two counts. A generic choice of $O$ makes incidences transverse and disjoint from these faces and each other.
+
+The cutoff itself cannot acquire roots for sufficiently small perturbations, by the compactness argument on $J$. All strict exclusions at fixed positive size used on $J$ or on the auxiliary boxes persist. In §5 the graph arcs can remain strictly horizontally monotone, by sufficiently small piecewise $C^1$ perturbations on the finite subdivisions. The two artificial cuts can be taken at nearby transverse levels. All estimates there have ample margin, for example one may replace $t\le h$ by $t\le 2h$ and the lower bound on the increment by $0.49h$, with the same contradiction. If a face is asserted nonempty by a persistent odd count, one may also take a limit along the regularizations to obtain an unperturbed witness. It cannot be a doubly marked root on any prohibited tip face, by the stated side or all-genuine exclusions. In particular (7) and the strict conclusions from (13) are statements about the original tips. No horizontal monotonicity of an exterior parameter arc was required.
+
+For the initial reduction, a Jordan domain with connected open vertical sections is bounded by two weakly $x$-monotone arcs between a leftmost and a rightmost point. Indeed a boundary position on an interior projection line outside the closure of its open domain section must be a local extremum of the boundary projection. Otherwise there are boundary positions, hence interior positions, arbitrarily close to it on both sides of the line. By Jordan–Schoenflies there are arbitrarily small topological disk neighborhoods there whose intersection with the domain is connected. Choosing one disjoint from the closed domain section gives a contradiction. The values at local extrema of a continuous function on the parameter circle are countable (use maxima and minima on rational compact parameter subintervals). For every other interior projection value the line therefore meets the boundary in exactly the two ends of its open domain section. A reversal on either arc between chosen extreme positions would repeat an open interval of projection values on that arc, which the other arc also crosses. This proves weak monotonicity.
+
+Choose regular projection values tending to the two extremes from inside, at which the boundary has just the two positions described above. Retain the two disjoint compact arcs between these lines. Make the horizontal parameter strictly increasing on each arc, read from left to right, by interpolating its abscissa with a strictly increasing affine function having the same endpoint values. Use sufficiently small positive weights that the arcs remain disjoint, and approximate by polygonal interpolation through fine parameter subdivisions, again retaining disjointness and exact tips. The resulting graphs are strictly ordered. At each cut join the two tips to a common point at the original extreme abscissa and halfway between their ordinates. These short-width triangular caps approach the original extreme faces in Hausdorff distance. Indeed weak monotonicity makes the omitted boundary converge to the connected vertical extreme segment (possibly a point), with the cut tips tending to its ends. Thus the whole polygons converge in Hausdorff distance to the boundary. At a fixed regular projection value sufficiently close to zero their two ordinates bracket zero, by compactness and regularity. Consequently they enclose disks about zero of radii tending to one from below, since they miss every fixed smaller closed disk for all sufficiently late indices.
+
+Apply the polygonal result after rescaling. For fixed $h$ the four positions pass to a subsequential limit by compactness, remaining distinct by the positive area bound. Letting $h\uparrow1/100$ gives the asserted $10^{-6}$.
+
+**What is uniform.** The proof needs no control on the parts outside the two caps. The estimates in the last two boxes use the horizontal gap, which is already present at the unit disk scale. The perturbation size, the number of polygon edges and the cutoff used in the cyclic family may depend on the polygon. They do not enter the final constant.
+
+The next chapter treats balanced horizontal extents, where the same section hypothesis gives the sharp constant. The case of two open intervals per vertical section has extra exits in the comparison above. See [Chapter Y](#ch-y) for the distinction between that case and the stronger restriction on *all* line directions.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-r)
+
+---
+
+<a id="ch-r" name="ch-r"></a>
+
+## R. Turning constants, balanced extents and logarithmic arms
+
+<details>
+<summary>Sections in chapter R</summary>
+
+- [1. A quantitative consequence for quasicircles](#s-r-01)
+- [2. A sharp bound from a path of midpoints](#s-r-02)
+- [3. Two logarithmic arms with a concentric circular connector](#s-r-03)
+- [4. Two logarithmic arms with a radial segment](#s-r-04)
+- [5. Where the spiral constructions stop](#s-r-05)
+
+</details>
+
+The first estimate here depends on a geometric parameter of the boundary. The next three results give sharp area on classes specified by a projection or by the exact equations of the boundary. In the spiral cases the disk center can be anywhere in the domain. The accumulation point of the arms belongs to the boundary.
+
+<a id="s-r-01" name="s-r-01"></a>
+
+### 1. A quantitative consequence for quasicircles
+
+Use the convention that $K$ is the diameter bounded-turning constant, so the smaller diameter of the two arcs between any boundary points $X,Y$ is at most $K|X-Y|$. Here $K$ measures the geometry of boundary arcs. A quasiconformal dilatation would be a different parameter. Write $r$ for the radius of the prescribed disk.
+
+**Consequence of Chapter L.** The estimate in [L §§1–2](#s-l-02) gives
+$$
+          A(\Gamma)\ \ge\ 2r^2\min\left(1,\frac{\sqrt{4K^2-1}}{K^2}\right).
+$$
+Indeed either a cyclic square enclosing the disk center has area at least $2r^2$, or a cyclic rhombus has a side through the center and side length $L\ge2r$. Write $h\ge k$ for its two half-diagonals. Each of the complementary arcs joining the short diagonal endpoints contains the endpoints of a side, so $2Kk\ge L$. With $M=\sqrt{4K^2-1}$ this gives $1\le h/k\le M$ and
+$$
+        2hk=\frac{2L^2}{h/k+k/h}\ \ge\ \frac{8r^2M}{1+M^2}.
+$$
+In particular the sharp area conclusion holds for $1\le K\le\sqrt{2+\sqrt3}=1.93185165\ldots$. For fixed $K$ this proves the weak conjecture and for unbounded $K$ the displayed constant tends to zero. The dependence on $K$ is essential to this argument.
+
+Every simple polygon is a bounded-turning quasicircle for some finite constant. The assertion is local on the edge interiors and at each of the finitely many corners, and compactness treats the other parameter pairs. A bound independent of this constant on all quasicircles implies the unrestricted Jordan-curve bound by uniform simple polygonal approximation, keeping any smaller concentric disk inside and passing to the positive-area contact limit. This includes the sharp constant. The converse is immediate.
+
+<a id="s-r-02" name="s-r-02"></a>
+
+### 2. A sharp bound from a path of midpoints
+
+**Proposition.** Let $L,R$ be distinct points of a Jordan curve $\Gamma$, and $\Gamma_1,\Gamma_2$ its two closed arcs between them. Let $J$ be a proper simple line in the plane through $M=(L+R)/2$. Suppose that the two sets
+$$
+  \{(L+X)/2:X\in\Gamma,\ X\ne R\},\qquad
+  \{(R+X)/2:X\in\Gamma,\ X\ne L\}
+$$
+lie in opposite complementary components of $J$. Suppose further that every chord with one endpoint on each arc and midpoint on $J$ has length at least $2a>0$. Then $\Gamma$ inscribes a rhombus of area at least $2a^2$.
+
+Parametrize both arcs from $L$ to $R$ by $s,t\in[0,1]$ and use the signed distance of their midpoint to $J$. It is negative on the two edges at $0$ and positive on the two at $1$, except for the two corners $(0,1),(1,0)$ where it vanishes. Its zero set contains a continuum joining these corners. Indeed a piecewise linear approximation preserving the strict edge signs and vanishing at the two corners has a joining path after a generic perturbation, by pairing the ends of the zero arcs. One can use a triangulation having just one triangle at each of the two corners. Let the error tend to zero and take a Hausdorff limit.
+
+Use a coordinate on $J$ obtained from a homeomorphism to the real line. Extend this coordinate continuously off $J$ on a compact neighborhood of the midpoint set, or use an ambient homeomorphism taking the proper line to a straight one. Join the corners by paths in arbitrarily small neighborhoods of the continuum. Record on each path the extended midpoint coordinate and the angle of the unoriented chord modulo $\pi$. This gives a closed curve in a cylinder with **odd** angular winding, since the oriented chord reverses from one end to the other.
+
+Every such curve meets its translate through $\pi/2$. For example if they were disjoint, approximate by a polygonal loop still disjoint from its translate. Split the polygonal loop into simple cycles at crossings. One cycle is essential by odd winding. An essential simple cycle separates the two ends of the cylinder, so it and its translate are strictly ordered from bottom to top. Translation preserves that order and exchanges the two cycles, which is impossible.
+
+Take a limit of intersecting pairs. The midpoint coordinates now agree on $J$, so the midpoints themselves agree. The chords are perpendicular and have lengths at least $2a$. They are the required diagonals.
+
+**Application.** Suppose a Jordan curve encloses the open unit disk, has unique left and right extreme points with abscissas $-d$ and $d$, and the portions in the open strip $|x|<1$ above and below the disk lie on separate arcs between those extreme points. Take the vertical axis as $J$. All chords in the proposition have abscissas $x,-x$. Their lengths are at least two when $|x|\ge1$ by projection, and otherwise by the vertical separation $2\sqrt{1-x^2}$ together with the horizontal separation $2|x|$. This proves the sharp bound even when the two arcs fold outside the strip.
+
+For a domain with connected vertical sections and matching horizontal extents about the disk center the same conclusion holds with arbitrary vertical boundary segments. Indeed its boundary consists of two weakly monotone arcs between a chosen leftmost and rightmost point. To see this, at an interior abscissa the section is an open interval. Any boundary point above the upper end forces the entire intervening vertical segment to be boundary, by approximating with interior points and using vertical convexity. The lower end is similar. Only countably many lines carry nontrivial boundary segments, since they contain disjoint open boundary arcs. Thus densely many interior abscissas have exactly two boundary contacts. Any decrease on an arc traversed from left to right would give three distinct crossings of that arc and one more of the other arc at such a level.
+
+Use a fine mesh of levels with exactly two boundary contacts and linearly join successive lower and upper samples, with the chosen common extreme endpoints. The two graphs are disjoint away from the endpoints. They enclose any slightly smaller disk for fine meshes by uniform continuity of the disk profile. Every point of either polygonal arc has a point on the original corresponding arc with the same ordinate and horizontal error at most the mesh, by the intermediate value theorem. Thus a limit of the polygonal rhombi gives the sharp bound. The polygonal rhombi obtained above are cyclic since the order of the two lower abscissas is reversed on the upper graph for the matched opposite endpoints. This order passes to the limit by matching the ordinates successively along each sampled arc.
+
+<a id="s-r-03" name="s-r-03"></a>
+
+### 3. Two logarithmic arms with a concentric circular connector
+
+Consider two arms with a common limiting pole and an outer circular connector centered there. Up to similarity, reflection and relabeling, the domain is
+$$
+ \Omega=\{r e^{i(t\log r+\phi)}:0<r<1,\ -\alpha<\phi<\alpha\},
+ \qquad t>0,\quad 0<\alpha<\pi .
+$$
+The logarithmic rates must agree, since a nonzero difference of the rates would force infinitely many intersections near the pole. The choice of either circular connector is covered by varying $\alpha$. We prove that the boundary inscribes a rhombus of area at least $2\rho^2$ for every disk of radius $\rho$ in $\Omega$. This proof uses only the circular connector, the two arm equations, and elementary estimates.
+
+#### Two inradius bounds
+
+Set $u=\exp(-\alpha/t)$ and write $d$ for the modulus of the disk center. The radial diameter of the disk belongs to a connected interval on a fixed ray, so
+$$
+ \frac{d-\rho}{d+\rho}\ge u^2,\qquad
+ \rho\le\frac{1-u^2}{2}.
+$$
+There is also a combined bound
+$$
+ \rho\le\frac{\alpha}{\alpha+\sqrt{1+t^2}}.
+$$
+Indeed, put $q=\rho/d<1$ and divide by the disk center. The image of $|z-1|<q$ in logarithmic coordinates, translated by $-\frac12\log(1-q^2)$, is given near the origin by
+$$
+ \sqrt{1-q^2}\cosh x<\cos y,\qquad |y|<\pi/2.
+$$
+This image contains $x^2+y^2<q^2$ because
+$$
+ (1-q^2)\cosh^2 x\le(1-q^2)e^{x^2}
+ \le\frac{1-q^2}{1-x^2}<1-y^2\le\cos^2 y.
+$$
+Here $\tanh x\le x$ for $x\ge0$ proves the first inequality. In log coordinates the arm strip has width $2\alpha/\sqrt{1+t^2}$, hence $q\le\alpha/\sqrt{1+t^2}$. Now $d+\rho\le1$ gives the asserted bound.
+
+#### The two constructions
+
+Write $c=\cos\alpha,\ s=\sin\alpha$.
+
+If $u\ge2c-1$, choose $\delta=\arccos((1+u)/2)\le\alpha$. The three points $1,e^{i\delta},e^{-i\delta}$ on the connector together with the arm point $u$ form a rhombus. In fact $e^{i\delta},e^{-i\delta}$ are opposite, with midpoint $(1+u)/2$. Put $v=\cos\delta$. Half its area equals $\sin\delta(1-v)$, and
+$$
+ \rho^2\le4v^2(1-v)^2\le\sin\delta(1-v).
+$$
+The last comparison follows from $4v^2\tan(\delta/2)=4v^2\sin\delta/(1+v)\le 2v\sin\delta\le1$.
+
+If $u<2c-1$, let $r=1/(2c-u)$ and $\theta=t\log r$. Then $-\alpha\le\theta<0$ since $2c-u\le2-u\le1/u$. On the two arms take points $r e^{i(\theta\pm\alpha)}$. Their midpoint $rc e^{i\theta}$ also bisects the segment joining $ru e^{i\theta}$ on an arm to $e^{i\theta}$ on the connector. These are perpendicular diagonals, so half the area is
+$$
+ H=\frac{s(c-u)}{(2c-u)^2}.
+$$
+We check $H\ge\rho^2$ below. Neither construction needs the pole as a vertex.
+
+#### Elementary inequality in the second case
+
+Put $p=\tan(\alpha/2)$, $a=1-p^2$, $b=1+p^2$ and $z=(a-bu)/(2p)$. Thus $0<p<1/\sqrt3$, $p<z<a/(2p)$, $c=a/b$ and $s=2p/b$. From the second disk bound,
+$$
+ \rho^{-2}\ \ge\
+ \left(1+\sqrt{\alpha^{-2}+\log^{-2}u}\right)^2
+ \ \ge\ (1+1/(2p))^2+\frac{u}{(1-u)^2}.
+$$
+The final step uses $\alpha\le 2p$ and $-\log u\le(1-u)/\sqrt u$, the latter from $2\sinh(x/2)\ge x$ with $x=-\log u$.
+
+Substituting $u=(a-2pz)/b$, it therefore suffices to prove
+$$
+ z\left[(1+2p)^2+\frac{b(a-2pz)}{(z+p)^2}\right]-(a+2pz)^2
+ =
+ z[1+4p^2(1+p-z)] + \frac{bz(a-2pz)}{(z+p)^2}-a^2
+ \ge0 .
+$$
+If $z\ge1+p$, the quadratic $z[1+4p^2(1+p-z)]$ is concave. It exceeds $a^2$ at $1+p$ and is at least $a^2$ at $a/(2p)$ because $(1-2p)^2+8p^3\ge0$.
+
+For $z\le1+p$ bound the quadratic below by $z$. After multiplying by $(z+p)^2$, the resulting expression is
+$$
+ z^3-(a^2+2p^3)z^2+(p^2-2pa^2+ab)z-p^2a^2
+ \ \ge\ z\left[z^2-z+p^2-3pa^2+ab\right],
+$$
+since $a^2+2p^3\le1$ and $z\ge p$. Finally
+$$
+ p^2-3pa^2+ab=1-3p+p^2+(6-p-3p^2)p^3\ge\tfrac14.
+$$
+For $1/2\le p\le1/\sqrt3$ replace the cubic coefficient by $4$ and use that $1-3p+p^2+4p^3$ increases from $1/4$ there. For $0\le p\le1/2$ replace the coefficient by $19/4$ and use the tangent bound for $p^3$ at $2/5$. This gives a lower bound $1/4+(p-9/25)^2+31/2500$. This proves $H\ge\rho^2$.
+
+<a id="s-r-04" name="s-r-04"></a>
+
+### 4. Two logarithmic arms with a radial segment
+
+Let $a>0$, $e^{-2\pi a}<v<1$, and $f(x)=e^{-(a+i)x}$. Consider the Jordan domain
+$$
+ \Omega=\{s f(x): v<s<1,\ x>0\}.
+$$
+Its boundary consists of the two spirals $f(x),vf(x)$ for $x\ge0$, their common limiting pole $0$, and the segment $[v,1]$. These parameters cover logarithmic arms with a radial connector up to similarity and reflection. In fact unequal logarithmic rates would make the arms intersect infinitely often. Simplicity requires $v>e^{-2\pi a}$ so that neighboring turns do not overlap.
+
+**Theorem.** If $\Omega$ contains a disk of radius $\rho$, the boundary inscribes a rhombus of area at least $2\rho^2$.
+
+The proof has two constructions. One uses the pole and two points of the outer arm. The other uses two contacts on each spiral, and includes the inner endpoint $v$.
+
+#### 1. Bounds on the disk
+
+Put
+$$
+ R=\sqrt{1+a^2},\qquad \delta=\arctan(1/a),\qquad
+ D=e^{a\delta},\qquad M=(RD)^{-1}.
+$$
+Write $f=X-iH$, so $H(x)=e^{-ax}\sin x$ has global maximum $M$ at $x=\delta$. We will use
+$$
+ 2\rho\le 1-v,\qquad 2\rho\le M,\qquad
+ 2R\rho\le1-v\quad(a\ge2/5).
+ \tag{1}
+$$
+
+Write $d$ for the modulus of the disk center and $q=\rho/d$. The domain has a single-valued polar argument with values below zero, and the lift at the disk center is at most $-\arcsin q$. The disk diameter on this ray has radial ratio at least $v$ and outer endpoint of radius at most $e^{-a\arcsin q}$. This proves the first bound and gives $\rho\le q e^{-aq}/(1+q)$. If the center angle is at least $-\pi/2$, the disk lies in $-M<\operatorname{Im} z<0$, up to boundary points. Otherwise $2\rho\le d+\rho\le e^{-a\pi/2}\le M$, since $\log R\le a\arctan a$ by differentiation.
+
+The lifted log strip has width $-\log(v)/R$. The logarithmic image of the disk contains an open disk of radius $q$, by the argument in §3. To see this, divide by the disk center and translate logarithm coordinates by $-\tfrac12\log(1-q^2)$. The resulting inequality is $\sqrt{1-q^2}\cosh x<\cos y$ near zero. For $x^2+y^2<q^2$ we have $(1-q^2)\cosh^2 x\le(1-q^2)e^{x^2}\le(1-q^2)/(1-x^2)<1-y^2\le\cos^2 y$. Hence $v\le e^{-2Rq}$. When $a\ge2/5$, we have $R-a\le\sqrt{1.16}-0.4<\log 2$, so $\log(1+q)\ge q\log 2\ge(R-a)q$. Consequently
+$$
+ 1-v\ge 1-e^{-2Rq}\ge 2Rq e^{-Rq}
+ \ge 2Rq e^{-aq}/(1+q)\ge2R\rho .
+$$
+
+#### 2. Wide connectors
+
+There is a unique $b_0\in(0,\pi/3)$ with $e^{a b_0}=2\cos b_0$. Set $P=e^{-2a b_0}$. Then $H(b_0)=H(2b_0)=H_0$, so $b_0<\delta<2b_0$. If $v\le P$, use the four points
+$$
+ 0,\quad P,\quad f(b_0),\quad f(2b_0).
+$$
+Indeed $f(b_0)=P+f(2b_0)$ and $|f(2b_0)|=P$. Their area is $P H_0\ge H_0^2$.
+
+We check $H_0\ge M/\sqrt2$. First $b_0\ge2\delta/3$. Equivalently,
+$$
+ g(\delta)=\log(2\cos(2\delta/3))-(2\delta/3)\cot\delta\ge 0 .
+$$
+Here $g(\pi/2)=0$ and $g'(\delta)\le0$ because $\delta\cos(2\delta/3)\le\sin\delta\cos(\delta/3)$. Putting $x=2\delta/3$, this last inequality is $3x\le2\sin x+\tan x$, which follows by integrating $3\le2\cos x+\sec^2 x$. Thus
+$$
+ \frac{H_0}{M}\ge\frac{\sin(2\delta/3)}{\sin\delta}\,e^{\delta\cot\delta/3}.
+$$
+If $\delta\le\pi/4$ this is at least $(2/3)e^{\pi/12}>1/\sqrt2$. Otherwise the sine ratio alone is at least its value $1/\sqrt2$ at $\pi/4$, by monotonicity of $x\cot x$. Bound (1) proves the theorem in this case.
+
+#### 3. A family covering all narrower connectors
+
+Write, for $0<x\le\pi$,
+$$
+ Z(x)=\frac1{e^{(a+i)x}-1}=\frac{f(x)}{1-f(x)},\qquad
+ g(x)=|1-f(x)|,\qquad \chi(x)=\arg(1-f(x)).
+$$
+The function $\chi$ decreases from $\delta$ to $0$ with $-1/2\le\chi'(x)<0$. Indeed
+$$
+ \chi'(x)=-\frac12+
+ \frac{\sinh(ax)-a\sin x}{2(\cosh(ax)-\cos x)} .
+$$
+The lower bound follows from $\sinh(ax)\ge ax\ge a\sin x$. The upper one follows by differentiating $e^{ax}(\cos x-a\sin x)$, which decreases from one.
+
+Seek $0<\psi<\gamma\le\pi$ satisfying
+$$
+ |Z(\psi)-Z(\gamma)|=1.
+ \tag{2}
+$$
+Put
+$$
+ \beta=\chi(\psi)-\chi(\gamma),\qquad G=g(\gamma),\qquad
+ V=e^{-a\beta}g(\psi)/G,\qquad L=VG .
+ \tag{3}
+$$
+Thus $0<\beta<\delta$, and $2\beta\le\gamma-\psi$. Consider the two parallel chords
+$$
+ V f(\gamma)\longrightarrow V,\qquad
+ f(\beta+\psi)\longrightarrow f(\beta).
+$$
+Their complex differences coincide by (3). After dividing by this common difference, the two starting points are $Z(\gamma)$ and $Z(\psi)$. Hence (2) means exactly that the four positions form a rhombus of side $L$. It is genuine on our boundary when $V=v$.
+
+Its area is at least $L^2/R$. In fact
+$$
+ -Z'(x)=\frac{a+i}{4\sinh^2((a+i)x/2)}.
+$$
+The argument of the hyperbolic sine is $x/2+\chi(x)$, increasing from $\delta$ to $\pi/2$. Thus $-Z'(x)$ lies in the convex cone of arguments $[\delta-\pi,-\delta]$. Its integral from $\psi$ to $\gamma$ also lies there. By (2) the integral has modulus one, so its absolute imaginary part is at least $\sin\delta=1/R$.
+
+##### The endpoint $\gamma=\pi$
+
+Every solution of (2) at $\gamma=\pi$ has $V\le P$. To prove this, the chords in (3) are now horizontal, of length $W=(1+e^{-a\pi})V$. Write $r(h)>\ell(h)$ for the two abscissas on $f([0,\pi])$ at ordinate $-h$ for $0<h<M$. The contacts have this form since $\beta+\psi\le(\gamma+\psi)/2<\pi$. On the right branch $r$ decreases and is concave. On the left $\ell$ is convex. Indeed the slope $X'/H'$ has derivative $-R^2/(\cos x-a\sin x)^2$ on each branch. At $h=0$ both slopes are $-a$, so $r-\ell$ is strictly decreasing.
+
+At $H_0$ the width is $P$, by the wide-connector construction above. Also $\ell(h)\le\ell(H_0)$ for $0\le h\le H_0$, by convexity and $\ell(0)=-e^{-a\pi}\le P\cos(2b_0)=\ell(H_0)$. For the latter comparison one need only check $b_0>\pi/4$. Then $a<2\log 2/\pi$ by its defining equation, and $e^{-a(\pi-2b_0)}\ge1/2\ge-\cos(2b_0)$.
+
+If $V>P$, then $W>P$, so the outer chord occurs at height $h<H_0$. Now
+$$
+ 0\le r(h)-r(H_0)\le W-P,\qquad
+ 0<V-P<W-P .
+$$
+The distance from $V$ to $(r(h),-h)$ is at most
+$$
+ \sqrt{(r(H_0)-P)^2+h^2}+
+ |r(h)-r(H_0)-(V-P)| < P+(W-P)=W,
+$$
+contradicting the side condition (2).
+
+##### Existence for $P<v<1$
+
+Use variables $(\gamma,\lambda)$ with $\psi=\lambda\gamma$. As $\gamma$ tends to zero, solutions of (2) have $\lambda\to1$ by $Z(x)=1/((a+i)x)-1/2+O(x)$. Then $V\to1$. Choose $\gamma_0>0$ so that on the face $\gamma=\gamma_0$ all roots of (2) have $V>v$. At $\gamma=\pi$ they have $V<v$.
+
+On $[\gamma_0,\pi]\times[\lambda_0,1]$, take $\lambda_0>0$ sufficiently small. The function $F=|Z(\psi)-Z(\gamma)|-1$ is positive on $\lambda=\lambda_0$ and negative on $\lambda=1$. On the faces $\gamma=\gamma_0,\pi$ the second equation $V-v=0$ has the required opposite strict signs on $F=0$. To obtain signs on the entire faces, add $C(\gamma_0+\pi-2\gamma)|F|$ to $V-v$ for sufficiently large $C$. Compactness gives the signs without changing any common zeros. The box intermediate value theorem gives a simultaneous solution.
+
+#### 4. Estimates for the family
+
+The following verification of the metric bound uses only elementary one-variable estimates. Define
+$$
+ Q=1/V,\qquad T=\sqrt{2R},\qquad \tau=a/R.
+$$
+We claim
+$$
+ \begin{array}{ll}
+ Q\le1+\sqrt{2/R}\,G & (0<a\le 2/5),\\[2mm]
+ Q\le\max(1+TG,TDG)& (a\ge 2/5).
+ \end{array}
+ \tag{4}
+$$
+For $V=v$ the first estimate and the radial bound of (1) give $L^2/R\ge(1-v)^2/2\ge2\rho^2$. For the second, the term $1+TG$ gives $L^2/R\ge(1-v)^2/(2R^2)\ge2\rho^2$, and $TDG$ gives $L^2/R\ge M^2/2\ge2\rho^2$.
+
+##### Two upper bounds
+
+From $|f(\beta)-V|=L$ we obtain
+$$
+ Q\le e^{a\beta}\left(\cos\beta+\sqrt{G^2-\sin^2\beta}\right)
+ \le\Phi(G):=e^{ab}\left(\cos b+\sqrt{G^2-\sin^2 b}\right),
+ \quad b=\arcsin(\min(\tau G,1/R)).
+ \tag{5}
+$$
+The second bound maximizes over $0\le\beta\le\delta$. The logarithmic derivative in the interior is $a-\sin\beta/\sqrt{G^2-\sin^2\beta}$. For $G\le1/a$, $b=\arcsin(\tau G)$ and $\Phi'=Re^{ab}$ is increasing and convex. Moreover $\Phi(G)/G$ decreases for all $G$. On the first branch,
+$$
+ G\Phi'-\Phi=e^{ab}(a^2G/R-\cos b)\le0 ,
+$$
+and for $G\ge 1/a$, $b=\delta$ and the same expression is $D(\sin^2\delta/\sqrt{G^2-\sin^2\delta}-\cos\delta)\le0$.
+
+The second bound uses (2) to give
+$$
+ Q\le J(G):=\sqrt{(1+G)/(1-G)}\qquad (G<1).
+ \tag{6}
+$$
+Indeed $G\,g(\psi)=|f(\psi)-f(\gamma)|\ge e^{-a\psi}-e^{-a\gamma}$. Since $g(\psi)=VGe^{a\beta}$ and $e^{-a\gamma}\ge1-G$, we get
+$$
+ V G^2 e^{a\beta}\ge (1-G)(e^{2a\beta}-1).
+$$
+By the triangle inequality $G\le g(\psi)+Gg(\psi)$, so $e^{a\beta}\ge Q/(1+G)$. Divide the preceding inequality by $e^{a\beta}$ and use the monotonicity of $x-1/x$. This gives
+$$
+ \frac{G^2}{Q(1-G)}\ge
+ \frac{Q}{1+G}-\frac{1+G}{Q},
+$$
+which is precisely (6).
+
+##### Proof of (4) for $a\le7/8$
+
+All decimal constants below are terminating rational bounds. A reproducible elementary verification of the numerical margins is given at the end.
+
+For $a\le 2/5$ use $0<G\le2$, convexity of $\Phi$ on $[0,2]$, and $\Phi(0)=1$. At $G=2$ the expression is increasing in $a$ because the maximizing angle is interior. At $a=2/5$ one has $\Phi(2)<3.55<1+2\sqrt{2/R}$. This proves the first line.
+
+For $2/5\le a\le7/8$ put $G_*=1/(T(D-1))$. It suffices to check $\Phi(G_*)\le 1+TG_*=TDG_*$ with $aG_*\le1$. Convexity handles smaller $G$ and the decrease of $\Phi(G)/G$ handles larger $G$. Since $\Phi'$ is convex, the trapezoidal bound gives
+$$
+ \frac{\Phi(G_*)-1}{G_*}\le\frac{R}{2}\left(1+e^{a\arcsin(\tau G_*)}\right).
+$$
+The following inequalities ensure the right side is at most $T$.
+
+* For $2/5\le a\le7/10$ use $\delta>0.96$, $a\delta>0.47$, $1.077<R<1.221$. Thus
+$$
+ \tau G_*\le\frac{1}{\sqrt2 R^{3/2}\delta(1+a\delta/2)}<0.54,
+ \qquad \arcsin(\tau G_*)<0.58.
+$$
+Hence $aG_*=R\tau G_*<1$, and $e^{a\arcsin(\tau G_*)}<1.51<2\sqrt{2/R}-1$.
+* For $7/10\le a\le7/8$, $a\delta\ge0.672>2/3$, since $a\delta$ increases. Thus $R^{3/2}\delta$ increases by differentiation and is at least $1.22^{3/2}(0.96)$. Keeping the next exponential term gives
+$$
+ \tau G_*\le\frac{1}{\sqrt2 R^{3/2}\delta(1+a\delta/2+(a\delta)^2/6)}<0.39 .
+$$
+Now $R<1.33$, so again $aG_*<1$, and $\arcsin(\tau G_*)<0.405$ gives $e^{a\arcsin(\tau G_*)}<1.43<2\sqrt{2/R}-1$.
+
+##### Proof of (4) for $a\ge7/8$
+
+Here $T>1.63$, and $TD$ is increasing. Bound (6) handles $G\le 0.55$, because $J$ is convex, $J(0)=1$ and $J(0.55)<1+1.63(0.55)$. Use the following cutoffs $g$.
+
+| Range of $a$ | $g$ | Lower bound for $TD$ | Upper bound for $\max(J(0.55)/0.55,J(g)/g)$ |
+|---|---:|---:|---:|
+| $[7/8,1]$ | $0.70$ | $3.43$ | $3.41$ |
+| $[1,\sqrt3]$ | $0.78$ | $3.68$ | $3.66$ |
+| $[\sqrt3,\infty)$ | $0.89$ | $4.94$ | $4.66$ |
+
+By convexity of $J$ this gives $Q\le TDG$ for $0.55\le G\le g$. For the remaining $G\ge g$ it suffices to prove $\Phi(g)/(gD)\le T$ by the monotonicity in (5).
+
+If $ag\le1$, the expression to bound is
+$$
+ e^{-a(\delta-b)}\left(\frac{\cos b}{g}+\frac1R\right),\qquad b=\arcsin(ag/R).
+$$
+Both $\delta-b$ and the factor in parentheses decrease with $a$. For $g=0.70$ and $7/8\le a\le1$, the gap exceeds $0.26$ and the factor is less than $2.03$, so the product is less than $1.63$. For $g=0.78$ and $1\le a\le1.15$, the gap exceeds $0.08$ and the factor is less than $1.78$, so the product is less than $1.68<T$. For $1.15\le a\le1/g$ the factor alone is less than $1.70<T$.
+
+If $ag\ge1$, the expression is
+$$
+ \frac{a}{Rg}+\sqrt{1-\frac{1}{(Rg)^2}} .
+$$
+For $a\le\sqrt3$ this is at most $R\le T$ by Cauchy–Schwarz applied to $(a,1)$ and the unit vector with first component $1/(Rg)$. For $a\ge\sqrt3$ use $g=0.89$. When $2\le R\le5/2$, both $a/R$ and the square root are at most $\sqrt{1-(2/5)^2}$, giving a sum less than $2\le T$. For $R\ge5/2$ use $1/g+1<\sqrt5\le T$.
+
+This proves (4) and the theorem.
+
+##### Checking the numerical margins
+
+All comparisons above involve only elementary functions at specified endpoints. To verify them with rational operations, isolate each positive square root between consecutive multiples of $10^{-8}$ by squaring. An angle comparison for $\arcsin$ or $\arctan$ can be checked by moving the sine or tangent to the rational side, including the addition formulas in the two comparisons involving $\delta-b$. For $\delta$ at $7/8,1,\sqrt3$ the respective lower bounds $0.8519,0.7853,0.5235$ suffice in the table. For the bound on $\Phi(2)$ at $a=2/5$ use $b<0.84$. Evaluate sine, cosine and exponential at rational arguments in $[0,1.6]$ through degree 18 with absolute remainder at most $5(1.6)^{19}/19!< 4\cdot10^{-13}$.
+
+<a id="s-r-05" name="s-r-05"></a>
+
+### 5. Where the spiral constructions stop
+
+In §3 the construction either places three vertices on the circular connector or uses a chord whose midpoint is fixed by the two equal-radius arm contacts. In §4 equality of the two parallel chord vectors follows from the multiplicative identity $f(x+y)=f(x)f(y)$. The position of the connector also enters the estimate on the disk. Arbitrary straight connectors, variable winding rates and general decay laws need separate arguments. None is a consequence of infinite winding alone.
+
+An arbitrary joining path imposes much less geometry than either connector here. For instance, an arbitrarily small replacement of an exposed arc of a polygon can carry two logarithmic arms with a common pole, while the rest of the original boundary serves as the joining path. To see this, choose an open subsegment of a single edge, use it as the diameter of a small disk meeting the polygon only along that edge, and take two antipodal starting points on its rim. Use equal-rate logarithmic arms with phases differing by $\pi$ inside this disk. The altered curve is simple, contains any fixed smaller prescribed disk once the replacement disk is sufficiently small, and converges to the original polygon as the diameter tends to zero. The side containing the smaller disk is preserved by a homotopy of the replacement inside its small disk, or by winding.
+
+Consequently a uniform weak bound for all such arms with completely free connectors would give the same bound for every polygon, and then for every Jordan curve. The same reduction applies to the sharp constant. This explains why specifying the connector matters.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-s)
+
+---
+
+<a id="ch-s" name="ch-s"></a>
+
+## S. Positive area near a Jordan loop with one omitted position
+
+<details>
+<summary>Sections in chapter S</summary>
+
+- [1. The odd count at an interior point](#s-s-01)
+- [2. Cutting the rhombus family at small size](#s-s-02)
+- [3. Both ends have the same first passages](#s-s-03)
+- [4. From Hausdorff approximation by paths](#s-s-04)
+
+</details>
+
+A positive-area rhombus in a limit set need not come from rhombi on the approximating curves. Here an odd count survives even when the approximating path backtracks and a small arc of the reference loop is unavailable. No smoothness or bounded turning is needed. The constant can depend on the entire reference loop.
+
+Let $S=\mathbb R/\mathbb Z$ and let $\gamma:S\to\mathbb R^2$ be a positively oriented Jordan parametrization. Use four distinct points in geometric cyclic order $A,B,P,C$ with
+$$
+ A+P=B+C,\qquad (P-A)\cdot(C-B)=0.
+$$
+Write $L=|B-A|=|C-A|$ for their common side. No containment of the sides or the rhombus is required.
+
+**Theorem.** Take continuous maps $z_i:S\to\mathbb R^2$, not necessarily embeddings, and $\lambda_i:S\to S$ of odd degree. Suppose
+$$
+ \sup_t |z_i(t)-\gamma(\lambda_i(t))|\longrightarrow0 .
+$$
+Let $E_i$ be sets containing all $z_i(t)$ for which $\operatorname{dist}_S(\lambda_i(t),0)>\eta_i$, where $\eta_i\to0$. Then the supremum of the areas of rhombi in $E_i$ has strictly positive lower limit. One may require the four witnessing parameters to have their $\lambda_i$ values in the same cyclic order as the geometric rhombus.
+
+Two consequences follow.
+
+* Every Jordan curve inscribes a rhombus avoiding a prescribed point. The conclusion also holds with some open arc about that point omitted.
+* If compact connected curves $\Gamma_i$ converge in Hausdorff distance to a Jordan curve, the supremum of their rhombus areas has strictly positive lower limit. It suffices that there are **paths** in the sets converging in Hausdorff distance to the Jordan curve. There is no hypothesis on the other parts of the sets or on backtracking along the paths.
+
+The term seam below refers to the omitted portion of the parameter circle around $0$.
+
+<a id="s-s-01" name="s-s-01"></a>
+
+### 1. The odd count at an interior point
+
+Choose $O$ in the bounded complementary component of $\gamma$. For a loop of positions $z$ and a parameter map $\lambda$, take ordered quadruples of parameters such that their $\lambda$ values occur in the strict cyclic order $A,B,P,C$. Impose the three scalar rhombus equations and positive geometric orientation. On the four labelled parameters add the equation $O\in(A,P)$, a collinearity equation with an open between condition. Identify labels by the simultaneous swap $A\leftrightarrow P$, $B\leftrightarrow C$. For $z$ sufficiently close to $\gamma\circ\lambda$, the degree of this test modulo two is one, provided $\deg\lambda$ is odd.
+
+Here and below a degree of this regularizable test means the parity of transverse zeros, locally in charts of the free quotient. A change of representatives changes the equations by invertible linear signs or factors and has no effect modulo two. Equivalently one can use the mod-two zero count of a section of the associated vector bundle. Homotopy invariance follows by a small transverse perturbation on a compact isolating neighborhood, whose zero set is a compact one-manifold with the two end counts as boundary.
+
+For compactness observe that the incidence imposes a uniform positive lower bound on $L$, since the two ends of the diagonal through $O$ stay bounded away from $O$. In the limit on the Jordan curve, any collision of position values is a collision of the corresponding parameter images. Opposite vertices coinciding in the closure of cyclic order force an intervening vertex to coincide as well, so the common side length vanishes. Adjacent collisions give this directly. Thus all four contacts are separated, and order, orientation and the incidence test are protected. This argument by compactness applies uniformly in $\lambda$, including a homotopy of $\lambda$, whenever the position error tends to zero.
+
+First move $z$ to $\gamma\circ\lambda$. Homotope $\lambda$ to $t\mapsto dt$ with $d=\deg\lambda$, carrying the positions with it. Deform $\gamma$ through Jordan curves enclosing $O$ to a circle with center slightly different from $O$. For example use the Riemann circles $O+(f(rw)-O)/r$ with $f(0)=O$, $|w|=1$, from $r=1$ to $0$, using the continuous Jordan extension and the derivative at zero. Adjust the parametrization by an orientation-preserving homeomorphism. On the displaced circle the only rhombi are squares. Precisely one square has a diagonal through $O$. The zero is regular since the opposite pairs on a circle force the common midpoint to be the circle center, perpendicularity fixes the other direction, and the collinearity with $O$ is transverse under rotation. Each representative lifts in $|d|^4$ ways, odd. This proves the count.
+
+<a id="s-s-02" name="s-s-02"></a>
+
+### 2. Cutting the rhombus family at small size
+
+Suppose for contradiction that the area suprema tend to zero along a subsequence. Fix temporarily a small threshold $\tau>0$. At every solution with $L\ge\tau$, the four $\lambda_i$ values have a uniform positive separation and the areas have a uniform positive lower bound for all sufficiently large $i$. Otherwise compactness of the four parameter images gives a collision in a nonzero rhombus on $\gamma$ as in Section 1. Hence every such solution must have exactly one parameter image in the seam. There is a slightly enlarged open seam with radius tending to zero, containing that parameter and missing all other parameter images by a strict margin.
+
+These conclusions, with the enlarged seam and size threshold, persist under sufficiently small perturbations for each such $i$. More explicitly, first use the compactness argument at size $\tau/2$, then use the strict margin between the actual seam and the enlarged seam. By choosing a diagonal subsequence we may let $\tau=\tau_i\downarrow0$ as slowly as necessary. Perturb $z_i$ by a uniformly vanishing amount to a smooth generic map. For $L\ge\tau_i$ the positively oriented rhombi in the stated cyclic order, modulo rotation of the four labels, form a compact one-manifold cut transversely at $L=\tau_i$. The threshold may be changed slightly within the margin just described. Incidences of either diagonal with $O$ are transverse and not simultaneous. These regularity choices follow by independent perturbations of positions at the four distinct parameters. On the nondegenerate geometric rhombus manifold the midpoint, frame and two half-lengths are free coordinates, so the additional sections are regular there. Finite local perturbations and Sard's theorem suffice on the compact test sets. A continuous $\lambda_i$ only specifies the open order region and need not be differentiated.
+
+Now **name the seam vertex $A$** on this one-manifold, naming the other three in order. This is a continuous labelling. The sum modulo two of all incidences of $O$ with $AP$ and $BC$ is one by Section 1, since either diagonal may be the distinguished diagonal and the size cutoff misses all such incidences.
+
+For two vertices $X,Y$ away from an incidence let $K_{XY}$ be the winding about $O$ obtained by joining $X$ to $\gamma(\lambda_X)$ by a short segment, following the positive parameter arc to $\gamma(\lambda_Y)$, returning by a short segment to $Y$, then closing by $YX$. Here and below $\lambda_X$ means the parameter image of $X$. Only the closing segment can hit $O$. Each incidence changes $K_{AP}+K_{BC}$ by one modulo two. Circle components contribute zero and there must be an interval component with distinct endpoint parities. This interval reaches a fixed positive side length independent of $i$, since it contains an incidence.
+
+<a id="s-s-03" name="s-s-03"></a>
+
+### 3. Both ends have the same first passages
+
+Write $Q=\gamma(0)$. At the two ends of this interval $L=\tau_i$, and all positions tend to $Q$. Lift the three positive gaps of parameter images from the seam vertex to numbers
+$$
+                    0<u_B<u_P<u_C<1 .
+$$
+At either end each gap is close to 0 or 1. Call these alternatives $+$ and $-$ respectively. For a fixed sufficiently small $r>0$, follow the interval from each end up to the **first** time $L=r$. On both portions all three gaps stay in $(0,1/8)\cup(7/8,1)$, by uniform closeness, injectivity of $\gamma$, the seam condition and $|X-A|\le 2L$. In particular the three signs cannot change.
+
+For $0\le d\le1/8$ put
+$$
+ g_\pm(d)=|\gamma(\pm d)-Q|,\qquad
+ s_\pm(r)=\min\{d:g_\pm(d)=r\}.
+$$
+Choose $r$ as above, below both terminal values and a continuity value of both monotone first-passage functions $s_\pm$. Such choices exist arbitrarily close to zero. On the two portions, for $X=B,C$ write $d_X=\min(u_X,1-u_X)$. Uniformly,
+$$
+                  |g_{\operatorname{sign}(X)}(d_X)-L|=o(1).
+$$
+This uses the equality $|B-A|=|C-A|=L$. Along any subsequence with fixed signs, at the first visit to $L=r$ we have
+$$
+                 d_X\longrightarrow s_{\operatorname{sign}(X)}(r).
+$$
+Indeed $d_X$ starts at $o(1)$, and at that visit $g_\pm(d_X)\to r$. No earlier value of $g_\pm(d_X)$ could have exceeded $r+o(1)$. By continuity along the interval, for any small $\epsilon>0$ the terminal $d_X$ lies between $s_\pm(r-\epsilon)$ and $s_\pm(r+\epsilon)$ for large $i$. This proves the claim.
+
+The signs of $B,C$ cannot agree. If they did, they would limit to the identical contact at $L=r$, contrary to the positive-size separation argument. Their order now forces $B$ positive and $C$ negative at both ends. Thus at both first visits their limiting positions are exactly
+$$
+              B_*=\gamma(s_+(r)),\qquad C_*=\gamma(-s_-(r)).
+$$
+In particular $P=B+C-A$ has the **same** limiting position $P_*=B_*+C_*-Q$ at the two visits. It is distinct from $Q$ by positive-size separation. Injectivity of $\gamma$ gives the same limiting parameter, so the sign of $P$ is the same as well.
+
+Returning to the two small ends, $K_{BC}$ is one at each. The short joining and closing segments are near $Q$ and the parameter arc includes the complement of a small neighborhood of zero. Likewise $K_{AP}$ is zero for sign $+$ of $P$ and one for sign $-$. The endpoint parities therefore agree, contradicting Section 2. This proves the theorem.
+
+<a id="s-s-04" name="s-s-04"></a>
+
+### 4. From Hausdorff approximation by paths
+
+Take a fixed annular collar of $\gamma$ supplied, for example, by a plane homeomorphism carrying the unit circle to $\gamma$. Use the angular coordinate in the collar. A path whose image converges to the entire Jordan loop lies uniformly close to $\gamma$ at its projected parameters. Its angular image becomes dense in the circle. The range of a real angular lift is an interval of length at least $1-o(1)$ in turns. Take a subpath between first passages of levels differing by $1-o(1)$, and close the missing angular interval by an additional path close to $\gamma$ there. One can use short connectors and the intervening arc of $\gamma$. The resulting maps have degree one in angle and only the added part requires a seam. By subsequencing, seam centers converge, so a vanishing enlargement and a fixed shift of the parametrization put the seam at zero. Section 3 applies.
+
+This argument permits extra angular reversals of the path. The cyclic order used for the count is that of its projected angles, not necessarily its original traversal order. No cyclic requirement is needed for the four points in the problem.
+
+
+The same compactness argument extends the second consequence from paths to compact connected sets. For each compact connected set take an arbitrarily fine finite net, connect it by polygonal paths in an arbitrarily small neighborhood using chain connectedness, and traverse their union. The area supremum on these approximations has upper limit at most the supremum on the given set, since a positive limiting area gives four distinct limiting vertices there. Thus for each $i$ we can choose one path with Hausdorff error at most $1/i$ and area supremum at most that for the $i$th compact set plus $1/i$.
+
+**Why there is only one omitted position.** The same missing vertex can be named throughout each portion of the cut family. With two disjoint omitted arcs this naming can fail when a rhombus uses both. A rule for the extra label changes is necessary before repeating the argument with several arcs. [Chapter X](#ch-x) treats a different setting in which a graph lift makes one omitted position sufficient.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-t)
+
+---
+
+<a id="ch-t" name="ch-t"></a>
+
+## T. One hidden arc has large width in every direction
+
+<details>
+<summary>Sections in chapter T</summary>
+
+- [1. The marked incidence and the choice of endpoint](#s-t-01)
+- [2. From a winding difference to a short interior crosscut](#s-t-02)
+- [3. Simultaneous harmonic measure of all hidden points](#s-t-03)
+- [4. A single interval of odd winding](#s-t-04)
+- [5. Width and a separating set in the limit](#s-t-05)
+- [6. Why this does not justify deleting the arc](#s-t-06)
+
+</details>
+
+Suppose a sequence of boundaries encloses the unit disk while the maximum area of a boundary rhombus tends to zero. The long and short diagonals in [Chapter L](#ch-l) must then separate two widely spaced visits to a small set. This chapter locates a *single* arc behind short interior crosscuts. In smooth generic approximations that arc has harmonic measure tending to zero, but its width in **every** direction is at least $2/3-o(1)$. The crosscut witnessing this property may change along the arc.
+
+<a id="s-t-01" name="s-t-01"></a>
+
+### 1. The marked incidence and the choice of endpoint
+
+First work with a generic smooth positive boundary $\Gamma=\partial\Omega$ strictly enclosing the closed unit disk centered at $O=0$. Write $A_{\max}$ for the area supremum and take regular levels satisfying
+$$
+  0<2b<d<s<1/4,\qquad d+2b<s,\qquad A_{\max}<2sb .
+  \tag{1}
+$$
+Use cyclically ordered, positively oriented boundary rhombi
+$$
+ A=m-he,\quad P=m+he,\quad B=m-qn,\quad C=m+qn,\qquad
+ n=Je,\qquad h\ge s,\quad q>0 .
+$$
+Every such hit has $q<b$. Use the **marks** from [Chapter D](#ch-d). Each of the four positive side arcs, closed by the returning side, has winding zero about both other vertices. The winding of the positive arc $X$ to $Y$, closed by $YX$, is denoted by $K_{XY}$. At a boundary test $Z$ away from $[X,Y]$ take the interior value. One can compute it by $1-K_{YX}(Z)$ if $Z$ belongs to the arc of the first index. With these conventions
+$$
+                 K_{BC}(A)=0,\qquad K_{BC}(P)=1.                 \tag{2}
+$$
+For the first equality replace the arcs $BP,PC$ by the two sides, using the marks. The triangle $BPC$ misses $A$ and has zero winding there. For the other equality use the complementary arc and the triangle $CAB$ at $P$.
+
+Require in addition that $K_{BC}(O)$ be even. This is defined since a segment of length below $2$ between boundary points misses $O$. In each orbit under the simultaneous reversal of both diagonals exactly one representative has this parity, because the two indices sum to one. We call $P$ the selected endpoint.
+
+The count modulo two with $O\in(A,P)$ is one. Indeed, before selecting the parity use the quotient incidence in [S §1](#s-s-01) with the identity parameter map. Along the Jordan isotopy the side marks cannot change, since neither of the remaining vertices of a strictly convex quadrilateral can touch the given side. The single model square is marked. The cutoff $h\ge s$ can be imposed at the original curve because every such incidence has $h>1$. At this stage simultaneous reversal selects the even label uniquely. This proof uses the odd count in the quotient before making the choice of representative.
+
+<a id="s-t-02" name="s-t-02"></a>
+
+### 2. From a winding difference to a short interior crosscut
+
+Let $H=H_{2b,d}$ consist of the boundary points cut off from $O$ by an interior crosscut of length at most $2b$, at distance greater than $d$ from the crosscut. Only open straight crosscuts are used. This set is open on the boundary. If a short segment between two boundary points has distinct inward winding values at $O$ and a boundary point $Q$ of distance greater than $d$ from the segment, then $Q\in H$. For a smooth generic placement, subdivide at the intervening boundary crossings. The index differences add since extra complete boundary circuits make the same contribution at both tests. The exterior subsegments cannot account for the difference, so at least one actual interior gap separates $O$ and $Q$. In the nontransverse case join sufficiently close boundary crossings using a small boundary arc, whose loop about both tests is zero. A finite subdivision by such pairs and the finitely many long gaps gives the same argument. In particular (2) gives
+$$
+ K_{BC}(O)\equiv0\pmod2\quad\Longrightarrow\quad P\in H .
+$$
+
+A **mouth interval** here is the positive open boundary arc cut off by some crosscut as above with both ends outside $H$. Every component of $H$ is contained in a mouth interval. In fact, start with a witness cut for one point. If an endpoint is in $H$, a cut witnessing that fact lies at distance greater than $d-2b$ from the first cut, and cuts off the entire first cut. Its interval strictly contains the closure of the first interval. Infinite repetition is impossible, since the nested endpoints on the parameter circle converge and successive cuts stay separated. The last interval contains the component since neither of its endpoints lies in $H$.
+
+For clarity in the subdivision argument, a subsegment inside the domain with endpoints on the boundary is a crosscut. The loop formed with its corresponding boundary arc has different interior values at two tests only if they are on opposite sides of the cut. An exterior subsegment gives the same value at both tests by an interior connecting path. At an accumulation of boundary intersections one can use uniform continuity of the inverse Jordan parametrization to replace short subsegments with nearby short-diameter arcs. The tests stay a positive distance from this replacement. Thus accumulation points do not create a separate contribution.
+
+Let $\nu(I)$ be the parity from §1 restricted to $P\in I$, for a component of $H$ or for a mouth interval. By (2) the selected point is in $H$. Hence no labelled solution can exit through an endpoint of $I$. In particular, some **component** $I$ of $H$ has $\nu(I)=1$. A larger mouth interval containing this component can also contain other components. Its parity is their sum and need not equal one.
+
+<a id="s-t-03" name="s-t-03"></a>
+
+### 3. Simultaneous harmonic measure of all hidden points
+
+Let $\mu=\omega_\Omega(O,\cdot)$ denote the interior harmonic measure. There is a universal constant $C$ such that
+$$
+                    \mu(H)\le C\sqrt{2b/d}.                  \tag{3}
+$$
+The number and total length of the potential crosscuts play no part.
+
+To prove this, stop Brownian motion from $O$ at its first distance $\delta=2b$ from $\Gamma$, at time $T$, and then at its first boundary hit, at time $\tau$. Every short crosscut is in the closed $\delta$-neighborhood of $\Gamma$. If the endpoint at time $\tau$ is in $H$, the path must have met an associated crosscut after first entering that neighborhood. The displacement from the position at $T$ must therefore have reached at least $d/2$ between $T$ and $\tau$.
+
+For $\delta\ge d/6$ enlarge the absolute constant. Otherwise take a closest boundary point $Z$ to the position at $T$. The connected curve $\Gamma$ runs from $Z$ to distance $d/3$ from $Z$, since its diameter is at least two. A displacement of $d/2$ requires reaching this circle. The strong Markov property and the classical planar Beurling estimate, rescaled in this circle, give an upper bound $C\sqrt{\delta/d}$ for reaching it without hitting the curve. This proves (3). The continuous estimate used here is recalled by [Lawler and Limic, *The Beurling estimate for a class of random walks*](https://arxiv.org/abs/math/0403309).
+
+The analogous exterior statement uses exterior harmonic measure from infinity. The two measures are different. No common set of large mass on both sides follows from estimates for the two measures separately.
+
+<a id="s-t-04" name="s-t-04"></a>
+
+### 4. A single interval of odd winding
+
+Take the component $I$ of odd parity in §2. Assume the right side of (3) is less than one so that $I$ is a proper boundary arc. The marked family with $h\ge s$, the even label and $P\in I$ is a compact regularized one-manifold with ends at $h=s$. Compactness follows from cyclic noncollapse at positive side length on a fixed embedded curve. The marks and the choice of component are locally constant at its members. One may work with generic smooth embeddings for which the family and incidences themselves are transverse, by the independent contact perturbations in [S §2](#s-s-02).
+
+A circle component has even incidence count. Indeed the incidence parity of the swept segment $AP$ is the sum of the two endpoint winding parities about $O$, by taking the boundary of the sweeping cylinder. The two parameters on the Jordan circle stay distinct, so their maps have equal degree. Consequently some interval component has an odd incidence count and both its ends have $h=s$.
+
+Put $\delta=2b$. For every placement of this interval, the positional midpoint $m$ is within $d+\delta$ of two points of $\overline I$, one in each direction from $P$ along the arc. In particular the two points differ from $P$ when $d+\delta<s$.
+
+Indeed, take the actual separating gap $J\subset[B,C]$ above. The arc of the pocket bounded by $J$ contains $P$. Travel from $P$ towards each end of that arc, stopping at the endpoint of $J$ or at the first exit from $I$, whichever comes first. In the latter case the exit point is not hidden. If it is on the open pocket arc, its distance from $J$ is therefore at most $d$. The same bound is immediate at the ends of $J$. All points of $J$ lie within $q$ of $m$. This proves the assertion, including when the witness gap changes from placement to placement. No continuous selection of the two stopping points has been used.
+
+Thus $P\in I$ and
+$$
+        \operatorname{dist}\big(A,\, 2\overline I-\overline I\big)
+                                     \le 2(d+\delta) ,
+ \qquad
+        2\overline I-\overline I=\{2u-v:u,v\in\overline I\}.
+$$
+Here the same point $u$ is used twice in the dilation $2u$.
+
+<a id="s-t-05" name="s-t-05"></a>
+
+### 5. Width and a separating set in the limit
+
+Take the closed walk $Z$ following the $A$ path, joining to $P$ at the terminal end, following the $P$ path backward, and joining back to the initial $A$. The two extra segments have lengths $2s$. Sweeping the segment $AP$ gives its odd winding about $O$. It stays within $2s$ of $\Gamma$, and within $\eta=\max\{2s,2(d+\delta)\}$ of $2\overline I-\overline I$, since both end segments have a $P$ endpoint. In every direction $u$ the scalar projection of $Z$ must therefore contain both a value at least $1-2s$ and one at most $-(1-2s)$. This follows by intersecting the two rays from $O$ with a walk winding oddly and missing the open disk of radius $1-2s$.
+
+Write $\ell=\inf_{z\in I}u\cdot z$, $r_*=\sup_{z\in I}u\cdot z$. Then
+$$
+               2r_*-\ell\ge 1-2s-\eta,\qquad
+               2\ell-r_*\le -1+2s+\eta .
+$$
+In particular the **same** hidden arc $I$ satisfies
+$$
+             \operatorname{width}_u(I)\ge
+                      \frac{2-4s-2\eta}{3}
+                       \qquad\text{for all unit }u .
+$$
+
+Take a collapsing sequence with $s\to0$, $d=s/3$, $\delta/d\to0$ and $A_{\max}<s\delta$. The shape conclusions apply to arbitrary Jordan curves by smooth generic approximation at each index, with area and containment margins by compactness. They assert existence of the indicated subarcs and their limits on the approximations. With uniform approximation of parametrizations one can transfer the subarcs back to the original curves with vanishing positional errors. No harmonic-measure comparison of the two curves is needed for that positional conclusion.
+
+If the curves are uniformly bounded, pass to Hausdorff limits $G,T,W$ of the walk images $\Gamma$, the closed hidden subarcs $\overline I$, and $Z$. Then $T\subset G$ is a continuum of width at least $2/3$ in every direction, and
+$$
+                        W\subset G\cap(2T-T).
+$$
+Moreover $W$ separates the entire component of $\mathbb R^2\setminus G$ containing the disk from infinity. Indeed any path from $O$ to a sufficiently distant point avoiding $W$ would miss $Z$ at all sufficiently large indices, contradicting the odd winding. The same holds from any other point of that component by connecting it to $O$ first. This proves a single-arc obstruction with a strong requirement on its reflected positions, including when the limiting boundary is not locally connected.
+
+The estimate does not by itself exclude a single hidden arc whose limit has large width or whose limiting image surrounds the disk many times.
+
+For example, after strict dilation and generic approximation take $s$ close to $A_{\max}^{1/4}$, $d=s/3$ and $b=s^2$, so $\delta=2b$. Condition (1) holds eventually. Formula (3) tends to zero while the width bound tends to $2/3$.
+
+<a id="s-t-06" name="s-t-06"></a>
+
+### 6. Why this does not justify deleting the arc
+
+The estimate locates the parameter of $P$ in one component, while the midpoint can approach different points of that component. Even if one closes a larger mouth interval with a single short segment, new solutions can put vertices on the closing segment. The original odd count alone does not tell which of these solutions correspond to members of the deleted class. [Chapter U](#ch-u) records two different ways to track such changes and specifies the residual test.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-u)
+
+---
+
+<a id="ch-u" name="ch-u"></a>
+
+## U. Freezing a contact and accounting for a cut
+
+<details>
+<summary>Sections in chapter U</summary>
+
+- [1. Freezing in the marked problem](#s-u-01)
+- [2. Two accessible mouth intervals cannot both carry odd parity](#s-u-02)
+- [3. Unrestricted order and exact intersection labels](#s-u-03)
+- [4. Cancellation on exterior intervals](#s-u-04)
+- [5. A potential on the pair cylinder](#s-u-05)
+- [6. Moving one endpoint across the removed chamber](#s-u-06)
+- [7. The residual family and its limitation](#s-u-07)
+
+</details>
+
+This chapter tests whether the odd count in [Chapter T](#ch-t) survives replacement of a long excursion by the short segment that closes it. Two choices of labels give different information. The marked count keeps cyclic order and individual side windings. The unrestricted count uses intersections of paths in the domain and allows a vertex to move into the interior. The two total counts are odd. Their distributions among individual hidden arcs have not been identified.
+
+<a id="s-u-01" name="s-u-01"></a>
+
+### 1. Freezing in the marked problem
+
+Keep the notation and hypotheses of [T §1](#s-t-01). Write $n=Je$ and $B(q)=m-qn$, $C(q)=m+qn$. For the placements in this section and the next, insist on the marks, cyclic boundary order, $K_{BC}(O)$ even and $h\ge s$.
+
+For a fixed pair $A,P$ with $h\ge s$, put $B_0=m-bn$ and $C_0=m+bn$. They cannot both be on $\Gamma$, since the corresponding rhombus would have area $2hb>A_{\max}$. The two subsets of the ordered-pair annulus
+$$
+ \mathcal D=\{(A,P):B_0\in\Gamma,\ h\ge s\},\qquad
+ \mathcal D^{\rm op}=\{(A,P):C_0\in\Gamma,\ h\ge s\}
+                                                               \tag{U1}
+$$
+are disjoint and are carried into each other by transposition.
+
+The frozen configurations have
+$$
+ B=B_0,\qquad C=m+t n,\qquad -b<t<b .
+$$
+Require all four points to be on $\Gamma$ with the same boundary order and side winding marks, and $K_{BC}(O)\equiv0\pmod2$. The polygon need not be convex. The index conclusions (2) of Chapter T and $P\in H$ still hold. Indeed $A$ and $P$ lie strictly to opposite sides of the line $BC$. The two triangles used to prove (2) of Chapter T remain disjoint from their respective tests even when the two upper edges are collinear. Throughout $-b<t\le b$ no vertex meets a nonincident side. At $t=0$ the straight angle is at $C$ with $C$ in the open segment $AP$.
+
+Take any test which cuts out finitely many true placements with $h>s$, such as $O\in(A,P)$ or a fixed $A$ under the restrictions below. Suppose no boundary exits are possible at $h=s$ or at the ends of the parameter intervals used. For the linear tests below we keep the same condition on $A,P$ during freezing. Use the compact triangular region
+$$
+ B=m-vn,\qquad C=m+t n,\qquad 0\le v\le b,\qquad -v\le t\le v . \tag{U1a}
+$$
+All hits obeying the order and marks retain (2) of Chapter T and $P\in H$. At $t=-v$, injectivity and cyclic order force the intervening $P$ or the complementary $A$ to coalesce with $B$, impossible for $h\ge s$. At the corner $v=t=b$ the area bound excludes a hit. Thus the count of the true hits $t=v$ equals the count of frozen hits $v=b$ modulo two. The same argument permits imposing $P\in I$ for any mouth interval since a label exit would violate $P\in H$. One can also impose a component of $H$.
+
+For clarity, the two equations on the ordered pair and the triangular variables are the signed distance evaluations of $B,C$ at zero. A test adds one more scalar equation in this four-dimensional space. The original side arcs and the marks are restrictions to relatively open and closed subsets of the simultaneous contact set. Generic regularity at the contacts follows by independent perturbations of the embedding near the four distinct parameters. For fixed $A$ one may use its boundary parameter as the prescribed scalar. For incidence through $O$ one may vary $O$ slightly. Equivalently the identity is the ordinary mod-two boundary-degree identity on the triangular region. It requires that the test have no additional boundary exits on this region, which is immediate for $O\in(A,P)$ since then $h>1$.
+
+<a id="s-u-02" name="s-u-02"></a>
+
+### 2. Two accessible mouth intervals cannot both carry odd parity
+
+Use $\nu(I)$ for the marked count defined in [T §2](#s-t-02), which by §1 agrees with the frozen count at $O\in(A,P)$.
+
+Call $X\in\Gamma$ *accessible on both sides away from* an interval $I$ at scale $2s$ if there are paths from $X$ to $O$ through $\Omega$ and from $X$ to infinity through the exterior staying at distance greater than $2s$ from $I$. Apart from $X$ the paths must be open-side paths.
+
+**Proposition.** Suppose $I,J$ are two mouth intervals with
+$$
+ \operatorname{dist}(\overline I,\overline J)>2s .
+$$
+Suppose there is a point of $J$ accessible on both sides away from $I$ and a point of $I$ accessible on both sides away from $J$, at this scale. Then $\nu(I)\nu(J)=0$ in the field of two elements.
+
+**Proof.** Work on the frozen contact set for $P\in I$. Its only possible ends are at $h=s$. At each such end $[A,P]$ lies in the closed $2s$-neighborhood of $I$. For any accessible $X\in J$ as in the proposition, we have at all these ends
+$$
+ K_{AP}(O)={\bf1}_{X\in(A,P)_\Gamma}.
+$$
+Indeed the chord misses both paths. The inward winding at $X$ therefore agrees with that at $O$ and the outward winding there is zero. Their difference is the indicator on the right by the positive boundary orientation. One may replace $X$ by an adjacent generic point since the two sides are constant locally at the finitely many ends.
+
+Along the frozen one-manifold the left side changes modulo two precisely at a transverse incidence $O\in(A,P)$ and the right side at $A=X$ since $P\in I$. The two counts consequently agree. Thus the fixed-$A$ degree over $P\in I$ is $\nu(I)$ throughout $\overline J$, by continuation since $h>s$ in this rectangle and both ends of $I$ lie outside $H$. In the opposite order, with $P\in J$, the fixed-$A$ degree on $\overline I$ is $\nu(J)$.
+
+If both bits are one, within $\overline J\times\overline I$ the frozen contact family has a connected set projecting onto $\overline J$ by the first coordinate, and the transpose of the other family has a connected set projecting onto $\overline I$ by the second coordinate. This follows by the usual clopen degree argument or by counting ends of the two one-manifolds. Two compact connected sets crossing a rectangle in the two directions meet, by planar separation. This contradicts (U1). $\square$
+
+This argument also works whenever the endpoint winding equality in the proof holds for some test point of each opposite interval. The two-sided paths are one sufficient condition. The conclusion allows several distinct folds with arbitrary geometry away from the markers.
+
+The accessibility hypotheses allow the two index computations to use opposite sides of the same boundary point. Closeness of the two ends of a mouth supplies neither path by itself.
+
+<a id="s-u-03" name="s-u-03"></a>
+
+### 3. Unrestricted order and exact intersection labels
+
+Drop the order and all side marks. Keep the strict disk containment, the scales (1) of Chapter T and the notation for the two diagonals. Condition (1) already gives $4b<s$. In this section a capital $H$ in the kite equations is a length. The hidden set plays no role in those equations.
+
+For an oriented segment $D=[B,C]$ with both endpoints on $\Gamma$ or exterior to $\Omega$, let $r_X(D)$ denote the **integer** signed intersection of a path $\eta_X$ from $O$ to $X$ in $\Omega$ with $D$. Here $X$ can be any boundary or interior point off $D$, all path points except a possible boundary endpoint are in $\Omega$, and $D$ must miss $O$. Crossings in direction $e$ against the segment directed by $n$ count positively. The value is independent of the path by simple connectivity. It is locally constant as long as the specified endpoint restrictions hold. The difference $r_P-r_A$, defined via a path from $A$ to $P$, makes sense even for $O\in D$.
+
+If $D=[B,C]$ has true endpoints, the sign convention gives $r_X(D)=K_{BC}(X)-K_{BC}(O)$. Along an interior path the only index change comes from crossing the returning chord $CB$. This also explains why a reversal of $D$ reverses these differences when the base point is unchanged.
+
+#### One sector carries the exact values $(r_A,r_P)=(0,1)$
+
+Count true contacts $A,P,B(q),C(q)$, $q>0$, with $O\in(A,P)$. At these contacts $h>1$ and $q<b$. The mod-two count with $(r_A,r_P)=(0,1)$ and $O\in(A,m)$ is one. More generally the count with $r_P-r_A=1$ and $r_A$ even is one in this sector and zero in the opposite sector $O\in(m,P)$.
+
+Here are details of the centered comparison. Begin with $A=-he$, $P=H e$, $B=-qn$, $C=qn$ and arbitrary $h,H>0$. In place of $O$ use the base point $-\kappa e$ for the two intersections, with $\kappa$ positive and strictly smaller than the distance to the curve. Swapping $A,P$ and $B,C$ also reverses $e$, and changes the ordered pair of integers to
+$$
+ (1-r_P,1-r_A).
+$$
+Indeed, the new basepoint is on the other side of the segment, and the segment reverses. In particular the value $(0,1)$ is invariant. On the class $r_P-r_A=1$ this sends $r_A$ to $-r_A$, preserving its parity.
+
+On quotienting by this free involution the centered count with $(r_A,r_P)=(0,1)$ is one. On the class $r_P-r_A=1$ the even $r_A$ count is one and the odd count zero. To see this, deform through Jordan embeddings enclosing $O$ to a slightly off-center circle, using the argument in [S §1](#s-s-01). The four points are uniformly separated and $\kappa$ may be chosen small throughout the compact deformation. The two labels remain invariant on the solution manifold up to the indicated involution. The circle has one transverse quotient solution, with values $(0,1)$ in either labeling. On the initial curve $h=H$ is impossible, as this would be a rhombus with both half-diagonals above one. Thus one may count representatives $h<H$.
+
+Now let $m=xe$ with $0\le x<h$, and continue the system
+$$
+ A=m-he,\quad P=m+He,\quad B=m-qn,\quad C=m+qn,\quad H\ge h.
+$$
+Keep the same basepoint $-\kappa e$. At $x>0$ the segment misses the basepoint as well as $O$, and the two choices define the same integers. All variables stay bounded, with $h-x>1$. At a limiting $q=0$ the segment shrinks to a point on $\Gamma$ away from $A,P$ and the basepoint. Both intersections must be zero there, because one can use two interior paths compactly avoiding a neighborhood of that point, with small endpoint adjustments by local Jordan charts. This excludes escape in each selected class. The boundary at $H=h$ gives the asserted first count. For the opposite sector reverse the labels of the true rhombus to make $O\in(A,m)$. With $O$ fixed the label pair becomes $(-r_P,-r_A)$, reversing the parity of $r_A$ on the class $r_P-r_A=1$. Thus the count with $r_A$ even in the second sector is zero. This does not determine the separate parity for $r_A=0$ alone in the second sector.
+
+For the **total** true incidence, disregard which side of $m$ contains $O$. Use the quotient test on genuine rhombi with $O\in(A,P)$ and require $r_P-r_A=1$ along an arbitrary isotopy enclosing $O$. This difference is defined even at $O\in[B,C]$. Positive incidence length excludes $A=P$ and the same access argument excludes $B=C$ in the specified class. Thus the quotient count is one by the circle. In each quotient pair of the initial curve the two label pairs have the form $(j,j+1)$ and $(-j-1,-j)$. One can distinguish them by the parity of $j$. In particular the **total** labeled incidence with $r_P-r_A=1$ and $r_A$ even is one.
+
+<a id="s-u-04" name="s-u-04"></a>
+
+### 4. Cancellation on exterior intervals
+
+Here is the reduction, valid with any finite family of paths to fixed or continuously varying tests $X_1,\ldots,X_k$. Use $h\ge s$ and set $B_0=B(b)$, $C_0=C(b)$. Suppose all tests and $O$ miss the short trial segment whenever there is a boundary hit at both ends or when one end is on the boundary and the other exterior. This is automatic for $A,P,O$ in the present situation. Take any mod-two weight $w(r_{X_1},\ldots,r_{X_k})$ which vanishes at the all-zero vector. Then, at any compact one-dimensional family of ordered pairs with no relevant boundary exits, the true weighted count equals
+$$
+ \sum_{\substack{B_0\in\Gamma\\ C_0\ \mathrm{exterior}}}
+ w\big(r_{X_1}([B_0,C_0]),\ldots,r_{X_k}([B_0,C_0])\big).
+ \tag{U2}
+$$
+One can use $O\in(A,P)$ as the family, and also impose any clopen restrictions on the pair or its labels during the deformation. For that incidence the two open sectors $O\in(A,m)$ and $O\in(m,P)$ are available, as $m=0$ precludes any trial hit.
+
+First deform through $B=m-un$, $C=m+tn$, $0\le u\le b$, $-u\le t\le u$. As in §1, the count on $t=u$ equals the count on $u=b$ by boundary degree. On $t=-u$ the segment collapses at a boundary point away from the paths' ends, so the weight vanishes in a neighborhood by the same access argument. The corner $t=u=b$ is forbidden by the area bound. In particular there is no appeal to cyclic order to rule out a collapsed diagonal.
+
+On the frozen end $u=b$ list all hits by $C$ in order from $B_0$ to $C_0$. Over every complementary exterior subinterval the weight has the same value at its two ends. Thus both contributions cancel. The first such interval, if it starts at $B_0$, has weight zero. If the last interval is exterior the sole remaining contribution is the weight at $C_0$. If $C_0$ is interior there is no remaining contribution. The straight test segment meets the boundary transversely here for generic data. This argument works for arbitrary functions of the integer labels, and also for any discrete label constant while $C$ slides in the exterior and zero near total collapse of the segment. One does not have to reduce first to linear combinations of path counts.
+
+In particular, the weighted true count with $w={\bf1}_{r_P-r_A=1,\ r_A\ \mathrm{even}}$ is odd by §3. The corresponding open region of ordered pairs
+$$
+ E=\{B_0,C_0\text{ exterior},\ r_P-r_A=1,\ r_A\ \mathrm{even}\}
+$$
+has an odd count on its $B_0$ boundary face with $O\in(A,P)$. The $B_0$ and $C_0$ boundary faces cannot meet for $h\ge s$. All members of this open region and the two faces have $P$ cut off from $O$ by the short segment since $r_P$ is odd. This gives a genuine interior crosscut by the extraction argument of [T §2](#s-t-02).
+
+<a id="s-u-05" name="s-u-05"></a>
+
+### 5. A potential on the pair cylinder
+
+This variant uses only the path from $A$ to $P$. One can take $b=b(h)$ varying continuously with $h>0$ provided $2h b(h)>A_{\max}$. Write $I(q)$ for the intersection of a path $A\to P$ with $[B(q),C(q)]$ whenever both ends are on or outside the boundary. For generic pairs define
+$$
+ F(A,P)=\sum_{\substack{q>b(h),\ B(q)\in\Gamma\\ C(q)\ \mathrm{exterior}}}
+                  {\bf1}_{I(q)=1}.
+$$
+There are no simultaneous hits at these $q$. The value extends locally constantly wherever the lower end is not a $B$-face hit with $C$ exterior and $I=1$, by mod-two continuation on the bounded range of possible hits. Reversing the order of the pair reverses both the path and the segment and leaves $I$ unchanged. Hence off the two faces
+$$
+ F(A,P)+F(P,A)
+ =1+{\bf1}_{\{B(b),C(b)\ \mathrm{exterior},\ I(b)=1\}} .
+ \tag{U3}
+$$
+To prove this, follow the intervals of $q\ge b$ where both endpoints are exterior and $I=1$. The left side counts their finite boundary hits. For $q$ above the diameter the segment is a full perpendicular bisector inside the bounded domain and has signed intersection one. This proves (U3). Include the limiting faces where a terminal point is on the boundary in the exceptional region on the right. On its complement $F(A,P)$ is locally constant and the two values on reversed pairs are complementary, giving a continuous ordering.
+
+For $b(h)=\varepsilon/h$ with $2\varepsilon>A_{\max}$ the region contains collars of both parameter diagonals and must meet every path joining some pair to its transpose. This does not by itself yield a component joining the two diagonals. An invariant component in the middle of the cylinder could obstruct a continuous ordering on the entire cylinder while admitting one on its complement.
+
+<a id="s-u-06" name="s-u-06"></a>
+
+### 6. Moving one endpoint across the removed chamber
+
+For this comparison take the **parity** version with both unrestricted intersections allowed. Use the conditions
+$$
+ W=K_{BC}(P)-K_{BC}(A)\equiv1,\qquad
+ K_{BC}(O)\equiv K_{BC}(A) \pmod2 .
+ \tag{U4}
+$$
+They are equivalent at true hits to $r_P-r_A$ odd and $r_A$ even. In the next two sections only the parity of $W$ is required.
+
+The total unrestricted count with (U4) and $O\in(A,P)$ is one. To see this use the quotient isotopy in §3 with the odd difference in place of the exact difference one. The two representatives have opposite parities of $r_A$ and the reference square contributes once. At a true hit $P$ is in $H$, by [T §2](#s-t-02). Write $\nu_W(I)$ for this count restricted to $P\in I$. Some component of $H$ has odd $\nu_W$, but this need not be the component found with the marked count.
+
+Let $I$ now be a mouth interval with closing crosscut $S$ of length at most $2b$ and let $D$ be the open chamber bounded by $I$ and $S$ away from $O$. The endpoints of $S$ lie outside $H$. Write $S^\circ$ for the open segment. Use the same parallelogram and equal-side equations, keep $A,B,C$ on $\Gamma$, and let $P$ vary in $\overline D$. Here $W$ uses the interior value at $P$. Keep $W$ odd throughout. If $q$ tends to zero while $h$ is bounded below, the collapsing segment is near a boundary point away from both $A,P$. An interior path joining $A$ to $P$ can avoid a neighborhood of that point even in the limit, so this exit is impossible.
+
+Set $\rho=\sqrt{1-b^2}$. The segment $S$ misses the open disk of radius $\rho$ by the length bound and the two endpoint radii. That disk is in the retained component, so $\overline D$ also avoids it. Take $sb<u<\rho$. Define
+$$
+\begin{aligned}
+ L_1&=\#\{P\in S^\circ,\ O\in(A,P),\
+                    K_{BC}(O)\equiv K_{BC}(A)\},\\
+ L_2^\pm(u)&=\#\{P\in S^\circ,\ O\in(B,C),\
+                    h>u,\ \pm m\cdot n>0\},\\
+ F^\pm(u)&=\#\{P\in D,\ O\in(B,C),\
+                    h=u,\ \pm m\cdot n>0\}.
+\end{aligned}
+$$
+These are counts modulo two, with either choice of sign. The exact relation is
+$$
+                  \nu_W(I)=L_1+L_2^\pm(u)+F^\pm(u).             \tag{U5}
+$$
+
+To prove it, keep $O\in(A,P)$ while moving $P$ across $\overline D$. Then $h\ge\rho$. The parity test at $O$ changes precisely at the double incidence $m=O$. Count these changes by $Z$. Counting the ends of the resulting one-manifold gives $\nu_W(I)=L_1+Z$. At the tips of $S$ any solution would be a true rhombus with $q<b$. The tip could not meet the selection since it lies outside $H$. At an interior point of $S$ a hit with $q<b$ would also fail the selection. Indeed $[B,C]$ is at distance $h$ from $P$, hence misses all of $S$, and the nearer tip has distance at least $h-b>d$ from $[B,C]$. Since this tip lies outside $H$, its inward value agrees with the index at $O$. The same is true of $P$ by the segment $S$, contrary to (U4). Thus the $L_1$ placements have $q\ge b$ and area above $A_{\max}$.
+
+Now keep $O\in(B,C)$ instead, still with $P\in\overline D$, and take $h\ge u$. This gives a second compact one-dimensional family. Its boundaries are at $P\in S^\circ$ and $h=u$. The face $P\in\overline I$, including the tips, is impossible since $q\ge1$ and $2hq\ge 2u>A_{\max}$ there. The sign of $m\cdot n$ changes precisely at the same double incidences. No such point was lost by the threshold since $m=0$ implies $h=|A|\ge1$. Counting ends in either sign gives $Z=L_2^\pm(u)+F^\pm(u)$ as claimed.
+
+For transversality one may use the parametrization with $A,B,C$ at three distinct boundary parameters and $P=B+C-A$, imposing the equal-side condition. The free interior $P$ creates no additional boundary requirement except the indicated faces. The double incidence is the regular two-scalar test $m=O$ on these placements. Equivalently vary $O$ slightly and use the ordinary mod-two boundary formulas on both incidence families. Simultaneous occurrences at a lip and a double incidence, or at a lip and the cut, are absent at generic choices. In applying existence versions an incidence at both tests can simply be retained as a lip placement. All strict size margins allow small perturbations.
+
+<a id="s-u-07" name="s-u-07"></a>
+
+### 7. The residual family and its limitation
+
+Assume $\nu_W(I)=1$. If neither of the two diagonal incidence tests has a qualifying lip placement with $h\ge u$ (including $L_1$, where $h\ge\rho$), there is a connected interval of placements
+$$
+     P\in D,\quad A,B,C\in\Gamma,\quad O\in(B,C),\quad
+                        W\text{ odd},\quad h\ge u
+$$
+whose two ends have $h=u$ and opposite signs of $m\cdot n$. This follows from the second one-manifold in §6. Its double incidences have odd count, so some interval has a change in the sign. In particular this interval reaches $h\ge1$.
+
+Write $t=m\cdot n$ on the interval and $R=\max_\Gamma |z|$. Then
+$$
+           |A|=|P|=\sqrt{t^2+h^2},\qquad
+           q\ge 1+|t|,\qquad 1+2|t|\le R .                     \tag{U6}
+$$
+The path of $A$ avoids all points at radius at least $\max_{\overline D}|z|$ since $P$ is in the open chamber. It also avoids all points of radius at most $\min_{\overline D}|z|$. At the two ends the common radius is at most $\sqrt{((R-1)/2)^2+u^2}$. The chord $AP$ is tangent at its midpoint to the circle centered at $O$ of radius $|t|$.
+
+The closed walk following the $A$ path, the terminal segment $AP$, the reversed $P$ path and the initial segment $PA$ winds oddly around $O$. Indeed use the swept-segment degree and the odd count of sign changes at $t=0$. The two short end chords have length $2u$ and distance at least $\sqrt{1-u^2}$ from $O$, by (U6) at their ends. Both chords are in the closed $2u$-neighborhood of the chamber.
+
+For example take a boundary point $X$ not on either endpoint trajectory and with a path from $X$ to infinity avoiding $\overline D$ and $\Gamma$ except at $X$, avoiding also the two short end chords. If $X$ is outside $\overline D$ and has an interior path from $O$ remaining outside $\overline D$ and avoiding both short end chords, we have a contradiction by the odd winding. In particular this applies to any such point at radius at least $\max_{\overline D}|z|$ when both access paths stay at distance greater than $2u$ from the chamber. One must include the end-chord obstruction. An arbitrary small end chord can close a large winding return even if the $A$ path misses a chosen extreme.
+
+At the closing segment the missing vertex is usually in the interior of the original domain. In the other alternative the last term $F^\pm(u)$ is an interior placement at a prescribed short half-diagonal. Neither alternative supplies four original boundary points.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-v)
+
+---
+
+<a id="ch-v" name="ch-v"></a>
+
+## V. Ordered bisector hits and a whole component of chords
+
+<details>
+<summary>Sections in chapter V</summary>
+
+- [1. Reading the two rays](#s-v-01)
+- [2. Interior witnesses and the empty word](#s-v-02)
+- [3. Closing through a point of the disk](#s-v-03)
+- [4. A persistent word and a simultaneous list of contacts](#s-v-04)
+- [5. Three degree maps on the same component](#s-v-05)
+- [6. Return to actual separating gaps](#s-v-06)
+
+</details>
+
+The potential in [U §5](#s-u-05) uses the parity of a collection of hits. The order of the hits contains more information. In §1 the extra information gives an orientation wherever a reduced word survives. In §§3–6, changing the closing path of a winding test gives two letters that each have odd multiplicity. On that restricted pair space the empty word cannot occur.
+
+Throughout this chapter $M=A_{\max}$ is the maximum area, in contrast to the minimum chord length denoted by $M$ in some earlier chapters. Normalize the disk to the closed unit disk strictly inside the domain.
+
+<a id="s-v-01" name="s-v-01"></a>
+
+### 1. Reading the two rays
+
+For $A,P\in\Gamma$ distinct, put $m=(A+P)/2$, $h=|P-A|/2$, $e=(P-A)/(2h)$ and $n=Je$. Write $\alpha$ for the positive boundary arc from $A$ to $P$ and $\beta$ for the complementary arc. Fix a positive continuous cutoff $b=b(A,P)$, symmetric in the two contacts, with $2hb>M$. Scan the two rays
+$$
+                  B(q)=m-qn,\qquad C(q)=m+qn
+$$
+in descending $q$, down to the cutoff. Record each boundary hit with its ray and its arc $\alpha$ or $\beta$. Cancel adjacent equal letters until no more can be cancelled. This is the reduced word in the free product of two-element groups. Its value is independent of the cancellation order. The empty word is allowed.
+
+A joint hit above or at the cutoff would be a forbidden rhombus. Thus, as long as both terminal positions miss the boundary, the reduced word is locally constant. At a crossing of a single terminal face it changes only by appending or deleting a terminal letter. One can use these assertions without an assumption of finite transverse crossings. In a compact scanning interval, distinct letters have disjoint compact sets of possible times. Subdivide in order into finitely many intervals containing at most one type, with the dividing times off the contact set. Record that type once if and only if the side of the Jordan curve changes from one end of the interval to the other. The exterior side includes the starting points beyond the bounded domain. Refinement preserves the reduced word, and the same subdivisions work under small changes of the pair, including small uniform perturbations of the parametrized Jordan curve. If the terminal point is on a face, ignore any ambiguous last letter by using only conclusions independent of its presence.
+
+Reversing $A,P$ exchanges both the rays and the arcs, preserving the order of the scan. Hence the first letter of a nonempty reduced word gives a continuous choice of one member of the unordered pair, for instance via its ray. This works also at adjacent face crossings when none of the neighboring words is empty. If the word is empty and both terminal positions are off the boundary, both are exterior, by counting the parity on each ray separately.
+
+#### A refinement by homotopy classes
+
+Normalize $A,P$ to $-1,1$ by complex similarity and let $X$ be a bisector hit. An isotopy of $\Gamma$ to a positively parametrized circle gives a path of the normalized image of $X$ in $\mathbb C\setminus\{-1,1\}$, always using the same three parameters for the three points. Make a loop based at zero by starting with the imaginary-axis segment to the original normalized $X$, following that path, and returning to zero by a straight segment. The last segment avoids the punctures because at the round end the third position is strictly above or below the real axis. Its half-plane is prescribed by its arc. The based homotopy class in the twice-punctured plane gives a discrete refinement of the letters. Reversal of the ordered pair acts by $z\mapsto-z$ on this label. For a fixed isotopy this is locally constant by continuity. Compactness of hits bounded away from the endpoints gives only finitely many labels locally. Independence from the choice of isotopy is not needed.
+
+If two hits $X,Y$ on one arc have equal labels, the subarc between them closed by the bisector segment is nullhomotopic off $A,P$. Indeed during the isotopy that subarc stays off the punctures, and the round-end subarc and its straight links to zero lie in the same half-plane together with zero. The two labels therefore give exactly the class of this loop up to a change of basepoint or reversal. The analogous two integer winding labels follow by abelianization.
+
+<a id="s-v-02" name="s-v-02"></a>
+
+### 2. Interior witnesses and the empty word
+
+If one of the two terminal positions is interior, its ray contributes an odd number of letters, so the word cannot be empty. If, say, $B(b)$ is interior and $C(b)$ is allowed to cross the boundary, reduce and discard any terminal run consisting only of $C$ letters. Equivalently take the right coset by the subgroup generated by the $C$ letters. This coset is locally constant throughout that open set of triples $(A,P,b)$ with $2hb>M$ and $B(b)$ interior. Its representative without the terminal run has at least one $B$ letter. The first letter works simultaneously on both open sets where at least one of $B(b),C(b)$ is interior.
+
+In particular, under the area hypothesis there is no path carrying a pair to its transpose through these triples, even when the cutoff varies along the path, provided a witness remains interior at all times. This is stronger than requiring both terminal points interior along the path. The existence of such a path for an arbitrary domain has not been established.
+
+A proof based only on the first letter would still have to control all components where the word is empty. Even if every path between transposed pairs meets that exceptional set, it does not follow that a component of the exceptional set joins the two ends of the ordered parameter cylinder. An invariant component in its middle can obstruct paths as well.
+
+<a id="s-v-03" name="s-v-03"></a>
+
+### 3. Closing through a point of the disk
+
+Now change roles. The prescribed pair is called $B,C$, and the comparison will use genuine contacts on the line perpendicular to $BC$ through its midpoint. A signed parameter describes which side of the center this midpoint lies on.
+
+Normalize a positive Jordan curve to contain the closed unit disk strictly inside and let $M$ be the maximum rhombus area. Fix
+$$
+ 0<D<1,\quad c=\sqrt{1-D^2},\quad 0<b<1-D,\quad 2bc>M .
+$$
+For ordered distinct boundary points $B,C$ put
+$$
+ n=(C-B)/|C-B|,\quad e=-Jn,\quad q=|B-C|/2,\quad
+ m=(B+C)/2=t e+d n,\quad Z=d n .
+$$
+Work on the open pair set $q>b,\ |d|<D$. Define $\phi\in(0,2\pi)$ by
+$$
+ t+iq=\sqrt{t^2+q^2}\exp(i\phi/2).
+$$
+Write $\beta=(B,C)_\Gamma,\ \alpha=(C,B)_\Gamma$. Require the change of argument along $\beta$ about $Z$ to equal $\phi$ as a real lift. This is a locally constant restriction. It persists under reversing $B,C$, which fixes $Z$, exchanges the arcs and sends $\phi$ to $2\pi-\phi$.
+
+Close $\beta$ by the two segments $C\to Z\to B$ and $\alpha$ by the reverse two segments. Let $L_\beta,L_\alpha$ be the winding numbers, with inward values at boundary tests away from these segments. Use the two letters
+$$
+ X=Z+x e\in\beta,\quad x>0,\quad L_\beta(X)=1,\qquad
+ Y=Z-y e\in\alpha,\quad y>0,\quad L_\alpha(Y)=1.
+$$
+The value at an $X$ is defined as $1-L_\alpha(X)$, and likewise for $Y$. Crucially neither ray meets the broken closure after leaving $Z$. In particular a contact crossing $m$ causes no change in these labels.
+
+Both types have odd crossing count. For the positive ray, $L_\beta$ is one immediately after $Z$, by the exact argument lift, and is zero beyond the whole curve. For example truncate the broken closure near $Z$ on the side away from the positive ray, or compute the loop winding about $Z+\epsilon e$ directly. A transverse passage through $\beta$ changes the integer winding by one, the inward side always having the higher value. Thus the crossings between levels 1 and 0, precisely the retained $X$ letters, have odd count. The opposite arc has change $2\pi-\phi$ about $Z$, so the same argument applies to the opposite ray. This uses the full arcs without any further restriction on the individual angular sheets of $X,Y$.
+
+<a id="s-v-04" name="s-v-04"></a>
+
+### 4. A persistent word and a simultaneous list of contacts
+
+Read the letters in order of decreasing value
+$$
+                   X:\ x-t,\qquad Y:\ y+t.
+$$
+Allow negative values. At a tie between types the four points would form a rhombus of area $q(x+y)>2bc$. Thus there is no such tie. Cancel equal adjacent letters as in §1. The reduced word is locally constant. For nontransverse data use compact separation into value windows and the local mod-two crossing degree in each window. Each retained contact is separated from the closure segments and the other arc. Consequently the labels are stable on the contact set and the window calculation also works for continuous Jordan parametrizations.
+
+Both multiplicities are odd, so the reduced word is alternating of length $4j+2$, and reversal of $B,C$ interchanges its letters. Select an $X$-first component of odd degree as in §5. Write $k=2j+1$. For **every pair in that component** there is an ordered list of actual contacts with
+$$
+    x_1-t>y_1+t>x_2-t>y_2+t>\cdots>x_k-t>y_k+t .
+$$
+The partner degree for this entire list is odd. Indeed on a transverse fiber count subsequences of the unreduced word equal to the reduced word. Deleting a consecutive pair of identical letters does not change the parity. A valid subsequence cannot use both copies, and the choices using exactly one cancel in pairs. At the end there is one subsequence. The degree argument also works in value windows since adjacent slots use different letters. Strict comparisons and distinctness of contacts are protected on compact parameter subsets by the absence of ties between opposite letters.
+
+For example, the reduced word $XY$ requires one positive-ray contact exceeding the opposite comparison. The example $XYXYXY$ requires three such inequalities on the **same** prescribed chord, with two strict comparisons in the other direction between them. Both multiplicities in this example are three. Existence of a longer alternating word is not asserted here.
+
+<a id="s-v-05" name="s-v-05"></a>
+
+### 5. Three degree maps on the same component
+
+Cut at $t=d=0$. These are the antipodal equal-radius pairs about the disk center, all with $q>1$. On the exact argument lift, the count modulo transposition is odd. On ordered parameters $s<u<s+1$ modulo common integer translation let $\theta(s)$ be the real argument lift about $O$, in radians, and $R(s)$ the radial function of the parameter. The zero equations at the central fiber are
+$$
+ \theta(u)-\theta(s)-\pi=0,\qquad R(u)-R(s)=0 .
+$$
+Under $(s,u)\mapsto(u,s+1)$ they both negate. The linear homotopy to $2\pi(u-s)-\pi$ and $\cos(2\pi u)-\cos(2\pi s)$ excludes both open ends of the parameter annulus uniformly by the first equation. The model has one regular quotient zero. This proves the parity without assuming a radial graph. At the zero, $Z=O$ and the positive lift in §3 is exactly the first equation. The equations are equivalent locally to $(t,d)=0$ by a nonsingular change at each regular pair.
+
+Each orbit has one $X$-first representative. Hence an open connected component $U$ of the restricted pair set has an $X$-first word and odd local degree at the central pair of levels. For smooth generic data use the finite transverse fiber, or use the mod-two degree on compact isolated subsets. A compact subset of the open pair set is covered by finitely many components since components are open. At each of the targets below properness follows by compactness, exclusion of $q=b$, $|d|=D$, and closedness of a component relative to the open set. Thus ordinary continuation gives the following conclusions on $U$.
+
+* The map $(t,d)$ covers the open disk $t^2+d^2<1$ intersected with $|t|<\sqrt{1-b^2}$ and $|d|<D$, with degree one modulo two. Indeed disk avoidance on the two endpoints forces $q>|d|+\sqrt{1-t^2}$ in this range.
+* The map $(\phi,d)$ has odd degree for $|d|<D$ and $(1-D)\sin(\phi/2)>b$. In fact $\sqrt{t^2+q^2}>1-D$. At $\phi=\pi$ this is the same central degree.
+* On $U\cap\{t>0\}$ the map $(q,d)$ has odd degree on $(b,1)\times(-D,D)$. The same holds on $U\cap\{t<0\}$. For each fixed $d$, the end $t=0$ forces $q>1+|d|$. Use the region $t\ge0,\ q\ge q_*$ on the $d$-fiber for $b<q_*<1$. The two faces have the same degree by the boundary count, using a regular perturbation as necessary. The negative side is identical. The two halves themselves need not be connected.
+
+These are statements about one open connected set of ordered pairs. They do not require a continuous choice of any one partner.
+
+<a id="s-v-06" name="s-v-06"></a>
+
+### 6. Return to actual separating gaps
+
+If $t>0$, all selected $X_i$ lie strictly beyond the actual line $BC$ since $x_i>2t+y_i$. Every $Y_i$ is on the other side of the triangle with vertices $B,C,Z$. Replacing the broken closure by the straight chord leaves both tests unchanged. In particular
+$$
+            K_{BC}(X_i)=1,\quad K_{BC}(Y_i)=0,\quad K_{BC}(Z)=0.
+$$
+Here the last assertion follows from the exact lift and closure by the minor angle at $Z$. If $q\le b_1$ for some $b<b_1<1-D$, the chord misses the disk center and the entire segment $OZ$, so $K_{BC}(O)=0$. Its distance from $X_i$ exceeds $c$. By the subdivision in [T §2](#s-t-02) every $X_i$ is hidden by a straight interior gap of length at most $2b_1$ and depth greater than any fixed $l<c$.
+
+Take a component of $U\cap\{t>0,\ b<q<b_1\}$ with odd $(q,d)$ degree. There is one choice of a component of this hidden set for each $X_i$ with odd simultaneous partner degree throughout that pair component. This follows by splitting the list count on one compact fiber according to its locally constant labels and continuing. Repeated labels are allowed. This recovers the short-chord localization on the same word component that also reaches both signs of $t$ and all the preceding ranges. It does not identify the hidden label through a passage at large $q$. For $t<0$ the inequality for the selected list is no longer a lower bound on distance from the chord, and one must not infer such a localization there.
+
+**Stopping point.** The component $U$ consists of true chords. For $t>0$ a selected comparison gives a kite with four true contacts but unequal distances from its two axial contacts to the chord line. Equality of these distances is exactly the forbidden rhombus equation in this range. Extending a selected component toward a smaller cutoff could merge components, lose the chosen hidden label, or reach such equality at a smaller area. Surjectivity of the displayed degree maps is not a rule for selecting a continuous partner.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-w)
+
+---
+
+<a id="ch-w" name="ch-w"></a>
+
+## W. Displaced perpendicular chords and obtuse pairs
+
+<details>
+<summary>Sections in chapter W</summary>
+
+- [1. Two prescribed lengths and one displaced midpoint](#s-w-01)
+- [2. The two incidences in succession](#s-w-02)
+- [3. Changing the ordering on short-pair components](#s-w-03)
+- [4. A matrix identity for the transition](#s-w-04)
+- [5. An obtuse pair with prescribed half-lengths](#s-w-05)
+- [6. Comparison with the target](#s-w-06)
+
+</details>
+
+The first test below measures a transition between two ways of ordering chords. It allows the midpoint of the second chord to slide a positive distance along its own line. The second result shows that even changing the orientations component by component leaves an odd count. The last result places both midpoints together and allows an obtuse angle between the oriented directions. In both tests it is important to keep track of exactly which equation has been relaxed.
+
+<a id="s-w-01" name="s-w-01"></a>
+
+### 1. Two prescribed lengths and one displaced midpoint
+
+Let the positive Jordan curve strictly enclose the closed unit disk about $O$, and let $M$ be its maximum rhombus area. Suppose
+$$
+           0<H,Q<1,\qquad 2HQ>M.
+$$
+For an oriented unit frame $e,n=Je$ use four true contacts
+$$
+ A=m-h e,\quad P=m+h e,\quad
+ B=m-(q+v)n,\quad C=m+(q-v)n,\qquad v>0.                   \tag{1}
+$$
+Thus the line of the second chord goes through the midpoint of the first chord. We prescribe $h=H,\ q=Q$, and do not require $C$ to be on the positive side of $AP$. The following test has odd mod-two degree in $m,e,v$.
+
+* The boundary order is $A,B,P,C$.
+* All positive side-arc winding marks are zero at the respective two other vertices.
+* Both $K_{AP}(O)$ and $K_{BC}(O)$ are even. Here $K$ refers to a positive boundary arc closed by its reversed straight chord.
+
+One can keep
+$$
+                  K_{AP}(B)=1,\quad K_{BC}(A)=0,\quad K_{BC}(P)=1.             \tag{2}
+$$
+The last tests are defined even if $C=m$. The test $K_{AP}(C)$ must not be kept. It can change when $C=m$.
+
+<a id="s-w-02" name="s-w-02"></a>
+
+### 2. The two incidences in succession
+
+Use generic smooth data and mod-two degree as in [Chapter T](#ch-t). First impose $O\in(B,C)$, allow $h\ge H$ and leave $q$ free. Necessarily $q>1$. The face $v=0$ would give area $2hq>M$ and is absent. All contacts stay distinct and bounded. There is no contact on a nonincident side. In particular at $C=m$ neither $A$ nor $P$ is on the side from the other to $C$. Thus the side marks and (2) are locally constant. At this stage the only moving label is $K_{AP}(O)$.
+
+On this one-dimensional family its parity changes precisely at $m=O$, since the lines of the two chords intersect there and $O$ is already on the second chord. At $m=O$ the two opposite contacts $A,P$ have equal radii and $B,C$ are on opposite rays with $|B|>|C|$. The centered marked kite count gives one modulo two. To see this directly, first omit the length inequality between the radii of $B,C$ and take the free quotient by reversing both pairs. Isotopy about $O$ to a slightly displaced circle gives one marked orbit. Tests (2) follow from the marks by adding the two adjacent triangular pieces on the convex centered kite. On the given curve equality of those radii is forbidden, so one unique representative has the required strict order. The boundary change of $K_{AP}(O)$ now gives an odd count on $h=H,\ O\in(B,C)$ with $K_{AP}(O)$ even.
+
+Next fix $h=H$ and let $q\ge Q$ with no incidence constraint. Again $v=0$ is impossible by area. The short chord $AP$ misses $O$, so retain $K_{AP}(O)$ even. The parity of $K_{BC}(O)$ changes exactly at the preceding odd test, all of whose members have $q>1>Q$. The boundary is at $q=Q$ and its even class is odd, as asserted.
+
+For regularization use the four independent contact parameters, or the four local signed evaluations at the displayed positions. They are separated by the positive chord lengths and the transverse displacement $h$ from the line $BC$. Orientations, marks and winding tests can be isolated on the contact space. The point $O$ can be varied generically for incidences. All counts have compact margins at any fixed allowed $H,Q$. The sole midpoint condition we deliberately allow to change is whether $C$ passes through $m$.
+
+For each fixed $H$, the last continuation preserves any clopen restriction on the first ordered chord $(A,P)$ at length $2H$. At a regular level with smooth generic data, its compact components form a finite clopen partition. Thus some one connected component with $K_{AP}(O)$ even contributes an odd count at every admissible $Q$. No single prescribed chord is asserted to have this property. The two-length statement also produces a connected compact family covering any compact rectangular band of allowed lengths by the clopen degree argument.
+
+At any such hit the point $B$ is separated from $O$ by some true interior gap of $AP$ and lies at distance at least $q+v$ from that gap. Likewise $P$ is separated by an interior gap of $BC$ at distance at least $h$. This follows from (2) and the two even labels by winding subtraction. When $v$ is large the two chords can be far apart even if both prescribed lengths are small. No upper bound on $v$ or transfer of the selected component through surgery follows from this count alone.
+
+<a id="s-w-03" name="s-w-03"></a>
+
+### 3. Changing the ordering on short-pair components
+
+The side marks are now dropped. We first prove that independent choices of orientation on short-pair components preserve the odd total **both with and without** the cyclic order restriction. Work on smooth generic data with a regular length cutoff. A finite clopen partition can be used in place of the components.
+
+Let a generic smooth positive Jordan boundary strictly enclose the closed unit disk at zero. Suppose its maximum boundary rhombus area $M$ satisfies $M<2s^2$ with $0<s<1$. Use the components $i$ of the space of unordered pairs on the boundary of distance at most $2s$, **including** coincidences. Write $i_0$ for the component containing the diagonal. For a generic regular threshold there are only finitely many components and every component other than $i_0$ has a positive lower bound on its distances. One can also use any finite clopen partition with the whole diagonal in one part.
+
+Give every ordered distinct such pair $A,P$ the bit $a=K_{AP}(O)\bmod 2$ from the positive arc closed by the reverse chord. Reversal complements the bit. A continuous alternative ordering of the short pairs selects a bit $f(i)$ on each component. For this last statement on the diagonal component, use the connected short collar off the diagonal in the unordered space.
+
+Take a positively oriented unit frame $e,n=Je$, an intersection point $z$, and offsets $x,y$. Put
+$$
+ A=z+(x-h)e,\quad P=z+(x+h)e,\qquad
+ B=z-(q+y)n,\quad C=z+(q-y)n.
+$$
+Use $0<h,q\le s$, $2hq>M$. At $x=0,\ y>0$ count four true contacts for components $i,j$ of $AP,BC$ and their bits $a,b$. Denote the mod-two count by $W_{ij}^{ab}$. Either require positive boundary order $A,B,P,C$ or use no order restriction throughout §§3–4. The side marks are omitted.
+
+These counts are independent of $h,q$ in the indicated range. This follows by continuation to $h=q=s$, with the endpoint $x=y=0$ excluded by area, and no coincidence possible on the positive vertical ray. All offsets stay bounded by the diameter at solutions. Moreover
+$$
+                    \sum_{i,j}W_{ij}^{00}=1.
+$$
+Repeat the two continuations of §§1–2 from their start with the chosen order restriction and without any marks. The centered quotient count by isotopy is one both with and without the order restriction. No contacts coincide in the two continuations there, so either version follows.
+
+#### Changing the ray in the offset plane
+
+At $h=q=s$ one may replace the positive vertical ray by any other ray avoiding the four corners $(\pm s,\pm s)$, with the **same** counts for every choice of labels. Without the order restriction simply continue the ray. Interior coincidences are admissible, and all ordered pairs individually remain distinct. Equivalently the four evaluations of a signed defining function give a compact mod-two degree test along each ray, and the origin is forbidden.
+
+With the order restriction the only possible exits occur at a corner. At $(s,s)$ they are $A=C=z$, $P=z+2se$, $B=z-2sn$. The residual order required is $z,B,P$ in the positive sense. At each other corner one likewise has a right triangle with one common endpoint, specified order, and both leg components and bits prescribed.
+
+For generic data each compatible triangle gives just one cyclic exit. One way to see this is to use all offsets in the sector between the two rays. With the offsets fixed at the corner, the three independent contact equations in $z,e$ are regular for a generic curve. For the coincident pair the extra equation obtained by subtracting their signed defining functions has derivative in the offset directions equal, up to signs of coordinates, to the unit normal at the common contact. Thus the full solution curve is regular and the relative displacement of the coincident pair has a nonzero tangent derivative there. Their parameter difference changes sign, giving one exit if the residual order is compatible. The same argument works at the other corners.
+
+Every such triangle count is zero separately. If $i\ne i_0$, decrease the first half-length $h$ in the right triangle, keeping the second one fixed and moving the corner as required. All three contacts remain distinct at positive lengths. The two bits and the component restrictions are preserved. There is no small-$h$ end for this component. No area restriction is needed on this **triangle** deformation. If $j\ne i_0$ apply the argument to $q$. This leaves $i=j=i_0$. The total triangle count with the prescribed order and bits, summed over components, is zero by isotopy through curves enclosing the disk to a sufficiently large circle. For such an isotopy first dilate the original curve by a common large factor. Then apply the isotopy of [S §1](#s-s-01) with that dilation throughout, using the positive minimum distance from $O$ to the curves of the compact isotopy. The two leg lengths stay below two, and the final circle can have radius greater than the triangle circumradius. Subtracting all the other component counts gives zero for $i_0,i_0$ as well.
+
+<a id="s-w-04" name="s-w-04"></a>
+
+### 4. A matrix identity for the transition
+
+Quarter rotation of the labels replaces $(A,B,P,C)$ by $(B,P,C,A)$ and the frame by $(n,-e)$. The offsets become $(-y,x)$, the components $(j,i)$ and the bits $(b,1-a)$. By the ray deformation in §3,
+$$
+               W_{ij}^{00}=W_{ji}^{01}=W_{ij}^{11}=W_{ji}^{10}.
+$$
+Consequently every common componentwise change of ordering satisfies
+$$
+                      \sum_{i,j} W_{ij}^{\,f(i)\,f(j)}=1 .
+$$
+In the sum the terms with equal chosen bits are unchanged. On the remaining terms the two indices are transposed, preserving their sum.
+
+In fact every row sum of $W^{00}$ agrees with the corresponding column sum. Keep $i,a=0$ fixed and increase $q$ from $s$ past the diameter while forgetting $j,b$. There is still no offset-zero end by area and no coincidence on the ray. This proves $\sum_j(W_{ij}^{00}+W_{ij}^{01})=0$, as required. Thus even **independent** orderings $f,g$ preserve the odd total, since
+$$
+ W_{ij}^{\,f(i)\,g(j)}
+ =W_{ij}^{00}+(f(i)+g(j))(W_{ij}^{00}+W_{ji}^{00})
+$$
+and the correction has total sum zero.
+
+This argument concerns arbitrary componentwise changes made on the **full** short-pair space up to $2s$. It need not apply to choices on separated parts of a single length level. It also does not treat the side marks, which can change at collinearities outside the corner itself. The unrestricted-order version also works with the free swap in §5 at constant radius $s$ and a common ordering. The two opposite orientations of the same chord can never both be selected.
+
+<a id="s-w-05" name="s-w-05"></a>
+
+### 5. An obtuse pair with prescribed half-lengths
+
+Let the positive Jordan boundary $\Gamma$ strictly enclose the closed unit disk about $O=0$. Fix $0<b<1$ such that the largest area $M$ of an inscribed rhombus is below $2b^2$. Let $g(z,e)$ be a continuous function on plane points and unit vectors, even in $e$, with
+$$
+ g(z,e)\ge b,\qquad g(z,e)<|z|+1\quad\text{whenever }z\parallel e.       \tag{W3}
+$$
+Include $z=0$ in the second test. There is no upper bound imposed away from these directions. On a genuine chord $z\pm g(z,e)e$ the segment cannot contain zero. Such a segment would be radial and reach more than one beyond zero. Orient such chords $A=z-g e,\ P=z+g e$ by requiring $K_{AP}(O)$ even, using the positive boundary arc and its returning chord. This selects precisely one orientation.
+
+**Conclusion.** There is a common midpoint $m$ with two such oriented chords, one of direction $e$, one of direction $f$, with the angle from $e$ to $f$ strictly between $\pi/2$ and $\pi$. Their lengths are $2g(m,e)$ and $2g(m,f)$. The ordered test has odd mod-two degree. In particular for a constant radius $b$ there is a rectangle of circumradius $b$ with these oriented diagonals.
+
+#### Deforming the prescribed lengths
+
+For $g=b$ use §§1–2 with $H=Q=b$ and omit the cyclic order, side marks and (2) there. Keep the two individual even labels. As proved in §3, the degree is still one by repeating the argument from its beginning. Merely forgetting restrictions on an odd set would be insufficient. At the centered face all four positions lie on distinct rays. The quotient of the unrestricted centered kites has the same odd degree by isotopy to a displaced circle. The four contacts are distinct throughout the two perpendicular displaced families, and no mark other than the parity at $O$ of each chord is needed.
+
+In detail the initial test has first midpoint $m$, first direction $e$, second midpoint $m-vJe$ for $v>0$, second direction $Je$. Replace the two half lengths by $g(m,e)$ and $g(m-vJe,Je)$ via linear interpolation with $b$. At $v=0$ the area bound excludes contacts and $v$ is bounded above by the diameter at all possible contacts. No individual chord can cross $O$ at a solution by (W3). The two tests are thus retained separately through the homotopy.
+
+#### Turning the second direction
+
+Now keep the two midpoints as above and set $f=\exp(i\beta)e$ for $\pi/2\le\beta\le\pi$. Use the new second half length $g(m-vJe,f)$. There is no restriction on the order of the four parameters. A coincidence between slots on different chords in the interior of the homotopy is allowed. Use the four signed boundary evaluations, with the two even labels on their common zero set. Each chord is individually nonzero and avoids $O$, so its label is always defined locally on the zero set.
+
+On the $\beta=\pi$ end the map
+$$
+              (m,e,v)\longmapsto (m-vJe,-e,v)
+$$
+is a free involution interchanging the two chords with their orientations retained. It preserves all labels and interchanges the two pairs of evaluations. At $v=0$ on this end the chords would be the same with opposite orientations, so both could not be selected. Thus the end has degree zero modulo two. For regularization, perturb on the free quotient in local trivializations of the bundle given by permuting the evaluations. Lift back to get the even count. The compactness and isolation margins permit extending arbitrarily small such perturbations over a collar of this end.
+
+The only remaining boundary is $v=0$. Neither angular endpoint is available there. Its degree is one by counting the entire boundary, and its actual contacts are necessarily distinct at the strictly intermediate angle. On a nonsmooth curve take a small isolating neighborhood of the selected compact zero set before regularization. Equivalently pass first to smooth generic approximants with the same strict margins. The condition on (W3) at radial directions is uniform on the compact range of possible midpoints. Reversal still excludes the endpoint at $\pi$ on the limiting curve.
+
+<a id="s-w-06" name="s-w-06"></a>
+
+### 6. Comparison with the target
+
+Forcing the two directions very close to opposite does not yield a rhombus. If one makes $g$ very large away from radial directions, the limiting chords may become collinear or coincide on a line through $O$. The even labels need not survive passage through such a line in the limit. The obstruction holds for every continuous radius prescription under (W3). It is compatible with the small-area hypothesis as far as this argument shows.
+
+The displaced-chord test has the correct angle and a nonzero error in the common-midpoint equation. The obtuse test has a common midpoint and an error in the angle. There is no conclusion that the two errors can vanish together. Even a true rectangle of circumradius $b$ can have very small area when its two oriented diagonals are close to opposite.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-x)
+
+---
+
+<a id="ch-x" name="ch-x"></a>
+
+## X. A fixed finite straight network cannot be a collapsing limit
+
+<details>
+<summary>Sections in chapter X</summary>
+
+- [1. A local exclusion](#s-x-01)
+- [2. The lifted walk and a length test](#s-x-02)
+- [3. A section avoiding the missing point](#s-x-03)
+- [4. Geometry of the two-dimensional families](#s-x-04)
+- [5. Selecting the section and describing the mirror pieces](#s-x-05)
+- [6. No escape to zero from a cyclic placement](#s-x-06)
+- [7. Transfer](#s-x-07)
+- [8. Scope](#s-x-08)
+
+</details>
+
+A useful test of a proposed compactness argument is whether it can handle arbitrarily many repeated traversals of a finite graph. We prove a qualitative result of this kind. Its three ingredients are a shortest return in a covering tree, an equation that avoids the single artificial closing position, and a classification of motions on the finitely many supporting lines. The projection of the graph obtained in the proof may cover the same plane point many times.
+
+**Claim.** Let $G$ be any finite graph in the plane made of straight segments. Take continuous closed plane walks $z_i$ uniformly within $o(1)$ of $G$ as sets, with nonzero winding about a fixed $D\notin G$. Then the liminf of the suprema of areas of rhombi on $z_i$ is positive. In particular, no sequence contradicting the weak conjecture has a finite straight network as its Hausdorff limit.
+
+We use the first sentence in the sense $\sup_t\operatorname{dist}(z_i(t),G)\to0$ and may reduce to a connected graph. In the proof take a subsequence along which the area suprema tend to zero and the walk images have Hausdorff limit $G'$ contained in $G$. This is itself a finite straight graph. Indeed on the interior of any edge, components not connected to either endpoint would disconnect the limit, unless the whole limit is a subinterval. The subinterval case cannot carry the winding. Replace $G$ by $G'$ and subdivide vertices and intersections throughout.
+
+Write the ordered vertices as
+$$
+ A=m-he,\quad B=m-kn,\quad P=m+he,\quad C=m+kn,\qquad
+ n=Je,\quad e=(\cos\theta,\sin\theta),\quad h,k>0.
+$$
+The side length is $L=\sqrt{h^2+k^2}$ and the area is $2hk$. The ordering is positive in the plane. Here we also use positive order on the actual parameter circle of an auxiliary walk. A shift of labels by one rotates the frame by a right angle and interchanges $h,k$.
+
+<a id="s-x-01" name="s-x-01"></a>
+
+### 1. A local exclusion
+
+The graph $G$ cannot contain small segments from the same point on three rays at angles $0,45,135$ degrees, in any rotated or reflected frame. Indeed take a sufficiently small common multiple of the four positions
+$$
+ A=(\sqrt3-1,0),\quad B=(\sqrt3+1,0),\quad P=(1,1),\quad C=(-1,1).
+$$
+The first two lie on the first ray. They give a transverse rhombus. To see this fix $P$, use the two parallelogram equations to fix the height of $C$ and the separation of $A,B$, then solve $|A-C|^2=|A-B|^2$ by varying their common translation, with nonzero derivative $2\sqrt3$ at the displayed scale. The points can be kept inside open edges. After a subsequence, at all but at most one point per open edge, a sufficiently small subsegment about the point admits approximating true traversals, in either orientation by reversal. For a fixed sequence of projecting walks onto $G$ the portions on the open edge are intervals attached at one of its ends. Their maximal reaches from the left and right have limiting intervals covering the whole edge by Hausdorff convergence. Save a single common scale avoiding their finitely many meeting endpoints, along a subsequence. Use a true value close to $P$ and the three other traversals independently. The local degree is nonzero by homotoping each traversal in its small box to a linear passage, keeping the endpoints on the two opposite end faces up to vanishing errors. This contradicts collapse.
+
+We use a slightly more general form. The three rays at angles $0,\alpha,\beta$ with $0<\alpha<\beta<\pi$ give this exclusion if the two consecutive gaps are unequal. Reflect if necessary so $\alpha<\beta/2$. Take $P=(\cot\alpha,1), C=(\cot\beta,1)$, $w=\cot\alpha-\cot\beta>\csc\beta\ge1$, and put $A=(\cot\beta+\sqrt{w^2-1},0), B=A+(w,0)$. Both abscissas are positive and the same transverse argument works.
+
+In particular **four rays on the four different lines of a fan at $45^\circ$ increments are impossible**, regardless of the choices of signs of the rays. For a direct verification measure circular gaps in units of $45^\circ$. The four positive integers sum to eight and no consecutive sum can be four, including a single four, since no two rays are antipodal. The partitions $(1,1,3,3)$ and $(2,2,2,2)$ thus cannot occur. The remaining possibilities $(1,1,1,5)$ and $(1,2,2,3)$ have a consecutive 1 and 2 or give three rays with gaps 1 and 2 by skipping one ray.
+
+<a id="s-x-02" name="s-x-02"></a>
+
+### 2. The lifted walk and a length test
+
+#### Choosing a shortest return
+
+Approximate $z_i$ uniformly by continuous walks $\lambda_i$ in $G$. This is possible by choosing a fine mesh of consecutive positions, replacing these by points of $G$ and connecting successive choices by small paths. The intrinsic length metric on the compact finite graph induces its original topology. We may use piecewise linear walks. The projected walks have the same winding about the fixed point for large $i$. It suffices to use a connected component of $G$ after taking a subsequence.
+
+Let $T$ be the universal covering tree of $G$, with its intrinsic length metric and projection $\pi_T$. Lift the walks on a parameter interval to $T$. Starting lifts may be changed by deck transformations.
+
+Consider all positive finite limits of distances
+$$
+ d_T(\widetilde\lambda_i(s_i),\widetilde\lambda_i(t_i)),\qquad s_i<t_i,
+ \qquad d_G(\lambda_i(s_i),\lambda_i(t_i))\longrightarrow0
+$$
+over subsequences. The collection is nonempty. Indeed the arc in $T$ between the two lifted endpoints of a whole walk projects to a nonconstant reduced closed path by nonzero winding. It contains a subarc projecting to a simple circuit. Every point of the lifted endpoint arc is visited by the walk, in the sense that a prescribed finite list in arc order occurs at successive times. A finite graph has only finitely many simple circuits. All positive limits are bounded below by the girth of $G$. To see this, align the starting points by deck transformations in a fixed compact fundamental set. A bounded terminal distance gives a convergent subsequence of endpoint pairs in the proper tree. The limiting nonconstant arc projects to a reduced closed path containing a simple circuit. A minimum $p>0$ occurs, by diagonal choice of witnessing subsequences approaching the infimum.
+
+Choose such a sequence, align its lifts, and let $x,y$ be the limiting endpoints. The length-$p$ arc $I=[x,y]$ projects to a simple polygon $Q$ with only its ends identified at $V$. Otherwise a proper nonconstant subarc has the same projected endpoints, and its witnesses on the approximating arcs give a smaller positive limit. Here one may use the nearest-point projections onto the approximating arcs, which converge to each chosen point and have the correct order. Fix the arclength coordinate $[0,p]$ on $I$ and reverse the walks and the choice of endpoints if needed to orient $Q$ positively.
+
+Choose $\epsilon_i\downarrow0$ sufficiently slowly that the selected lifted walks reach the points $x_i,y_i$ of $I$ with coordinates $\epsilon_i,p-\epsilon_i$, in that order. Stop at the first visit to $y_i$ and start at the last visit to $x_i$ preceding that stop. By the separating property of points of $T$ this entire subpath lies in the band whose nearest points on $I$ have coordinates in $[\epsilon_i,p-\epsilon_i]$. The subpath covers $[x_i,y_i]$.
+
+Let $B$ be the closed subtree of $T$ consisting of $I$ and all attached subtrees rooted strictly in its interior. Form $X$ by identifying $x$ and $y$ in $B$. This proper unicyclic graph has no extra branches at the identified point $V$. Its projection $\pi$ into $G$ is locally injective even there, by simplicity of $Q$, and is length preserving on every edge. In particular a prescribed path of $G$ has at most one lift from a given initial point, although a lift may fail to exist. Complete the selected lifted walk by the missing short arc in $Q$, obtaining $g_i$. Its image $H_i$ contains $Q$, and the retraction of the walk to $Q$ has degree one.
+
+Extract a local Hausdorff limit $H$ of these images. For example the distance functions of $H_i$ are equicontinuous and bounded on each compact set, so may be taken to converge locally uniformly. Properness identifies the limit with the distance to its zero set. Each $H_i$ contains the full path from any of its tree points to the root on $Q$, and the same holds for $H$. This makes $H$ connected, and its intersection with each open tree edge is an initial interval from the root end, or empty. It is a locally finite graph after subdivision. It contains every simple path in $X$ joining two of its points.
+
+We record the metric conclusion of minimality. Before identifying $x,y$, let
+$$
+ \widehat H=I\ \cup\ \{\text{tree points of }B\text{ corresponding to }H\setminus Q\}.
+$$
+Every point of $\widehat H$ is a limit of actual visits on the trimmed lifted walks. This includes both ends of $I$, approached by $x_i,y_i$. If $u,v\in\widehat H$ are distinct with the same plane projection, then
+$$
+                         d_T(u,v)\ \ge\ p.                 \tag{Xr}
+$$
+Choose visits tending to $u,v$ and order their times in either direction after subsequencing. A smaller positive limit would contradict the defining minimum.
+
+#### The length test
+
+Use $\pi:X\to G$ to read the four plane positions. The actual positions of the original walk on the selected subpath are within $o(1)$ of their projections. On the omitted closing interval we can linearly join the two actual endpoints, still with $o(1)$ projection error since both tend to $V$.
+
+We repeatedly use the following consequence. Start with a cyclic rhombus on $Q$ of side $L$. Suppose two of its opposite contacts admit paths in $H$ ending at points with identical plane position, with sum of path lengths strictly less than $2L$. This is impossible. Indeed retain only the terminal portions beyond the last points $R,S$ on $Q$, of lengths $a,b$. The intrinsic distance on $Q$ between the two initial contacts is at least $2L$ since both complementary arcs contain another vertex. Hence $d_Q(R,S)>a+b$. In particular $R,S$ differ. The terminal portions lift to the cut tree, choosing an endpoint copy of $V$ if necessary. The part of the cut arc joining their roots omits a complementary arc longer than $a+b$, giving distinct coincident projections at distance less than $p$. This proves the test. In particular if both tracks lie on one straight line and their projected intervals overlap, one can use the shortest route to a common position in the overlap.
+
+<a id="s-x-03" name="s-x-03"></a>
+
+### 3. A section avoiding the missing point
+
+#### The direction count on the polygon
+
+On every positively oriented simple polygon $Q$ and for **each** $\theta$, the equations
+$$
+ A+P-B-C=0,\qquad (P-A)\cdot n=0,\qquad (C-B)\cdot e=0
+ \tag{X0}
+$$
+have degree one modulo two with positive cyclic parameter order $A,B,P,C$ and the two strict signs $(P-A)\cdot e>0$, $(C-B)\cdot n>0$. Count by degree even for nonisolated sets of solutions.
+
+First, arbitrarily small rhombi are impossible on a fixed simple polygon. At a putative limit point there are just two rays locally. Three vertices on one line are impossible. Two pairs on different lines either constitute parallel opposite sides or have a common midpoint on both rays, which is impossible for distinct points on rays with a common origin. A collinear local arc is even simpler. Also if just one diagonal shrinks and the side stays positive, the cyclic order on the simple loop forces an adjacent coincidence, again impossible.
+
+Choose a cutoff $L\ge\tau>0$ sufficiently far below the smallest cyclic side and below the distance of an interior point $D$ to $Q$. Throughout sufficiently small uniform perturbations there is no solution in the order region at the cutoff and no exit through a parameter or geometric degeneracy above it, by compactness. Take a generic smooth perturbation of the polygon parametrization, which need not be an embedding. The positively oriented cyclic solutions of the three free-angle equations above the cutoff, modulo cyclic relabelling, form a compact one-manifold without boundary. Incidences with $D$ on either diagonal are transverse and never simultaneous. See [S §§1–2](#s-s-01) for the independent contact perturbations and the proof that this total incidence count is odd. That proof deforms the Jordan loop through Jordan loops to a displaced circle for the incidence test, where the answer is one. The incidence itself supplies the necessary separation during that deformation.
+
+On a circle component follow a labelling once around. Between incidences, form $K_{AP}+K_{BC}$ modulo two, where $K_{XY}$ is the winding about $D$ along the positive parameter arc from $X$ to $Y$ closed by the segment back to $X$. This sum jumps once per incidence. Since $K_{XY}+K_{YX}=1$ modulo two, it also differs by one after an odd cyclic relabelling. Thus the parity of incidences on this component equals the parity of the cyclic shift on its lift. The same parity is the degree modulo two of the diagonal angle taken modulo $\pi/2$ on this component. Indeed a lifted argument of $P-A$ changes by the shift times $\pi/2$ modulo $2\pi$. The angle map has total odd degree. At a regular angle each quotient solution has exactly one representative satisfying (X0) with the required positive signs, and the four equations are transverse there. For an arbitrary angle and on returning to $Q$, the count by degree is unchanged by compactness. This proves the assertion.
+
+#### The new scalar equation
+
+Set $u=(m-V)\cdot e$, $v=(m-V)\cdot n$, and choose parameters $b,\lambda_1,\lambda_2$ with $0<|\lambda|<1/2$. Use the additional scalar equation
+$$
+ F=u^2-v^2+2buv+\rho(h,k)(\lambda_1\cos 2\theta+\lambda_2\sin 2\theta)=0,
+ \qquad \rho(h,k)=\frac{h^2k^2}{h^2+k^2}.                     \tag{1}
+$$
+It changes sign under one shift of labels. **No positive solution contains $V$**, since at $A=V$ or $P=V$ the leading expression is $h^2$, and at $B=V$ or $C=V$ it is $-k^2$, while $\rho\le\min(h^2,k^2)$.
+
+On the simple polygon $Q$ take the degree modulo two of the three scalar rhombus equations and (1), with positive cyclic parameter order, modulo cyclic shifts. It is odd for every choice of these parameters. Indeed all the positively cyclic rhombi on $Q$ lie in a compact nondegenerate region as just proved. We may homotope the last equation among anti-invariant sections to $\sin(2(\theta-\theta_0))=0$, whose quotient degree is one by the direction count above. The equations define the ordinary mod-two zero count of a section on the free cyclic quotient. In defining (1) slightly off the rhombus equations use the four-point average as center, the two half diagonal lengths, and the normalization of the unit direction $P-A$ minus $J$ times the unit direction $C-B$ for $e$. This preserves equivariance.
+
+We will show that for suitable parameters every component of the positive test in the lifted graph meeting a cyclic solution on $Q$ is compact and avoids degeneracy. This is sufficient. During the deformation we retain **actual cyclic parameter order**, which cannot change at a positive-area solution, even for a noninjective walk. Thus different orders of $Q$ placements in the same lifted component would cause no problem.
+
+<a id="s-x-04" name="s-x-04"></a>
+
+### 4. Geometry of the two-dimensional families
+
+#### The fixed direction calculation
+
+For an angle outside a finite set, in the space of placements on $G$, each supporting-line assignment yields a point or part of an affine line, or gives no placements. In the case of a nonconstant line of placements, each slot moves injectively along a fixed straight line, and the possible motions are as follows.
+
+* Translation along four parallel lines with constant $h,k$.
+* Dilation of a square about a single fixed point $o$, with the slots on four lines through $o$ at successive angles of $45^\circ$ as an unordered set.
+
+For a fixed assignment this leaves only one possible open end of a positive interval, a total collapse in the dilation case.
+
+To see this, fix supporting lines for all four slots. Exclude directions for which $e$ or $n$ is parallel to an edge. The two lines in an opposite pair must be distinct. For parallel lines the locus of midpoints is their midline and the signed half-length is constant. For lines meeting at $o$ take the linear involution $T$ with eigenvalue $-1$ on the direction of the $A$ line and $+1$ on that of the $P$ line. Then $he=T(m-o)$, so the midpoint locus is $o+\mathbb R Te$. The other pair has the analogous expression $o'+\mathbb R SJe$.
+
+Unless both midpoint lines agree there is at most one placement. Coincidence of a fixed line with a rotating one, or of two rotating lines based at distinct points, can occur at only finitely many angles. With the same base point, outside finitely many angles coincidence requires $Te$ and $SJe$ parallel identically, since their determinant is a trigonometric polynomial. Hence $SJ=\lambda T$ for a scalar $\lambda$, and determinants give $\lambda=\pm1$. The zero trace of $S$ gives symmetry of $T$ by writing out $\operatorname{tr}(TJ)=0$. Thus $T$ is an orthogonal reflection and so is $S$, with axes differing by $45^\circ$ modulo $90^\circ$. Positivity gives $h=k$, and $|m-o|=h$, so $o$ lies on the circumcircle of the square. No slot equals $o$ since the opposite slot would then force a forbidden edge direction. In the parallel case coincident midlines give the stated translation. Intersecting the line of placements with the four closed segments and the two strict signs gives intervals.
+
+#### Allowing the angle to vary
+
+Temporarily consider all positive placements on $G$ before imposing (1). The finite list of closed supporting-line assignments produces the following sets, plus a semialgebraic remainder of dimension at most one.
+
+* Four parallel supporting lines with nonzero height differences for both opposite pairs.
+* A square fan about a point $o$. The four supporting lines pass through $o$ at successive $45^\circ$ increments, in some order. The opposite pairs are on perpendicular lines and the circle through the square contains $o$.
+* A mirror family, by which we mean that two opposite slots lie on a common supporting line, called the axis. The other two positions are reflections in that line. Include the case of two perpendicular axes.
+
+Indeed on any positive-dimensional set with varying angle, generic angle fibers of a two-dimensional stratum have dimension at least one. Apply the fixed direction calculation above. Alternatively, for nonparallel assignments the midpoint equations impose two independent linear conditions on the four edge parameters, leaving an affine plane. The orthogonality condition is either identically zero there or gives dimension at most one. When the angle is constant the midpoint loci for the two pairs are each contained in a line. Unless both slots of some pair are on their common diagonal line, each signed half-length is uniquely determined by the center, giving dimension at most one. The all-parallel case follows directly by taking perpendicular coordinates to the lines. We include in the listed sets all placements satisfying that description up to edges' ends. For the axis condition we may use any full line in the finite support list.
+
+Apart from a finite list of positive placements the parallel and fan assignments do not intersect one another. Two different assignments with two or more slot lines changing prescribe two positions. In the fan case a square is fixed by two labelled positions. For two parallel assignments with different directions all positions are fixed. With the same direction any changed slot gives disjoint lines. Three unchanged lines determine the fourth in either type. Nor can the parallel assignments meet a mirror axis except in a finite set. The axis fixes the angle and cuts the line of centers transversely, since neither diagonal can be parallel to the four lines. A fan meeting a specified mirror axis also gives only finitely many placements unless a vertex is $o$ and its opposite is on the axis through $o$. In fact at the specified angle the fan centers run along one line through $o$ and coincidence with the axis gives the assertion by $|m-o|=h=k$.
+
+At an exceptional fan and mirror overlap, orient coordinates along the axis with the center on the positive side from $o$. In these coordinates the square has one vertex at $o$, its opposite at $o+(2r,0)$, and the other pair at $o+(r,\pm r)$ for $r>0$.
+
+All the assertions about assignments can equally be made in bounded parts of the lifted graph. Positions are taken through $\pi$. A track lying on a fixed line has a unique lift from a given point whenever that lift exists. Its image is contained in a straight interval, with no branch along that line. A straight traversal has length at most $\operatorname{diam}G$.
+
+<a id="s-x-05" name="s-x-05"></a>
+
+### 5. Selecting the section and describing the mirror pieces
+
+Choose $b$ generically, then take $|\lambda|$ small and generic, or use parameters from a sufficiently small open neighborhood of such a choice. On the one-dimensional remainder (1) has only finitely many positive roots. This follows by semialgebraicity and the nonzero derivative in the $\lambda$ parameters, since $\rho>0$. Avoid the finite intersections of Section 4 and take $\lambda_1\cos 2\theta+\lambda_2\sin 2\theta$ nonzero at every edge and perpendicular direction. These choices cost no open parameter set. Here and below one can take a bounded open interval of choices of $b$ with closure avoiding finitely many exceptional values and then a single sufficiently small bound on $|\lambda|$ there.
+
+To see the further genericity and the geometry, fix a mirror with $A,P$ on its axis. Take coordinates based at $V$ along $e,n$, so $m=(x,c)$ and $c$ is fixed. The roles may be shifted cyclically for a mirror on $B,C$. The equation reads
+$$
+       x^2-c^2+2bcx + d\,\rho(h,k)=0,\qquad
+       d=\lambda_1\cos2\theta+\lambda_2\sin2\theta\ne0.           \tag{2}
+$$
+For $c\ne0$ choose $b$ so neither of the two simple limiting roots for $x$ equals the abscissa of any graph vertex, intersection of two nonparallel support lines, or vertical support line. This is a finite exclusion since $x=0$ is not a limiting root. For $|\lambda|$ small the same avoidance holds in the small disjoint root neighborhoods. When $c=0$, (2) forces $x$ close to but different from zero. Shrinking $|\lambda|$ again avoids the other finitely many forbidden coordinates. In all cases a connected positive mirror piece has its $x$ in a single one of these intervals, choosing a sign when $c=0$. Its two reflected slots $B,C$ stay in fixed open, nonvertical edges. In particular $k$ is affine in $x$ there. There is no crossing of two different mirror-axis families. The slots $A,P$ stay in their respective lifted straight intervals, with their positions along the fixed axis.
+
+These observations show that a connected mirror piece can meet a fan only at **one square**. At any such meeting, by Section 4 and the finite exclusions, the reflected slots are on the two lines of slopes $1,-1$ through a point $o=(x_o,c)$, which they determine uniquely. Hence $k=|x-x_o|$ throughout the piece, and the square condition is
+$$
+              x^2-c^2+2bcx+(d/2)(x-x_o)^2=0 .
+$$
+When $c\ne0$ this has at most one root near the chosen simple root for small $|\lambda|$. When $c=0$ it has at most one root of each sign, since $d<0$ is necessary and the constant term is negative unless $x_o=0$, which gives no nonzero root. The square positions are unique, including their lifts on these four straight intervals. The incident fan is unique by the finite exclusions. The slot reaching $o$ in this square is called the center slot of the attachment. If it is $A$, the varying slot $A$ of a nonconstant mirror piece supplies a germ at $o$ along the radial line of $P$. Indeed if $A$ were fixed at $o$, the whole piece would consist of squares, just excluded. This also applies to any choice of center slot.
+
+Consequently a positive component of (1) is an isolated point, belongs to one parallel assignment, belongs to one mirror piece, or consists of a connected part of a single fan together with mirror pieces attached individually at single squares. Here and in the sequel one works in ordered positions before taking the cyclic quotient. To justify the assertion for a possibly infinite lift, start in a bounded part. The equations are semialgebraic on any finite union of edge products, hence locally path connected with finitely many pieces there. A path has compact image. Finite residual points cannot bridge disjoint positive closed assignments. The mirror description precludes passage from one fan to a different fan or from one fan component to another through a mirror. Throughout a connected part of one fan each slot is on a fixed lifted straight interval. Any excursion into an attached mirror returning to the fan must return at its attaching square. Thus every reachable slot lies at distance at most $3\operatorname{diam}G$ from its starting position by traveling first in a mirror if needed, then in the fan, then in a final mirror. This bounds the whole lifted component in a common compact part when it starts on $Q$. Local finiteness and finite semialgebraic decomposition now suffice for the assertions, including finiteness of the relevant pieces.
+
+<a id="s-x-06" name="s-x-06"></a>
+
+### 6. No escape to zero from a cyclic placement
+
+Fix a cyclic solution on $Q$. The isolated and parallel cases are immediate, since in the parallel case the two nonzero opposite height differences bound both diagonals below. If the component is a single mirror piece, each slot runs on a fixed line. A pair that coalesces would give two straight segments from the two initial opposite contacts to their common limiting position. For $A,P$ on the axis these segments may point in the same direction, but as soon as their images overlap one can use the closest common position between the initial contacts. For $B,C$, use that the limiting abscissa of a putative coincidence is within $o(1)$ of the initial abscissa as $|\lambda|\to0$. More directly $k$ varies by $o(1)$ on the entire piece since it is affine on the finitely many possible edges with uniformly bounded slopes there. It is bounded below at the initial cyclic solution by compactness on $Q$. Thus only $A,P$ could coalesce and the length test in Section 2 rules this out, using $2h<2L$.
+
+Now take a component containing a fan. It cannot run down to zero in the fan itself. The four slots would approach $o$ on its four radial lines, giving a forbidden star by Section 1. Indeed slots equal to $o$ occur at finitely many exceptional angles, and at each such angle (1) permits only finitely many positive scales since the coefficient of $r^2$ in (1) has magnitude at least $1-|\lambda|/2$ when the frame is on the radial axes. So a shrinking sequence may be taken off those angles.
+
+An attached mirror can degenerate only by the collapse of its on-axis pair. To justify this for a piece attached at a square, its other half-length is $k=|x-x_o|$. If $k\to0$, (2) would give $x_o$ as one of the limiting roots at that axis. For $c\ne0$ this was excluded since $o$ is an intersection of support lines. For $c=0$ we would need $x_o=0$, impossible for an attached piece by the square condition. Thus $k$ stays positive.
+
+Suppose first the cyclic solution is a square on the fan. Let $A$ be the center slot of a mirror where $h\to0$, using a cyclic relabelling. There are straight lifted traces from $A_0$ to $o$ and from $P_0$ to the opposite contact of the attaching square along their respective radial lines. In the mirror the axis is the radial line of $P$, and the two traces from $o$ and the opposite contact overlap in projection at their limiting coincidence. Hence there is a projected common point of the $A$ and $P$ traces reachable with total length at most
+$$
+                         |A_0-o|+|P_0-o|.
+$$
+For precision, the projected $P$ trace on its line is an interval containing $P_0$ and the mirror coincidence. The added axis segment from $o$ reaches that coincidence. Take a common point between $o$ and $P_0$, possibly one endpoint, and use just the required subsegments. The displayed bound is strictly less than $2L_0$ unless $o=B_0$ or $C_0$, since $o$ lies on the circumcircle of the square with diameter $A_0P_0$.
+
+The equality case deserves separate care and is treated below. In the strict case Section 2 gives the contradiction.
+
+Suppose next that the initial cyclic solution is in a nontrivial mirror attached to the fan, with center slot $A$ and axis the radial line of $P$. The initial positions $A_0,P_0$ are both on that axis. In the notation of Section 5,
+$$
+         |A_0-o|+|P_0-o|=2\max(h_0,k_0)<2L_0.
+$$
+If the degenerating mirror has the same center slot $A$, the same overlap argument applies, taking $A_0$ first to $o$. The $P$ track continues on its straight line during all three stages. If the degenerating center slot is $P$, then the $A$ and $P$ tracks from their initial positions both reach $o$ on the initial axis. This also contradicts Section 2. If the degenerating center slot is $B$ or $C$, its line and that of $A$ have germs at $o$ because both of these slots move between zero and nonzero positions along the fan. Each of the two nonconstant attached mirrors contributes the additional germ on the respective opposite slot line by Section 5. We obtain all four radial lines, impossible.
+
+It remains to justify the equality case for a cyclic fan square with $o=B_0$ or $C_0$. Take $o=B_0$ for example. The projected traces contain both segments $[A_0,o]$ and $[P_0,o]$ by the same overlap argument, irrespective of the lifts. These are the perpendicular sides of the initial square at $o$. The $B$ slot also leaves $o$ along its radial line, since it is nonzero at the $A$ attachment. Its line is perpendicular to the radial line of $C$, hence perpendicular to the internal bisector of the two initial sides. Either ray on this line gives three rays with gaps $45^\circ$ and $90^\circ$ after choosing the correct order, forbidden by Section 1. The case $o=C_0$ is the same with the two neighbors interchanged. This completes the exclusion of all degenerations.
+
+<a id="s-x-07" name="s-x-07"></a>
+
+### 7. Transfer
+
+The finitely many lifted components meeting cyclic solutions on $Q$ lie in a bounded part of $X^4$, are compact, and are disjoint from degeneracy by Sections 5 and 6. Choose a relatively compact isolating open neighborhood of their union in $X^4$, invariant under cyclic shift, such that every solution on its closure in $H^4$ has area bounded below and stays away from $V$ in all four plane positions. This follows by compactness, local finite semialgebraicity and (1). There is no positive root on its boundary in $H^4$, and by shrinking it no degenerate rhombus even without (1) occurs in the closure.
+
+Use the degree of Section 3 on the open set of positively cyclic actual parameters with lifted positions in this neighborhood. First take the retraction of $g_i$ to $Q$. It can be homotoped in $Q$ to the positive parametrization, since its degree is one. Parameter order cannot change at a positive-area zero during this homotopy, and there are no boundary zeros by construction. Thus the degree is odd. Next restore the trees along $g_i$, using the lifted positions at each stage. All lifts stay in $H_i$. On the compact neighborhood the convergence of $H_i$ to $H$ excludes boundary zeros for large $i$. Finally keep the lifted positions fixed for defining the neighborhood while homotoping the plane positions by the uniformly short straight homotopy to the actual selected path closed across the missing interval. This preserves the degree by the same compactness argument. The mod-two homotopy can use a moving open condition in parameter-time space, using the compactness and boundary exclusions just proved.
+
+The resulting positive rhombus has area bounded below independently of $i$, and none of its slots can lie on the artificial closing interval since the positions there tend to $V$. It is therefore a true rhombus on the original walk, a contradiction.
+
+<a id="s-x-08" name="s-x-08"></a>
+
+### 8. Scope
+
+The contradiction argument gives a positive lower bound for each fixed network and winding test. No lower bound uniform in the number of edges or their geometry follows by this argument. In particular polygonal approximation of an arbitrary compact set at a single scale does not prove the unrestricted conjecture.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-y)
+
+---
+
+<a id="ch-y" name="ch-y"></a>
+
+## Y. Three additional tests
+
+<details>
+<summary>Sections in chapter Y</summary>
+
+- [1. Two selected vertices on marked rhombi](#s-y-01)
+- [2. A small-fiber map to the circle](#s-y-02)
+- [3. Local rigidity of a smooth two-parameter family](#s-y-03)
+
+</details>
+
+<a id="s-y-01" name="s-y-01"></a>
+
+### 1. Two selected vertices on marked rhombi
+
+The openings in this test are components of the complement of a *contact set*. They need not be the mouth intervals cut off by crosscuts in [Chapter T](#ch-t). We use the letters $P,Y,X,C$ in positive geometric order in this section.
+
+Let $\Gamma=\partial\Omega$ be a smooth regular positive Jordan curve. Let $E\subset\Omega$ be connected, contain $O$, and have clearance at least $\rho>0$ from $\Gamma$. Put
+$$
+ T=\{W\in\Gamma: |W-Z|=\rho \text{ for some } Z\in E\}.
+$$
+We may take $E$ closed by taking its closure. In the bounded domain it is then compact and $T$ is closed. Call the components of $\Gamma\setminus T$ openings. When $T$ is empty there is just one label.
+
+Use $P=m-he$, $X=m+he$, $C=m+qJe$, $Y=m-qJe$ for a unit vector $e$ and positive quarter turn $J$. The positive order is $P,Y,X,C$. Let $K_{AB}$ be the winding of the positive arc from $A$ to $B$ closed by the chord from $B$ to $A$, using the interior value at a boundary point away from the chord. Suppose $O$ is off both diagonals.
+
+For marked rhombi the two evaluations $K_{PX}(C),K_{PX}(Y)$ are $0,1$, respectively. The corresponding evaluations $K_{CY}(P),K_{CY}(X)$ are $1,0$. Indeed split the arc at the intermediate vertex and add the oriented triangle, or compute the opposite evaluation first and use $K_{AB}+K_{BA}=1$ inside the disk bounded by $\Gamma$. The side indices at the two remaining vertices vanish by marking. Thus exactly one end $V$ of $CY$ has $K_{PX}(O)-K_{PX}(V)$ odd. Exactly one end $U$ of $PX$ has $K_{CY}(O)-K_{CY}(U)$ odd. Reversing a diagonal does not affect selection.
+
+If $h<\rho$, then $V\notin T$. In fact $[P,X]$ misses $E$ since every point of that chord is within $h$ of an endpoint. Hence $K_{PX}$ is constant on $E$. If $C$ touches a disk at $Z\in E$, then $|C-Z|\le |Y-Z|$, placing $Z$ on the closed $C$ side of the line $PX$. The segment $CZ$ avoids the chord and is interior apart from $C$. Therefore $K_{PX}(C)=K_{PX}(Z)=K_{PX}(O)$. The same argument applies at $Y$. Interchanging diagonals proves that $q<\rho$ implies $U\notin T$. For the single disk $E=\{O\}$ the argument needs only that $O$ miss the relevant chord, with no length hypothesis.
+
+#### Matched parity at intermediate lengths
+
+Suppose the maximum rhombus area $A$ is strictly less than $2\rho^2$. Work with generic smooth data as in [Chapter D](#ch-d). Choose the first diagonal to have $h\ge q$. On the part of the resulting marked family with $h<\rho$, define the locally constant data
+$$
+ (I,J',\sigma)=
+ \big(\operatorname{opening}(U),\operatorname{opening}(V),
+ \operatorname{sign}\det(U-m,V-m)\big).
+$$
+Here $J'$ is an opening, distinct in notation from the rotation $J$. It can equal $I$.
+
+For any regular $s$ with $\sqrt{A/2}<s<\rho$, take the portion $q\le h\le s$ of the marked one-manifold, counting geometric placements with a designated first diagonal. Quotient out simultaneous reversal of the two axes. At squares retain both designations. This is the family cut at the transverse square section, with two ends per geometric square. Its other boundary is $h=s$. Compactness uses the cyclic order. If just one diagonal collapses, its endpoints coalesce in boundary parameter, trapping at least one of the other vertices between them on a shrinking arc. That forces total collapse. Total collapse contradicts two perpendicular secants approaching a single regular tangent. Marking is locally constant for distinct true rhombi.
+
+Each square gives one positive end and one negative end. The latter exchanges the labels of the former. By odd marked-square parity there is a fixed pair $(I,J')$ with an odd number of positive square ends. Each label class is open and closed in the cut family, so boundary parity gives an odd number of positive ends at $h=s$ with that same pair. The class $(J',I,-)$ also has odd count at $h=s$. The choice of pair depends only on square ends and works simultaneously at every such regular $s$. The short half-diagonal there satisfies $q\le A/(2s)$.
+
+For fixed $s$, at least one arc in each of the two classes joins a square end to the length section. This follows by pairing the boundary points of the compact one-manifold. No pairing of the two arcs through a particular common square has been proved. Nor does the count preserve labels for a limit that hits $T$ at $h=\rho$.
+
+The two long, thin placements can therefore be distinct. One opening can carry both selected vertices. A comparison with the two-interval argument in [U §2](#s-u-02) would need additional separation and access hypotheses. Generic approximation may change the set $T$ itself.
+
+<a id="s-y-02" name="s-y-02"></a>
+
+### 2. A small-fiber map to the circle
+
+Let $K$ be a compact plane set, $O\notin K$, and $r=\operatorname{dist}(O,K)>0$. Suppose there is a continuous map $\lambda:K\to S^1$ with every fiber of diameter strictly less than $r$. If closed walks $z_i$ with odd winding about $O$ stay at distances $o(1)$ from $K$, the suprema of the areas of rhombi on those walks have strictly positive lower limit. One can choose the rhombi with one diagonal passing through $O$. The bound depends on $K,\lambda,O$.
+
+In particular collapse cannot occur on any compact circle-like limit, including non-locally-connected ones. Here circle-like means that for every positive $\epsilon$ there is a continuous map to a circle with fiber diameters below $\epsilon$. A sufficiently fine circular chain cover also suffices, by its partition-of-unity map to the circular nerve. Only one map at the stated scale is needed.
+
+#### Margins and odd degree
+
+The maximum fiber diameter is achieved by compactness of the closed equal-image relation. Extend $\lambda$ to a neighborhood of $K$, for example by extending both Euclidean coordinates and normalizing near $K$. Choose a compact neighborhood $N$ of $K$ and numbers $d<r_0$ so that $\operatorname{dist}(O,N)\ge r_0>0$ and all fibers on $N$ have diameter less than $d$. This follows by compactness from the strict gap on $K$. Shrink angular scales if necessary to have
+$$
+  \operatorname{dist}_{S^1}(\lambda X,\lambda Y)<\eta
+               \quad\Longrightarrow\quad |X-Y|<d
+               \qquad (X,Y\in N)
+$$
+for one $\eta>0$, with circle distances in turns.
+
+On every such walk $z$ in $N$, the map $\lambda z$ has odd degree. Indeed, on a finite cover of $\lambda(N)$ by short open arcs of diameter less than $\eta$, choose for each arc a representative position over that arc. A continuous partition of unity gives a convex combination $q$ of the representatives depending on the circle parameter alone. Then $|q(\lambda X)-X|<d$ for $X\in N$. In particular $q$ avoids $O$ on $\lambda(N)$. The winding of $q\lambda z$ is that of $z$ by the short straight homotopy. If $\lambda z$ were not surjective this winding would be zero, as the image lies in a contractible proper closed arc. Therefore $q$ is defined on the full circle and the winding is the product of its winding with $\deg(\lambda z)$, proving the assertion.
+
+#### An exchanging family of chords
+
+Write $a(s)=(z(s)-O)/|z(s)-O|$. The space
+$$
+            E=\{(s,t)\in(S^1)^2:a(t)=-a(s)\}
+$$
+has a nonempty compact connected subset invariant under $(s,t)\leftrightarrow(t,s)$. For a smooth generic approximation of $a$ it is a compact one-manifold. Regularity follows by independent perturbation at the two different parameters, or by taking a Morse circle map with no antipodal critical values. The degree modulo two of projection onto $s$ is odd by counting the fiber over a regular value. On each component both coordinate projections have the same degree in absolute value since their compositions with $a$ differ by a rotation and $a$ has nonzero degree. Exchanged pairs of components thus contribute evenly, so one component is invariant. A Hausdorff limit of such components for uniform generic approximations proves the continuous case.
+
+Call the corresponding positions $A=z(s),P=z(t)$. They are on opposite rays through $O$. Write
+$$
+ m=(A+P)/2,\qquad h=|A-P|/2\ge r_0,\qquad e=(P-A)/(2h),\qquad n=Je.
+$$
+The perpendicular bisector is $L=m+\mathbb R n$. The labels $\lambda A,\lambda P$ differ. Let $I$ be the open positive arc from $\lambda A$ to $\lambda P$, with $J'$ the complementary open arc. These are arcs of the label circle, not necessarily arcs traced monotonically on the walk.
+
+#### Odd crossings on both label arcs
+
+Test $B=z(b)$ on $L$ with $\lambda B\in I$. Its degree modulo two is odd. In detail use the scalar equation $(z(b)-m)\cdot e=0$ on the indicated open subset of the parameter circle. There are no zeros at the two end labels, since the whole fiber of $\lambda A$ lies strictly on the $A$ side and the whole fiber of $\lambda P$ strictly on the $P$ side, by $h\ge r_0>d$. Homotope this equation to a function of the label alone, negative at $\lambda A$, positive at $\lambda P$, with exactly one simple zero in $I$ and one in $J'$. Boundary signs are preserved, so the first count is $\deg(\lambda z)$ modulo two. The test for $C=z(c)$ with $\lambda C\in J'$ is also odd.
+
+At any such pair of line contacts, the two labels have circle distance at least $2\eta$. Each is at least $\eta$ from both end labels since its position on $L$ is at distance at least $h$ from both $A,P$. They lie on different arcs. Thus $|B-C|\ge\gamma$ for a fixed $\gamma>0$ by uniform continuity of $\lambda$ on $N$.
+
+#### Reversal
+
+The product of the two line tests has odd degree. Write $u=(B-m)\cdot n$ and $v=(C-m)\cdot n$. If $u+v=0$ at a zero, there is a genuine rhombus with diagonals $AP,BC$ and area at least $r_0\gamma$. Otherwise the degree modulo two on the additional open region $u+v<0$ defines a binary function $f(s,t)$. If there is no such rhombus anywhere on the walk, this function is locally constant on $E$ by the strict boundary margins and compactness. Equivalently take a small isolating neighborhood at each fixed pair of parameters, using the strict signs at the end labels and at the two sides of the sum test.
+
+Reversal of $(s,t)$ exchanges the two label arcs, exchanges the two line parameters and negates $n$. Therefore
+$$
+                         f(s,t)+f(t,s)=1\pmod 2.
+$$
+This contradicts constancy on the exchanging connected family constructed above. The area bound follows.
+
+<a id="s-y-03" name="s-y-03"></a>
+
+### 3. Local rigidity of a smooth two-parameter family
+
+In [X §4](#s-x-04) the constraints on a straight network left only a short list of families in which all four positions could move. Here is the corresponding calculation when the center moves over an open disk and each contact moves on a smooth curve. No parameter order is required.
+
+**Theorem.** Let $m$ run over an open plane disk. Suppose $h,k>0$ and a lifted angle $\theta$ are smooth functions of $m$. With $e=(\cos\theta,\sin\theta)$, $n=Je$ and $J$ the positive quarter turn, suppose each map
+$$
+ A=m+he,\quad P=m-he,\quad B=m+kn,\quad C=m-kn
+$$
+has rank at most one. Then there is a fixed translation and rotation of the plane after which, for some real $p,q$,
+$$
+ 2xy=q\quad\text{on both }A,P,\qquad
+ x^2-y^2=p\quad\text{on both }B,C.                      \tag{1}
+$$
+These are two rectangular hyperbolas with common center, with asymptotes rotated by $45^\circ$ between them. A zero constant allows a pair of perpendicular lines.
+
+This includes a smooth family of two independent boundary points $A,P$ for which one can choose $B,C$ smoothly on prescribed boundary arcs, provided the $A,P$ tangents are nonparallel. The inverse function theorem makes $m$ a local coordinate. The parallel case needs separate treatment.
+
+#### Proof
+
+Write $x_1=h^2,\ x_2=k^2$. Taking the two determinants for $m\pm he$ shows that $D(he)$ has trace zero and determinant $-1$. In particular
+$$
+ d x_1\wedge d\theta=-2\,d m_1\wedge d m_2.
+$$
+The same formula holds with $x_2$. Locally $x_1-x_2=F(\theta)$ and $(\rho,\theta)$, with $\rho=(x_1+x_2)/2$, are coordinates. The determinant of $(m_\rho,m_\theta)$ equals $-1/2$. In this proof all derivatives indexed by $\theta$ hold $\rho$ fixed except where explicitly indicated.
+
+Put $T=m_\rho$ and let $R=-J$. The rank equations give
+$$
+ m_\theta=RQT,\qquad T^tQT=1/2,\qquad Q=2\rho I+S(\theta).
+ \tag{2}
+$$
+Here $S$ in the moving frame $(e,n)$ has entries
+$$
+ S_{\rm mov}=\begin{pmatrix}F&-F'/2\\-F'/2&-F\end{pmatrix}.
+$$
+Indeed write $T=(a,b)$ and $m_\theta=(c,d)$ in this frame. The mixed determinant terms for the two signs of $he$ give $d=-2x_1a+(F'/2)b$, and those for $kn$ give $c=2x_2b-(F'/2)a$. Taking the determinant with $T$ gives the quadratic relation. No definiteness assumption is used.
+
+Put $T=L t$, $t=(\cos\psi,\sin\psi)$ with $L>0$, and $u=Jt$. Define
+$$
+ \alpha=t^t S t,\quad \beta=u^t S t,\quad
+ w=2\rho+\alpha,\quad \Delta=4\rho^2-F^2-(F')^2/4 .
+$$
+Thus $L^2w=1/2$ and $m_\theta=L(\beta t-wu)$. Since $S$ is traceless symmetric and independent of $\rho$, we have
+$$
+ w_\rho=2+2\beta\psi_\rho,\qquad
+ \beta_\rho=-2\alpha\psi_\rho,\qquad
+ L_\rho/L=-(1+\beta\psi_\rho)/w .
+$$
+Differentiate $m_\theta$ in $\rho$ and compare components with $(Lt)_\theta$. The $u$ component gives
+$$
+ \psi_\theta= -w L_\rho/L-w_\rho+\beta\psi_\rho=-1.
+$$
+Consequently $\psi=\chi(\rho)-\theta$. For the $t$ component one gets
+$$
+ L_\theta/L =-\beta/w+(\Delta/w)\chi',
+ \qquad \Delta\chi'=2\beta-\tfrac12 t^t S' t .                \tag{3}
+$$
+The prime on $S$ differentiates the matrix in *fixed* plane coordinates. The second formula follows by differentiating $L^2w=1/2$ and using $\psi_\theta=-1$.
+
+In complex notation $S$ acts as $z\mapsto e^{2i\theta}(F-iF'/2)\bar z$. Hence (3) reads
+$$
+ (4\rho^2-D)\chi'
+  =(3F-F''/4)\sin(4\theta-2\chi)-2F'\cos(4\theta-2\chi)
+  =U\cos(2\chi)+V\sin(2\chi),                                \tag{4}
+$$
+where $D=F^2+(F')^2/4$ and $D,U,V$ depend only on $\theta$.
+
+We claim $\chi'=0$. Otherwise restrict to a rectangle of coordinates where $\chi'\ne0$. Set $z=(\cos(2\chi),\sin(2\chi))/\chi'$. Each angle gives a linear equation $(U,V)\cdot z=4\rho^2-D$. If two of their coefficient vectors are independent, $z=a+b\rho^2$ for two constant vectors $a,b$. But $\det(z,z')^2=4|z|^2$, so comparing the fourth-degree terms forces $b=0$ and then $z=0$, impossible. If all are collinear, none is zero and comparison of the $\rho^2$ coefficients makes all equal, with $D$ constant too. Differentiating $D$ yields $F'(4F+F'')=0$. On any interval with $F'\ne0$ write $F=A\cos(2\theta)+B\sin(2\theta)$. Then $U=4A\sin(6\theta)-4B\cos(6\theta)$ is nonconstant. If $F$ is constant then $U=3F\sin(4\theta)$ forces $F=0$, leaving a zero coefficient vector. This proves the claim.
+
+Rotate the plane so that $\chi=0$. The rotation changes the directions of $t$ and $e$ by the same angle. With $v=4\theta$, equation (4) for $F$ becomes
+$$
+ F_{vv}+2\cot v\,F_v-\tfrac34 F=0.
+$$
+Thus $G=F\sin v$ satisfies $G_{vv}+G/4=0$ and
+$$
+ F=p/\cos(2\theta)+q/\sin(2\theta).
+$$
+First use an interval avoiding the zeros of $\sin(4\theta)$. A smooth continuation across one of those zeros forces the singular coefficient to vanish, and the other coefficient agrees on the two sides.
+
+Now $\alpha=p/\cos(2\theta)-q/\sin(2\theta)$ and $w_\theta=2\beta$. Put $r=\sqrt{w/2}$. Since $w_\rho=2$, we get $(rt)_\rho=T$ and $(rt)_\theta=L(\beta t-wu)=m_\theta$. Hence
+$$
+ m=m_0+r(\cos\theta,-\sin\theta),\qquad
+ h^2=r^2+q/\sin(2\theta),\qquad k^2=r^2-p/\cos(2\theta).
+$$
+Subtract $m_0$ and substitute into the four endpoints to obtain (1). The formulas extend by continuity at the exceptional angles. On overlapping coordinate patches $\chi$ is fixed modulo $2\pi$ by the directions of $T$ and $e$ in the original frame. After a single rotation setting it to zero, $m_0$ and the two constants agree on overlaps. This proves the assertion on the disk.
+
+#### Scope and converse
+
+If $r>0$ and the two expressions for the squared lengths are positive on an open range avoiding the exceptional angles, the last formulas produce an actual two-parameter family satisfying (1). Thus the exception is real. When $p=q=0$ these are squares on four lines through one center. There is no assertion that a general sequence with collapsing largest area automatically produces this kind of smooth two-parameter family.
+
+[Edition contents](#edition-contents) · [Next chapter](#ch-z)
+
+---
+
+<a id="ch-z" name="ch-z"></a>
+
+## Z. What remains to be proved
+
+<details>
+<summary>Sections in chapter Z</summary>
+
+- [1. Which degrees can be carried together?](#s-z-01)
+- [2. What a sequence violating the weak bound would have to do](#s-z-02)
+- [3. Concrete gaps for further work](#s-z-03)
+
+</details>
+
+The sharp area question asks whether every admissible boundary satisfies $A(\Gamma)\ge2r^2$. The weak question asks whether
+$$
+ \inf\{A(\partial\Omega): \Omega\ \text{Jordan},\ B(0,1)\subset\Omega\}>0.
+$$
+The disk in this expression need not be a largest disk. Similarity gives the same formulation with inradius one. The new proofs do not decide either inequality on the unrestricted class.
+
+<a id="s-z-01" name="s-z-01"></a>
+
+### 1. Which degrees can be carried together?
+
+The degree arguments in these notes use a common compactness principle. Suppose a compact solution set $Z$ lies over a connected compact parameter box $B$ and a mod-two degree of its fibers is odd, invariant under continuation inside the box. Suppose the same continuation applies after restriction to any relatively clopen subset of $Z$, as it does for isolated pieces of the zero set of a continuous system on a fixed compact neighborhood with no boundary zeros. Then a connected component of $Z$ projects onto $B$.
+
+Indeed, otherwise every component misses a fiber. In a compact Hausdorff space the component of a point is the intersection of all its clopen neighborhoods. A compact fiber disjoint from that component can therefore be excluded by one clopen neighborhood. Cover $Z$ by finitely many of the resulting neighborhoods and refine to a disjoint clopen partition. Each part misses a fiber and has zero degree everywhere by continuation. Additivity contradicts the odd total.
+
+This principle retains exactly the labels protected during the continuation. The following distinctions matter when joining two proofs.
+
+| Starting data | What survives | What would still have to be shown |
+|---|---|---|
+| [D](#ch-d) and [S §1](#s-s-01) | A true cyclic incidence with one diagonal through a specified interior point | A uniform estimate on the other diagonal at some suitable placement |
+| [T §§4–5](#s-t-04) | One interval of marked solutions with a selected endpoint in a common hidden component and an odd sweeping loop | A way to remove or control that particular excursion even if it has many returns |
+| [U §§1–2](#s-u-01) | The marked count after one short vertex is frozen, with a disjointness test for certain separated openings | The access paths and separation, or another comparison when openings overlap |
+| [U §§3–7](#s-u-03) | An unrestricted count with exact intersection labels and a separate parity identity for an actual chamber | A transfer of the designated contribution, including the term at $h=u$ |
+| [V §§4–6](#s-v-04) | Several degree maps on one connected component of genuine ordered chords, with an alternating list of genuine partners | Equality of the two axial distances at a scale where the area is still bounded below |
+| [W §§1–4](#s-w-01) | Perpendicular chords at prescribed lengths with a signed displacement and an odd total after componentwise changes of orientation | Vanishing displacement without losing length |
+| [W §5](#s-w-05) | Equal midpoints with a prescribed radius function and an obtuse ordered angle | Perpendicularity at a large product of half-lengths |
+
+For example, the last two rows do not give an intermediate value argument. They solve different systems. Even a single connected family hitting both coordinate axes can miss their intersection, as [N §1](#s-n-01) illustrates. Likewise the actual counterexample in [O](#ch-o) precludes treating existence of rectangles angle by angle as a general connected-branch theorem.
+
+<a id="s-z-02" name="s-z-02"></a>
+
+### 2. What a sequence violating the weak bound would have to do
+
+Normalize to the unit disk. Call the maxima along a hypothetical sequence $A_i\to0$. The following consequences need not have the same witnesses.
+
+* By [L](#ch-l) the side length stays macroscopic in an appropriate cyclic test. In [R §1](#s-r-01) the resulting bound for diameter bounded turning $K$ tends to zero as $K$ grows. Hence no common finite $K$ can suffice for such a sequence. Curves with a prescribed star center as in P and curves satisfying Q cannot occur arbitrarily late.
+* On the incidence family $O\in(A,P)$ we have $h\ge1$ and $q\le A_i/(2h)$. The short diagonal can be extremely small. Requiring a uniform lower bound on $q$ alone would be stronger than requiring a positive product. [I](#ch-i) rules out trying to prove the general bound by requiring the diagonal to pass through a chosen incenter.
+* In the smooth generic reduction, [T](#ch-t) produces a single interval of interior harmonic measure tending to zero that has width at least $2/3-o(1)$ in every direction. Its reflected positions come close to a loop winding oddly about the disk. If images are uniformly bounded, the Hausdorff limit of this loop separates the disk component from infinity. The harmonic assertion pertains to the approximations on which the interval was selected. The positional assertion is stable under uniformly small perturbations.
+* A fixed Jordan loop cannot be the Hausdorff limit by [S](#ch-s), even if parametrizations backtrack without a common modulus of continuity. A fixed finite straight network cannot be the limit by [X](#ch-x). A limiting set carrying the small-fiber map in [Y §2](#s-y-02) is also excluded with the indicated winding.
+
+Fixing the inradius does not control the outer diameter. Even under a diameter bound, Hausdorff compactness alone gives neither a finite graph nor uniform convergence of parametrizations. Also, lower bounds that depend on each individual network can tend to zero as one varies its geometry. Polygonal approximation would prove the unrestricted conjecture only with a constant uniform over all the approximants.
+
+<a id="s-z-03" name="s-z-03"></a>
+
+### 3. Concrete gaps for further work
+
+**Removing an excursion.** One possible route starts with $\nu(I)=1$ for the marked class in [T §2](#s-t-02). The first task is to identify a removable interval carrying odd total when the selected component sits inside a larger mouth interval. The parity of the larger interval is a sum over components. If it is odd, a second task is to account for every vertex that can meet the auxiliary closure. The unrestricted formula (U5) has a term with the moving point still in the open chamber. At that term the moving point is in the interior, where the area bound for four true vertices gives no exclusion. Proving that one of these terms vanishes would still require checking which marked or unrestricted count it controls.
+
+**Ordering pairs.** A continuous ordering on a set of pairs rules out a path in that set joining a pair to its transpose. For the general bisector scan the empty word is the unresolved region. The disk-based closing path in V makes two retained letters odd on a restricted open set. Extending the degree outside that set would require controlling its additional boundary faces. Chapter W shows why a common replacement of the orientation on each full short-pair component does not simply cancel the transition.
+
+**Controlling the scale.** Passing from a positive lower bound under one geometric restriction to an absolute lower bound requires an estimate that survives the loss of that restriction. Examples include removing the monotonicity assumption on the retained arcs in Q, handling limits with unrestricted intersections of the hidden and retained traces in T, and allowing diameter to diverge in a compactness argument. Domains with connected sections on concentric circles about a fixed point form a separate direction of investigation. No conclusion for that general condition is used here. The assumption differs from connected sections on rays from the point.
+
+**Sharpness.** In side coordinates it would suffice to have one connected family of four true contacts of parallelograms in area at least two on which the signed difference of neighboring side lengths takes both signs. In diagonal coordinates one can instead obtain the sharp inequality directly at one true rhombus with $hq\ge1$. These are sufficient conditions. An absolute positive bound below the sharp threshold would leave the value of the best constant open.
+
+[Edition contents](#edition-contents) · [Original contents](#contents)

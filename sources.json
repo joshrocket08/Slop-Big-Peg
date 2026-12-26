@@ -192,10 +192,10 @@
   },
   {
     "path": "investigations/rhombic-big-peg.zip",
-    "bytes": 166346,
-    "sha256": "c5923dd6317951838137be5acb9763a9d027485791191e8d554614b7b664fa5c",
+    "bytes": 235302,
+    "sha256": "5fdfae456b6f022d55d2fa36ed24cbe02db268596915e941e5f742e613a7cedf",
     "sources": [
-      "Rhombic_Big_Peg(20261225-231054).zip"
+      "Rhombic_Big_Peg_Concise.zip"
     ],
     "files": [
       "investigations/rhombic-big-peg.zip"
@@ -324,8 +324,8 @@
   },
   {
     "path": "notes/rhombic-big-peg.md",
-    "bytes": 492495,
-    "sha256": "5bd7d7278c58e8e97557bc4b106cb667f028245992dab55ab38ee284d61ff613",
+    "bytes": 698040,
+    "sha256": "7d83e3c98023fa62004cf2d4268a90fc2e5ac29be44083a16484c52d988423a7",
     "sources": [
       "investigations/rhombic-big-peg.zip!Rhombic_Big_Peg.md"
     ],
