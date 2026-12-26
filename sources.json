@@ -180,14 +180,14 @@
     ]
   },
   {
-    "path": "papers/square-multiplicities-33p.pdf",
-    "bytes": 560985,
-    "sha256": "2487915a854f4f6ef00c24bca3f057e13aa32e2179fe1c526c8f64e832286fd9",
+    "path": "papers/inscribed-squares-by-length-and-cyclic-order.pdf",
+    "bytes": 397594,
+    "sha256": "cb7b4cc21730a77b10cfb344396b3e793d779564785ad2d0a394251abc9dfe1d",
     "sources": [
-      "Realization-of-inscribed-square-multiplicities(5)(20261225-231054).pdf"
+      "Inscribed-squares-by-length-and-cyclic-order(3).pdf"
     ],
     "files": [
-      "papers/square-multiplicities-33p.pdf"
+      "papers/inscribed-squares-by-length-and-cyclic-order.pdf"
     ]
   },
   {
@@ -276,17 +276,6 @@
     ],
     "files": [
       "certificates/perimetric_escape_certificate.py"
-    ]
-  },
-  {
-    "path": "papers/square-multiplicities-extended-32p.pdf",
-    "bytes": 518764,
-    "sha256": "e37d272ed48d14d7e2839c88fd74891be2c8e4a5c5a8df34e7a16be5df0e651a",
-    "sources": [
-      "realization-of-inscribed-square-multiplicities-extended(4).pdf"
-    ],
-    "files": [
-      "papers/square-multiplicities-extended-32p.pdf"
     ]
   },
   {

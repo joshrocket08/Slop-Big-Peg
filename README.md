@@ -8,7 +8,7 @@ A reading guide to the Big Peg disproof, its extensions and the investigations b
 | --- | --- |
 | Big Peg disproof | [Master version, 32 pages](papers/squares-crosspolytopes-master-32p.pdf), §2 and Appendix A. A simple 16-gon enclosing a unit disk has exactly one square, of side $160\sqrt{2}/T$ for $T\ge100$. The paper also covers analytic boundaries and higher-dimensional crosspolytopes. |
 | Earlier version | The [18-page paper](papers/squares-crosspolytopes-18p.pdf) labels the near-square rectangle question 2.2. The Master version adds the grid polygon result as Corollary 2.2 and moves the question to 2.3. |
-| Square multiplicities | The [33-page paper](papers/square-multiplicities-33p.pdf) characterizes finite, countably infinite and continuum counts at each side length. Section 11 concerns insertion on a square-free arc. The [32-page file labeled “extended”](papers/square-multiplicities-extended-32p.pdf) lacks the final crosspolytope argument on pp. 32–33 of the longer version. |
+| Square multiplicities | [Inscribed square multiplicities by side length and cyclic order, 33 pages](papers/inscribed-squares-by-length-and-cyclic-order.pdf). Theorem 1.1 characterizes which counts a smooth Jordan curve can realize simultaneously for all three cyclic orders at each side length. Corollary 10.1 recovers the total count by length. Sections 11 and 12 cover insertion on a free arc and an obstruction for regular crosspolytopes. |
 | Topological realization | [Topological realization of inscribed squares, 15 pages](papers/topological-realization-of-inscribed-squares.pdf). Theorem A gives sufficient conditions for prescribing the topology of the square space together with side lengths and the cyclic order of the vertices. Section 5 covers zero-dimensional spaces and prescribed fibers. Section 8 asks whether the summability hypothesis can be removed. |
 | Grafting and symmetry | [Grafting, Composition, and Symmetry](papers/grafting-composition-symmetry.pdf) develops polygonal building blocks, junctions, infinite assemblies and Hausdorff limits. Its 14 attachments include the TL collection, junction networks, symmetry experiments and windmill code. |
 
@@ -52,7 +52,7 @@ A regular crosspolytope of circumradius $R$ has edge length $\sqrt{2}R$. The 3D 
 
 [Collection](archives/collection.zip) contains Planar Complete, the 3D archive and related windmill, contact and higher-dimensional material. The [Master snapshot](archives/master-big-peg.zip) preserves all 15 files from [Master-Big-Peg at commit 063b0cd](https://github.com/joshrocket08/Master-Big-Peg/tree/063b0cd7b64f26f40eec85af45c3e8bf749805ff).
 
-The [source manifest](sources.json) maps 31 upload names to 28 distinct files. Collection, Planar Peg Notes and Macroscopic Contact Isotropy each arrived twice. The [search index](index.jsonl) includes nested ZIP members and PDF attachments. The [lookup reference](REFERENCE.md) describes the index format and [archive utility](peg.py).
+The [source manifest](sources.json) maps 30 upload names to 27 distinct files. Collection, Planar Peg Notes and Macroscopic Contact Isotropy each arrived twice. The [search index](index.jsonl) includes nested ZIP members and PDF attachments. The [lookup reference](REFERENCE.md) describes the index format and [archive utility](peg.py).
 
 ### Example lookups
 
