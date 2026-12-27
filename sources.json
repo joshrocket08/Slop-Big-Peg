@@ -475,5 +475,16 @@
     "files": [
       "papers/locally-lipschitz-square-multiplicities.pdf"
     ]
+  },
+  {
+    "path": "papers/chord-arc-square-multiplicities.pdf",
+    "bytes": 182648,
+    "sha256": "f87c1c410fd46c3151bd8fc87855596f1d3986cb2bc00cb31e489ced89a27a83",
+    "sources": [
+      "chord-arc-square-multiplicities.pdf"
+    ],
+    "files": [
+      "papers/chord-arc-square-multiplicities.pdf"
+    ]
   }
 ]
