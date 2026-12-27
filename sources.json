@@ -464,5 +464,16 @@
     "files": [
       "papers/topological-realization-of-inscribed-squares.pdf"
     ]
+  },
+  {
+    "path": "papers/locally-lipschitz-square-multiplicities.pdf",
+    "bytes": 162962,
+    "sha256": "af59b9371b55480dc5aece1f5331a8f1f5c9a449bdda308c8d07308ba8442bfa",
+    "sources": [
+      "locally-lipschitz-square-multiplicities.pdf"
+    ],
+    "files": [
+      "papers/locally-lipschitz-square-multiplicities.pdf"
+    ]
   }
 ]
