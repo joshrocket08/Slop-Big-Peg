@@ -486,5 +486,16 @@
     "files": [
       "papers/chord-arc-square-multiplicities.pdf"
     ]
+  },
+  {
+    "path": "papers/rectifiable-square-multiplicities.pdf",
+    "bytes": 61807,
+    "sha256": "e3d6451d09b95fe22d3c68d82382f594598eeb14744fe21d19b90f650f82993d",
+    "sources": [
+      "rectifiable-square-multiplicities.pdf"
+    ],
+    "files": [
+      "papers/rectifiable-square-multiplicities.pdf"
+    ]
   }
 ]
