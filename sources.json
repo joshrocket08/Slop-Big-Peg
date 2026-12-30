@@ -497,5 +497,335 @@
     "files": [
       "papers/rectifiable-square-multiplicities.pdf"
     ]
+  },
+  {
+    "path": "notes/rhombic/README.md",
+    "bytes": 8386,
+    "sha256": "aab3e57b69bd95c14a075ca8ccb15697795ad8015a383b044f3ca581dd0a7c2e",
+    "sources": [
+      "notes/rhombic/README.md"
+    ],
+    "files": [
+      "notes/rhombic/README.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/compact/branching.md",
+    "bytes": 201322,
+    "sha256": "dd666fdd849c1c5189916a3a5b21a482f698b0177b2602782d002da36ca3bbe9",
+    "sources": [
+      "notes/rhombic/compact/branching.md"
+    ],
+    "files": [
+      "notes/rhombic/compact/branching.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/compact/compact.md",
+    "bytes": 313969,
+    "sha256": "9dc95ce0e4b74db4904bd25ea00da9ba2d2da410457b45fbfa47fbbdb4b50327",
+    "sources": [
+      "notes/rhombic/compact/compact.md"
+    ],
+    "files": [
+      "notes/rhombic/compact/compact.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/compact/continuation.md",
+    "bytes": 54780,
+    "sha256": "9b56c9eb4b22b4cbf0a7da12deed2cac8693e45aceabd8319db3c34661a6cb23",
+    "sources": [
+      "notes/rhombic/compact/continuation.md"
+    ],
+    "files": [
+      "notes/rhombic/compact/continuation.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/compact/exceptional-positions.md",
+    "bytes": 160702,
+    "sha256": "fdbc966aaa0292b4ed715cf1b557f69f561856a907d393a76d711448449ab849",
+    "sources": [
+      "notes/rhombic/compact/exceptional-positions.md"
+    ],
+    "files": [
+      "notes/rhombic/compact/exceptional-positions.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/compact/junctions.md",
+    "bytes": 84211,
+    "sha256": "b38d8c3855386f9642d90cee77e7206481c175c040f6e3d0600f71dd8f32542b",
+    "sources": [
+      "notes/rhombic/compact/junctions.md"
+    ],
+    "files": [
+      "notes/rhombic/compact/junctions.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/compact/limits.md",
+    "bytes": 119945,
+    "sha256": "919405c9f38c5873febde6e6dcabc0f972bd840c9394307f357783e22ed77db0",
+    "sources": [
+      "notes/rhombic/compact/limits.md"
+    ],
+    "files": [
+      "notes/rhombic/compact/limits.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/compact/networks.md",
+    "bytes": 80591,
+    "sha256": "c1415d23b7c5a4c312a97c2dfd5247f02bb537ffb6caa70397e9cc8fade60c91",
+    "sources": [
+      "notes/rhombic/compact/networks.md"
+    ],
+    "files": [
+      "notes/rhombic/compact/networks.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/compact/straight-traversals.md",
+    "bytes": 117080,
+    "sha256": "411076b840e717af340c13baf48b72c581c2118ceb78506e83169a4b26799d38",
+    "sources": [
+      "notes/rhombic/compact/straight-traversals.md"
+    ],
+    "files": [
+      "notes/rhombic/compact/straight-traversals.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/algebraic.md",
+    "bytes": 101810,
+    "sha256": "3a86868228a9b9c422d280e119cc34300317cbb12ea5fe1399462dd194719c75",
+    "sources": [
+      "notes/rhombic/families/algebraic.md"
+    ],
+    "files": [
+      "notes/rhombic/families/algebraic.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/circular-sections.md",
+    "bytes": 97461,
+    "sha256": "465d3c821ab485771cefd8aa52e2e1a474be2b97a8143c54309f21fc8c7abf8a",
+    "sources": [
+      "notes/rhombic/families/circular-sections.md"
+    ],
+    "files": [
+      "notes/rhombic/families/circular-sections.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/finite-petals.md",
+    "bytes": 151704,
+    "sha256": "3a431a974e08f06c23030743afa8786d6c7b6e2facae1bc51e56fed602fa72af",
+    "sources": [
+      "notes/rhombic/families/finite-petals.md"
+    ],
+    "files": [
+      "notes/rhombic/families/finite-petals.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/folded-combs.md",
+    "bytes": 82510,
+    "sha256": "d41740896397e86e15e29d4ea0f2c612d3d4cedadcb558d6c1b47ac217e8ae69",
+    "sources": [
+      "notes/rhombic/families/folded-combs.md"
+    ],
+    "files": [
+      "notes/rhombic/families/folded-combs.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/petals.md",
+    "bytes": 187127,
+    "sha256": "27b5f17f72d4ec57b4805dec0d0e98fcb159def1fbcd06ceb3fbab2b8da82869",
+    "sources": [
+      "notes/rhombic/families/petals.md"
+    ],
+    "files": [
+      "notes/rhombic/families/petals.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/polar-tools.md",
+    "bytes": 75289,
+    "sha256": "eaa10d5b7f8e0dea0a7a2a47e1e38552c3e1fccb9b99fdd7c82bcd1709e359e2",
+    "sources": [
+      "notes/rhombic/families/polar-tools.md"
+    ],
+    "files": [
+      "notes/rhombic/families/polar-tools.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/radial-branches.md",
+    "bytes": 51625,
+    "sha256": "c0b22a4bd88b6953c0b038221d21a58be280af7ef56a081e6fd262c828a63b72",
+    "sources": [
+      "notes/rhombic/families/radial-branches.md"
+    ],
+    "files": [
+      "notes/rhombic/families/radial-branches.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/star-shaped.md",
+    "bytes": 15646,
+    "sha256": "6ebf23e557d1ee22770d457b6333cd909591e187a21750ed2847bd8aacec70bd",
+    "sources": [
+      "notes/rhombic/families/star-shaped.md"
+    ],
+    "files": [
+      "notes/rhombic/families/star-shaped.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/families/two-petals.md",
+    "bytes": 365157,
+    "sha256": "5b81abea8f04ebdcffa48ac4582f993924d2c4caac1adfdc2d45288861a60098",
+    "sources": [
+      "notes/rhombic/families/two-petals.md"
+    ],
+    "files": [
+      "notes/rhombic/families/two-petals.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/matching/matching.md",
+    "bytes": 149034,
+    "sha256": "b64fd5d3130102d129ca55edfc528914562ca09f76d38d8d40805b2a92618ce2",
+    "sources": [
+      "notes/rhombic/matching/matching.md"
+    ],
+    "files": [
+      "notes/rhombic/matching/matching.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/matching/reflected-turns.md",
+    "bytes": 92238,
+    "sha256": "c0c7abf3d447f4187fbe3beb0ec1416825853c4d6c7b3cc48b19e68f1d662944",
+    "sources": [
+      "notes/rhombic/matching/reflected-turns.md"
+    ],
+    "files": [
+      "notes/rhombic/matching/reflected-turns.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/matching/sectors.md",
+    "bytes": 91128,
+    "sha256": "694c8f249ff61efc803f4e0ada234f62f229899e4b8f02bdb776ee1c6fa89c62",
+    "sources": [
+      "notes/rhombic/matching/sectors.md"
+    ],
+    "files": [
+      "notes/rhombic/matching/sectors.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/mirrors/attachments.md",
+    "bytes": 416122,
+    "sha256": "fbf0dceea7fe97a4789ad62b1b602d322ddc19e8dfeb5ad8e7a8c7e907693104",
+    "sources": [
+      "notes/rhombic/mirrors/attachments.md"
+    ],
+    "files": [
+      "notes/rhombic/mirrors/attachments.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/mirrors/endpoints.md",
+    "bytes": 175315,
+    "sha256": "a030308543bf822c5f220fc7615ac968c83b6a58becdd95d361f9a7c973f604f",
+    "sources": [
+      "notes/rhombic/mirrors/endpoints.md"
+    ],
+    "files": [
+      "notes/rhombic/mirrors/endpoints.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/mirrors/one-axis.md",
+    "bytes": 406909,
+    "sha256": "22cab5f5fbb6ec843ec6dac4fd7f87539c1429b1d88a6dbf6bf2b4274f07e776",
+    "sources": [
+      "notes/rhombic/mirrors/one-axis.md"
+    ],
+    "files": [
+      "notes/rhombic/mirrors/one-axis.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/mirrors/passages.md",
+    "bytes": 402062,
+    "sha256": "23aa9a86ef6d463f6cd236a2faf699fc52b27c69de558e4520a916b0bb10f7dd",
+    "sources": [
+      "notes/rhombic/mirrors/passages.md"
+    ],
+    "files": [
+      "notes/rhombic/mirrors/passages.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/mirrors/several-axes.md",
+    "bytes": 191573,
+    "sha256": "e606105998dd0fc478032eec2316f32f8c9b003e1e0abfe25672c75fb4f79097",
+    "sources": [
+      "notes/rhombic/mirrors/several-axes.md"
+    ],
+    "files": [
+      "notes/rhombic/mirrors/several-axes.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/mirrors/switches.md",
+    "bytes": 330427,
+    "sha256": "345ef173eabf7fe786759468fff05229d0d1d4db8f118a0824a6af408f6fb066",
+    "sources": [
+      "notes/rhombic/mirrors/switches.md"
+    ],
+    "files": [
+      "notes/rhombic/mirrors/switches.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/mirrors/vertical-center.md",
+    "bytes": 434573,
+    "sha256": "665e56220fb86463a3093e232b56acdd8b3d198cef23cc34b9c644f05e71179d",
+    "sources": [
+      "notes/rhombic/mirrors/vertical-center.md"
+    ],
+    "files": [
+      "notes/rhombic/mirrors/vertical-center.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/quotients/exceptional-intervals.md",
+    "bytes": 139656,
+    "sha256": "68e61bec128e5fa8589e30dd201907d82ddbe1217d1f5f9d1d9f7fb1125dddd3",
+    "sources": [
+      "notes/rhombic/quotients/exceptional-intervals.md"
+    ],
+    "files": [
+      "notes/rhombic/quotients/exceptional-intervals.md"
+    ]
+  },
+  {
+    "path": "notes/rhombic/quotients/matched-excursions.md",
+    "bytes": 194875,
+    "sha256": "3b7e5439cf564702713c528666515a4da1d9ad1c9b51fecfccf04acd73bbd543",
+    "sources": [
+      "notes/rhombic/quotients/matched-excursions.md"
+    ],
+    "files": [
+      "notes/rhombic/quotients/matched-excursions.md"
+    ]
   }
 ]

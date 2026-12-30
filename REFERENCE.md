@@ -10,6 +10,8 @@
 
 ```sh
 python3 peg.py find nonagon failure_audit
+python3 peg.py find 'notes/rhombic/'
+python3 peg.py get notes/rhombic/README.md
 python3 peg.py find --all tl1_escape10_certificate.py
 python3 peg.py find --json 'inscribed-squares-by-length-and-cyclic-order.pdf'
 python3 peg.py find --json 'locally-lipschitz-square-multiplicities.pdf'
@@ -22,7 +24,7 @@ python3 peg.py get 'papers/grafting-composition-symmetry.pdf!junction_networks.z
 
 ## Integrity and split files
 
-`verify` checks all 45 source entries against the stored digests. The deeper check includes ZIP contents and PDF attachments. Only the PDF attachment feature and the deeper check need PyMuPDF. Other lookups use the Python standard library.
+`verify` checks all 75 source entries against the stored digests. The deeper check includes ZIP contents and PDF attachments. Only the PDF attachment feature and the deeper check need PyMuPDF. Other lookups use the Python standard library.
 
 ```sh
 python3 peg.py verify
