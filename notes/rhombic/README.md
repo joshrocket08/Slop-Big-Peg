@@ -8,6 +8,8 @@ If a Jordan curve $\Gamma$ encloses a disk of radius $r$, must it inscribe a rho
 
 For the original problem and earlier results, see [Chapters A–Z](../rhombic-big-peg.md), especially [P](../rhombic-big-peg.md#ch-p) on a disk centered at a star center, [Q](../rhombic-big-peg.md#ch-q) on connected parallel sections and [Z](../rhombic-big-peg.md#ch-z) on the open bounds.
 
+**Related paper** · [The approximate rhombic Big Peg theorem with balanced diagonals](../../papers/balanced-diagonals-big-peg.pdf) (PDF, 21 pages)
+
 ## Geometric families
 
 Start with the [polygon route](families/algebraic.md#tails) for a finite-complexity argument or the [star-shaped proof](families/star-shaped.md) for a geometric one. In both cases the diameter may be arbitrarily large compared with the disk.

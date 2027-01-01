@@ -36,6 +36,7 @@ Here $M$ is the largest inscribed square side and $r$ is the inradius. The [repl
 | --- | --- |
 | Near-square rectangles | [Planar notes](notes/planar-peg.md), §§14–25 on limits and §§26–29 on area transport. Collapse for a fixed interval of shapes remains open in these notes. |
 | Rhombi | [Rhombus Corner](notes/rhombus-corner.md) develops the fixed-side argument. [Rhombic Big Peg](notes/rhombic-big-peg.md) includes Chapters A–Z. The 20 December 2026 edition gives proof drafts for the sharp bound at a star center (P) and a uniform bound for connected sections in one direction (Q). Chapter Z reviews the open unrestricted bounds. [Matching ZIP](investigations/rhombic-big-peg.zip). |
+| Approximate rhombic Big Peg | [The approximate rhombic Big Peg theorem with balanced diagonals](papers/balanced-diagonals-big-peg.pdf) (21 pages). |
 | Weak rhombic Big Peg | [Research notes and reading guide](notes/rhombic/README.md). Bounds for [polygons and algebraic curves](notes/rhombic/families/algebraic.md), [star-shaped domains](notes/rhombic/families/star-shaped.md), [circular sections](notes/rhombic/families/circular-sections.md) and [polar petals](notes/rhombic/families/petals.md), followed by [compact limits](notes/rhombic/compact/compact.md) and [mirror axes](notes/rhombic/README.md#mirror-axes). The bounded-diameter and unrestricted questions remain open. |
 | Singular junctions | [NP5](notes/np5-singular-junction.md), especially “What is still missing” and XI. Anchor counts, torus arguments and simultaneous projections give partial exclusions. The general junction conjecture remains open here. [Original ZIP](investigations/np5-singular-junction.zip). |
 | Edge and angle constraints | [Angle regularity](investigations/angle-regular.zip) treats Windmill32 and TL1-14 with different cutoffs. [Equilateral](investigations/equilateral.zip) develops an equal-edge refinement, compressed coordinates and kernel checks. |
@@ -56,7 +57,7 @@ A regular crosspolytope of circumradius $R$ has edge length $\sqrt{2}R$. The 3D 
 
 [Collection](archives/collection.zip) contains Planar Complete, the 3D archive and related windmill, contact and higher-dimensional material. The [Master snapshot](archives/master-big-peg.zip) preserves all 15 files from [Master-Big-Peg at commit 063b0cd](https://github.com/joshrocket08/Master-Big-Peg/tree/063b0cd7b64f26f40eec85af45c3e8bf749805ff).
 
-The [source manifest](sources.json) maps 78 source names to 75 distinct entries. Collection, Planar Peg Notes and Macroscopic Contact Isotropy each arrived twice. The [search index](index.jsonl) includes nested ZIP members and PDF attachments. The [lookup reference](REFERENCE.md) describes the index format and [archive utility](peg.py).
+The [source manifest](sources.json) maps 79 source names to 76 distinct entries. Collection, Planar Peg Notes and Macroscopic Contact Isotropy each arrived twice. The [search index](index.jsonl) includes nested ZIP members and PDF attachments. The [lookup reference](REFERENCE.md) describes the index format and [archive utility](peg.py).
 
 ### Example lookups
 

@@ -500,8 +500,8 @@
   },
   {
     "path": "notes/rhombic/README.md",
-    "bytes": 8386,
-    "sha256": "aab3e57b69bd95c14a075ca8ccb15697795ad8015a383b044f3ca581dd0a7c2e",
+    "bytes": 8535,
+    "sha256": "6a50ce5a1b2ff7f954395952b6a8d7d55dc4ac194a547f5dec1aa5e096939052",
     "sources": [
       "notes/rhombic/README.md"
     ],
@@ -826,6 +826,17 @@
     ],
     "files": [
       "notes/rhombic/quotients/matched-excursions.md"
+    ]
+  },
+  {
+    "path": "papers/balanced-diagonals-big-peg.pdf",
+    "bytes": 511804,
+    "sha256": "352bce1dc7c2d6ed33385bb8b7e73b15d7a706cbfdab51477ad6d1f6bdc12c49",
+    "sources": [
+      "Balanced-Diagonals-Big-Peg.pdf"
+    ],
+    "files": [
+      "papers/balanced-diagonals-big-peg.pdf"
     ]
   }
 ]
